@@ -4,7 +4,10 @@
 
 **Authors:** Chau Uy Vu (`chauuyvu`), Luu Gia Huy (`huy1108-h`) — Faculty of Information Technology, Saigon University, Ho Chi Minh City, Vietnam.
 
-> **Theo dõi tiến độ & quy trình làm việc nhóm:** Xem trực tiếp tại [**PROJECT_WORKFLOW.md**](PROJECT_WORKFLOW.md) *(Checkpoint hiện tại: Đã hoàn thành kiến trúc & lõi thử nghiệm Paper 1 → **Đang tới bước Tự thu thập dữ liệu thật** cho Vietjet Air & Sun PhuQuoc Airways).*
+> **Theo dõi tiến độ & quy trình làm việc nhóm:**  
+> - Xem nhanh trên GitHub (checkbox Markdown): [**PROJECT_WORKFLOW.md**](PROJECT_WORKFLOW.md)  
+> - Mở giao diện Dashboard tương tác (tick checkbox, chỉnh sửa mục chưa làm & kiến thức hướng dẫn): [**PROJECT_WORKFLOW.html**](PROJECT_WORKFLOW.html)  
+> *(Checkpoint hiện tại: Đã xong kiến trúc & lõi thử nghiệm Paper 1 → **Đang tới bước Tự thu thập dữ liệu thật** cho Vietjet Air & Sun PhuQuoc Airways).*
 
 ---
 
@@ -35,6 +38,7 @@ This repository serves as the unified research and engineering codebase for a th
 
 ```text
 .
+├── PROJECT_WORKFLOW.html                   # Dashboard tương tác (checkbox, kiến thức hướng dẫn, chỉnh sửa tiến độ)
 ├── PROJECT_WORKFLOW.md                     # Quy trình nhóm, tiến độ hiện tại & kế hoạch thu thập data / báo cáo
 ├── docs/
 │   └── 01_SYSTEM_SPECIFICATION.md          # Formal architecture, LaTeX math (C1-C4) & 3-paper roadmap

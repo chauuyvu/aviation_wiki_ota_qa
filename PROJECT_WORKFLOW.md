@@ -5,7 +5,8 @@
 **Repository:** https://github.com/chauuyvu/aviation_wiki_ota_qa  
 **Cập nhật lần cuối:** 2026-12-15
 
-> **Mục đích file này:** Giúp cả 2 thành viên nhìn vào là biết ngay **dự án đang dừng ở bước nào**, **phần nào đã xong**, **phần nào chưa làm**, **quy chuẩn thu thập dữ liệu thật**, và **lộ trình các việc cần làm tiếp theo để hoàn thiện báo cáo & 3 bài báo**.
+> **Mục đích file này:** Giúp cả 2 thành viên nhìn vào là biết ngay **dự án đang dừng ở bước nào**, **phần nào đã xong**, **phần nào chưa làm**, **quy chuẩn thu thập dữ liệu thật**, và **lộ trình các việc cần làm tiếp theo để hoàn thiện báo cáo & 3 bài báo**.  
+> **Bản giao diện tương tác (mở trực tiếp trên trình duyệt để tick checkbox, chỉnh sửa mục chưa làm & kiến thức hướng dẫn):** Mở file [**`PROJECT_WORKFLOW.html`**](PROJECT_WORKFLOW.html) sau khi `git pull`.
 
 ---
 
@@ -51,7 +52,15 @@
 
 ## 3. PHẦN ĐANG TỚI — KẾ HOẠCH TỰ THU THẬP DỮ LIỆU THẬT (CHƯA LÀM)
 
-### 3.1. Mục tiêu dữ liệu bắt buộc cho báo cáo
+### 3.1. Checklist thu thập dữ liệu bắt buộc (tick `[x]` khi hoàn thành)
+
+- [ ] **[Uy] Crawled Airline Info — Vietjet Air (`vietjetair.com`):** Lưu toàn bộ trang chính sách chính thức vào `data/raw/crawled/vietjet/` + ghi nguồn & ngày tải vào `data/raw/crawled/sources.csv`.
+- [ ] **[Huy] Crawled Airline Info — Sun PhuQuoc Airways (`sunphuquocairways.com`):** Lưu toàn bộ trang chính sách chính thức vào `data/raw/crawled/sun_phuquoc/` + ghi nguồn & ngày tải vào `data/raw/crawled/sources.csv`.
+- [ ] **[Uy] ~150 Airline Policy Records — Vietjet Air:** Tách thành `data/raw/policies/policies_vietjet.csv` (4 hạng vé × 2 nhóm tuyến `<7h` & `>=7h` × đầy đủ nghiệp vụ & Infobox số liệu).
+- [ ] **[Huy] ~150 Airline Policy Records — Sun PhuQuoc Airways:** Tách thành `data/raw/policies/policies_sunphuquoc.csv` (5 hạng vé × nhóm tuyến × đầy đủ nghiệp vụ & phụ phí) để gộp đủ **300 policy records**.
+- [ ] **[Uy] 50 câu FAQ thật — Vietjet Air:** Thu thập vào `data/raw/faq/faq_vietjet.csv` giữ nguyên cách hỏi thật & `source_url`.
+- [ ] **[Huy] 50 câu FAQ thật — Sun PhuQuoc Airways:** Thu thập vào `data/raw/faq/faq_sunphuquoc.csv` để gộp đủ **100 FAQ**.
+- [ ] **[Uy] 8–10 quy định chung CAAV (nút KG dùng chung):** Chuẩn hóa vào `data/raw/policies/caav_general.csv` (chất lỏng 100ml, pin lithium, CCCD/VNeID, cửa khởi hành 15p, chậm chuyến >5h).
 
 | Nguồn dữ liệu | Chỉ tiêu bắt buộc | Hãng bay mục tiêu | Thư mục lưu trong repo | Trạng thái |
 |---|---|---|---|---|
