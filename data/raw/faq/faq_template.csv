@@ -1,0 +1,3 @@
+faq_id,airline,category,fare_class_hint,question,official_answer,related_record_ids,tier_hint,source_url,captured_date
+FAQ_VJ_001,vietjet_air,carry_on_baggage,eco,"Vé Eco của Vietjet được mang bao nhiêu kg hành lý xách tay?","Hạng vé Eco của Vietjet Air được mang tối đa 7kg hành lý xách tay bao gồm 1 kiện chính (tối đa 56x36x23cm) và 1 túi nhỏ.",VJ_CARRYON_ECO_DOM_001,Tier 1,https://www.vietjetair.com,2026-12-15
+FAQ_SPA_001,sun_phuquoc_airways,checked_baggage,economy_classic,"Hạng phổ thông Sun PhuQuoc Airways có bao gồm hành lý ký gửi miễn phí không?","Hành khách hạng Phổ thông của Sun PhuQuoc Airways được miễn phí 1 kiện hành lý ký gửi tối đa 23kg với tổng kích thước 3 chiều không quá 158cm.",SPA_CHECKED_ECO_DOM_001,Tier 1,https://www.sunphuquocairways.com,2026-12-15

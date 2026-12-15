@@ -1,0 +1,3 @@
+doc_id,airline,category,title,source_url,local_file,captured_date,language
+VJ_CRAWL_001,vietjet_air,baggage,Dịch vụ hành lý Vietjet Air (ví dụ mẫu - xóa hoặc thay bằng dữ liệu thật),https://www.vietjetair.com,data/raw/crawled/vietjet/baggage.html,2026-12-15,vi
+SPA_CRAWL_001,sun_phuquoc_airways,baggage,Hành lý xách tay và ký gửi Sun PhuQuoc Airways (ví dụ mẫu),https://www.sunphuquocairways.com,data/raw/crawled/sun_phuquoc/baggage.html,2026-12-15,vi

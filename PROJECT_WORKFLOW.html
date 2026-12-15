@@ -442,8 +442,8 @@
 
     <div class="checkpoint-banner">
       <div>
-        <strong>CHECKPOINT HIỆN TẠI: Đang dừng trước Bước 2A-Real (Tự thu thập dữ liệu thật — CHƯA LÀM)</strong>
-        <small>Kiến trúc C1–C4 &amp; code lõi Paper 1 đã xong bản mẫu (156 trang 4 hãng cũ). Bước kế tiếp của 2 thành viên là thu thập dữ liệu thật của Vietjet Air &amp; Sun PhuQuoc Airways vào <code>data/raw/</code>.</small>
+        <strong>CHECKPOINT HIỆN TẠI: Đang dừng trước Bước 2A-Real (Huy phụ trách thu thập FULL dữ liệu thật — CHƯA LÀM)</strong>
+        <small>Kiến trúc C1–C4 &amp; code lõi Paper 1 đã xong bản mẫu. Bước kế tiếp: <strong>Lưu Gia Huy (@huy1108-h)</strong> thu thập đầy đủ dữ liệu thật của cả Vietjet Air &amp; Sun PhuQuoc Airways (+ CAAV) vào <code>data/raw/</code>; song song đó <strong>Vũ Châu Uy (@chauuyvu)</strong> chuẩn bị pipeline nạp &amp; RAG.</small>
       </div>
       <button class="btn btn-primary" onclick="toggleAllKnowledge()">Hiện / Ẩn toàn bộ Kiến thức hướng dẫn</button>
     </div>
@@ -545,7 +545,7 @@
   <div class="toast" id="toast">Đã lưu thay đổi!</div>
 
   <script>
-    const STORAGE_KEY = "aviation_wiki_ota_workflow_v1";
+    const STORAGE_KEY = "aviation_wiki_ota_workflow_v2";
 
     const DEFAULT_DATA = [
       {
@@ -613,18 +613,18 @@
       },
       {
         id: "p2_real",
-        title: "Giai đoạn 2A (DỮ LIỆU THẬT) — Tự thu thập dữ liệu Vietjet Air & Sun PhuQuoc Airways",
-        subtitle: "ĐANG DỪNG TẠI BƯỚC NÀY (CHƯA LÀM) — Bắt buộc hoàn thành để đồ án chạy đúng 100% dữ liệu thật.",
+        title: "Giai đoạn 2A (DỮ LIỆU THẬT) — Huy thu thập FULL dữ liệu Vietjet Air & Sun PhuQuoc Airways",
+        subtitle: "ĐANG DỪNG TẠI BƯỚC NÀY (CHƯA LÀM) — Lưu Gia Huy (@huy1108-h) phụ trách thu thập trọn bộ dữ liệu thật vào data/raw/ theo các file template có sẵn.",
         statusType: "now",
-        badgeText: "ĐANG TỚI · CHƯA LÀM",
+        badgeText: "ĐANG TỚI · HUY PHỤ TRÁCH",
         tasks: [
           {
             id: "t2r_1",
             done: false,
-            owner: "Uy",
+            owner: "Huy",
             title: "Thu thập Crawled Airline Info của Vietjet Air (vietjetair.com)",
-            desc: "Tải/lưu các trang chính sách chính thức (Điều kiện vé Eco/Deluxe/SkyBoss/SkyBoss Business, Hành lý, Biểu phí, Check-in, Điều lệ vận chuyển) vào data/raw/crawled/vietjet/ và ghi log vào sources.csv.",
-            knowledge: "Kiến thức & cách làm: Dùng Python (requests/BeautifulSoup hoặc Playwright) nếu trang không chặn, hoặc lưu trực tiếp HTML/Markdown/PDF từ trình duyệt (hoàn toàn hợp lệ cho nghiên cứu). Bắt buộc ghi rõ source_url và captured_date.",
+            desc: "Tải/lưu các trang chính sách chính thức (Điều kiện vé Eco/Deluxe/SkyBoss/SkyBoss Business, Hành lý, Biểu phí, Check-in, Điều lệ vận chuyển) vào data/raw/crawled/vietjet/ và ghi log vào data/raw/crawled/sources.csv.",
+            knowledge: "Kiến thức & cách làm: Dùng Python (requests/BeautifulSoup hoặc Playwright) nếu trang không chặn, hoặc lưu trực tiếp HTML/Markdown/PDF từ trình duyệt (hoàn toàn hợp lệ cho nghiên cứu). Bắt buộc ghi rõ source_url và captured_date vào sources.csv.",
             note: ""
           },
           {
@@ -639,9 +639,9 @@
           {
             id: "t2r_3",
             done: false,
-            owner: "Uy",
+            owner: "Huy",
             title: "Chuẩn hóa ~150 Policy Records thật của Vietjet Air",
-            desc: "Tách các điều khoản từ tài liệu chính thức thành file data/raw/policies/policies_vietjet.csv (4 hạng vé x 2 nhóm chặng <7h & >=7h x các nghiệp vụ hành lý/hoàn/đổi/check-in/no-show/phụ phí).",
+            desc: "Tách các điều khoản từ tài liệu chính thức thành file data/raw/policies/policies_vietjet.csv theo đúng cột trong policies_template.csv (4 hạng vé x 2 nhóm chặng <7h & >=7h x đầy đủ nghiệp vụ).",
             knowledge: "Kiến thức & cách làm: Mỗi dòng là 1 chính sách nguyên tử (atomic rule) có đủ các trường Infobox số học (weight_limit_kg, fee_vnd, dimensions_cm, refundable, changeable, deadline_min) và valid_from/valid_to.",
             note: ""
           },
@@ -650,23 +650,23 @@
             done: false,
             owner: "Huy",
             title: "Chuẩn hóa ~150 Policy Records thật của Sun PhuQuoc Airways",
-            desc: "Tách các điều khoản từ tài liệu chính thức thành file data/raw/policies/policies_sunphuquoc.csv (5 hạng vé x nhóm tuyến Nội địa/Đông Nam Á/Quốc tế x đầy đủ nghiệp vụ + phụ phí) để gộp đủ 300 policy records.",
-            knowledge: "Kiến thức & cách làm: Tách file riêng theo hãng trước khi gộp để 2 thành viên không bị xung đột Git (merge conflict). Giữ nhất quán ngôn ngữ tiếng Việt kèm thuật ngữ hạng vé chuẩn.",
+            desc: "Tách các điều khoản từ tài liệu chính thức thành file data/raw/policies/policies_sunphuquoc.csv theo đúng cột trong policies_template.csv (5 hạng vé x nhóm tuyến Nội địa/Đông Nam Á/Quốc tế) để gộp đủ 300 policy records.",
+            knowledge: "Kiến thức & cách làm: Dùng đúng file mẫu data/raw/policies/policies_template.csv (lưu UTF-8). Giữ nhất quán ngôn ngữ tiếng Việt kèm thuật ngữ hạng vé chuẩn.",
             note: ""
           },
           {
             id: "t2r_5",
             done: false,
-            owner: "Cả nhóm",
-            title: "Thu thập 100 câu hỏi–đáp FAQ thật (50 Vietjet + 50 Sun PhuQuoc)",
-            desc: "Lấy trực tiếp từ mục FAQ trên vietjetair.com (faq_vietjet.csv) và sunphuquocairways.com (faq_sunphuquoc.csv), gán nhãn category, related_record_ids và giữ nguyên source_url.",
+            owner: "Huy",
+            title: "Thu thập FULL 100 câu hỏi–đáp FAQ thật (50 Vietjet + 50 Sun PhuQuoc)",
+            desc: "Lấy trực tiếp từ mục FAQ trên vietjetair.com (faq_vietjet.csv) và sunphuquocairways.com (faq_sunphuquoc.csv) theo đúng cột trong faq_template.csv, giữ nguyên source_url.",
             knowledge: "Kiến thức & quy tắc chống thiên vị (Anti-Data-Leakage): Tuyệt đối giữ cách hỏi tự nhiên thật của người dùng/FAQ, không sửa câu hỏi theo từ điển đồng nghĩa trong code để kết quả đánh giá RAG khách quan.",
             note: ""
           },
           {
             id: "t2r_6",
             done: false,
-            owner: "Uy",
+            owner: "Huy",
             title: "Bổ sung 8–10 quy định chung CAAV làm nút liên kết KG dùng chung",
             desc: "Chuẩn hóa các quy định chung của Cục Hàng không VN (chất lỏng 100ml, pin lithium, CCCD/VNeID mức 2, đóng cửa khởi hành 15 phút, chậm chuyến >5h hoàn vé) vào data/raw/policies/caav_general.csv.",
             knowledge: "Kiến thức nền: Các quy định CAAV tạo ra các liên kết 1-hop KG (has_exception, requires, governed_by) giúp chứng minh lợi ích giảm chi phí bảo trì OTA và trả lời câu hỏi multi-hop.",
