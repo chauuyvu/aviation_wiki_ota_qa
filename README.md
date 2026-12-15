@@ -2,7 +2,9 @@
 
 > **Vietnamese Title:** *Một mô hình tri thức ngữ nghĩa dựa trên cấu trúc Wiki cho hệ thống hỏi đáp thông minh trong lĩnh vực đại lý du lịch trực tuyến (OTA).*
 
-**Authors:** Chau Uy Vu, Luu Gia Huy — Faculty of Information Technology, Saigon University, Ho Chi Minh City, Vietnam.
+**Authors:** Chau Uy Vu (`chauuyvu`), Luu Gia Huy (`huy1108-h`) — Faculty of Information Technology, Saigon University, Ho Chi Minh City, Vietnam.
+
+> **Theo dõi tiến độ & quy trình làm việc nhóm:** Xem trực tiếp tại [**PROJECT_WORKFLOW.md**](PROJECT_WORKFLOW.md) *(Checkpoint hiện tại: Đã hoàn thành kiến trúc & lõi thử nghiệm Paper 1 → **Đang tới bước Tự thu thập dữ liệu thật** cho Vietjet Air & Sun PhuQuoc Airways).*
 
 ---
 
@@ -33,6 +35,7 @@ This repository serves as the unified research and engineering codebase for a th
 
 ```text
 .
+├── PROJECT_WORKFLOW.md                     # Quy trình nhóm, tiến độ hiện tại & kế hoạch thu thập data / báo cáo
 ├── docs/
 │   └── 01_SYSTEM_SPECIFICATION.md          # Formal architecture, LaTeX math (C1-C4) & 3-paper roadmap
 ├── src/
