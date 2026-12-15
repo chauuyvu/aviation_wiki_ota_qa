@@ -1,0 +1,4 @@
+Knowledge Model,Acc@1,Recall@3,MRR,Cross-Airline Err (%),Temporal Err (%),1-Hop KG Reachability (%),Avg Latency (ms)
+Flat Policy Document Store,0.5333,0.8167,0.6625,18.33,31.67,0.0,0.631
+Wiki-Enriched Flat Store (C2 Only),0.6333,0.975,0.7972,6.67,31.67,0.0,0.866
+Aviation Semantic Tree + Wiki Model (C1+C2),1.0,1.0,1.0,0.0,0.0,100.0,1.32

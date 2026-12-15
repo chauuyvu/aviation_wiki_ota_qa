@@ -1,0 +1,13 @@
+Method,Tier,Precision@1,Recall@3,MRR
+Standard Flat RAG (Baseline),Tier 1 (Single-Condition),0.2667,0.5333,0.375
+Standard Flat RAG (Baseline),Tier 2 (Multi-Condition & Synonyms),0.0167,0.1333,0.0611
+Standard Flat RAG (Baseline),Tier 3 (Temporal & Cross-Airline Traps),0.15,0.2333,0.1889
+Wiki-Enriched Flat RAG (C2),Tier 1 (Single-Condition),0.4,1.0,0.7
+Wiki-Enriched Flat RAG (C2),Tier 2 (Multi-Condition & Synonyms),0.25,0.8333,0.5222
+Wiki-Enriched Flat RAG (C2),Tier 3 (Temporal & Cross-Airline Traps),0.5667,0.85,0.7
+Semantic Tree Only (C1+C2),Tier 1 (Single-Condition),0.3,1.0,0.5806
+Semantic Tree Only (C1+C2),Tier 2 (Multi-Condition & Synonyms),0.4,1.0,0.65
+Semantic Tree Only (C1+C2),Tier 3 (Temporal & Cross-Airline Traps),0.2333,0.9333,0.5278
+Proposed Semantic-aware RAG (C1+C2+C3),Tier 1 (Single-Condition),1.0,1.0,1.0
+Proposed Semantic-aware RAG (C1+C2+C3),Tier 2 (Multi-Condition & Synonyms),0.9167,1.0,0.9472
+Proposed Semantic-aware RAG (C1+C2+C3),Tier 3 (Temporal & Cross-Airline Traps),0.9333,0.9333,0.9333

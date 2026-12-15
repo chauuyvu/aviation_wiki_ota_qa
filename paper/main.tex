@@ -1,0 +1,298 @@
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{algorithmic}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{url}
+\usepackage{tikz}
+\usetikzlibrary{shapes.geometric, arrows.meta, positioning, fit}
+
+\def\BibTeX{{\rm B\kern-.05em{\sc i\kern-.025em b}\kern-.08em
+    T\kern-.1667em\lower.7ex\hbox{E}\kern-.125emX}}
+
+\begin{document}
+
+\title{An Aviation Wiki-Based Semantic Knowledge Framework for Intelligent Question Answering in Online Travel Agency Systems}
+
+\author{
+\IEEEauthorblockN{Chau Uy Vu}
+\IEEEauthorblockA{\textit{Faculty of Information Technology}\\
+\textit{Saigon University}\\
+Ho Chi Minh City, Vietnam\\
+vu.cu@sgu.edu.vn}
+\and
+\IEEEauthorblockN{Luu Gia Huy}
+\IEEEauthorblockA{\textit{Faculty of Information Technology}\\
+\textit{Saigon University}\\
+Ho Chi Minh City, Vietnam\\
+huy.lg@sgu.edu.vn}
+}
+
+\maketitle
+
+\begin{abstract}
+Online Travel Agency (OTA) platforms handle high volumes of customer advisory inquiries regarding airline baggage allowances, ticket refundability, rescheduling fees, check-in deadlines, and regulatory exceptions. These operational policies vary substantially across carriers, fare tiers, route types, and effective validity periods. While Large Language Models (LLMs) paired with standard flat Retrieval-Augmented Generation (RAG) show promise for domain question answering (QA), unstructured chunking and flat vector retrieval routinely suffer from cross-policy interference across airlines, temporal insensitivity to superseded rules, loss of taxonomic context, and incomplete multi-hop coverage of linked fees and exceptions. To address these limitations, this paper proposes an \textbf{Aviation Wiki-Based Semantic Knowledge Framework} tailored for intelligent QA in OTA systems. First, we formalize a five-level \textbf{Aviation Semantic Tree} ($T$) to organize carrier and civil aviation policies with explicit temporal metadata. Second, we introduce a \textbf{Wiki-Style Semantic Knowledge Representation} ($W$) that structures each policy node with typed infobox attributes, bilingual redirects/synonyms, and typed cross-links that automatically induce a lightweight Knowledge Graph ($G$) without heavy ontology engineering overhead. Third, we design a \textbf{Semantic-Aware Hybrid RAG} pipeline combining multi-carrier/temporal Natural Language Understanding (NLU), deterministic tree pruning with hierarchical relaxation, constrained hybrid dense--lexical retrieval, bounded 1-hop KG expansion, and grounded LLM generation with explicit citations and abstention. Finally, we establish a leakage-free, four-tier experimental evaluation protocol covering NLU accuracy, retrieval precision/error rates, and end-to-end answer faithfulness against zero-shot LLM, flat RAG, and ablation baselines.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Aviation Semantic Tree, Wiki-Based Knowledge Representation, Lightweight Knowledge Graph, Semantic-Aware RAG, Online Travel Agency (OTA), Question Answering, Large Language Models.
+\end{IEEEkeywords}
+
+\section{Introduction}
+Online Travel Agency (OTA) platforms serve as unified customer-facing intermediaries aggregating flight inventory and fare policies from multiple domestic and international airlines. In daily OTA advisory operations, passengers frequently ask intricate, multi-conditional questions concerning carry-on and checked baggage limits, refund eligibility, ticket change penalties, check-in cutoff times, and special restrictions such as liquid allowances or no-show fees. Providing inaccurate answers directly causes financial disputes, denied boarding, and loss of customer trust.
+
+Traditional rule-based OTA chatbots rely on rigid intent trees that fail to generalize to colloquial phrasing, abbreviations, and comparative customer queries. Conversely, standalone Large Language Models (LLMs) frequently hallucinate outdated or conflated airline rules when queried on time-sensitive operational tariffs~\cite{huang2025survey}. Retrieval-Augmented Generation (RAG)~\cite{lewis2020rag} has become the standard paradigm for grounding LLMs in external corpora; however, conventional ``flat'' RAG pipelines---which split policy documents into uniform text chunks and retrieve top-$k$ passages via dense similarity---exhibit four structural bottlenecks in OTA aviation advisory:
+
+\begin{itemize}
+    \item \textbf{Cross-Policy Interference:} Policy descriptions across competing carriers (e.g., Vietnam Airlines, Vietjet Air, Bamboo Airways, and Vietravel Airlines) share highly overlapping lexical and semantic phrasing (e.g., ``Economy Saver carry-on baggage''), causing flat retrievers to surface rules from the wrong carrier or fare class.
+    \item \textbf{Temporal Insensitivity:} Airline tariff conditions are revised periodically. Flat vector search lacks deterministic temporal scoping to separate currently active rules (e.g., 2025--2026) from superseded historical rules (e.g., 2022--2024).
+    \item \textbf{Loss of Taxonomic and Structured Context:} Arbitrary chunking breaks parent--child inheritance between general carrier/authority regulations and fare-specific exceptions, while scattering structured numeric attributes (weight limits, VND fees, cutoff minutes).
+    \item \textbf{Incomplete Cross-Rule Coverage:} Real passenger inquiries frequently span linked policies (e.g., carry-on weight allowance combined with cabin dimension limits, oversize fees, or aviation security liquid restrictions), which single-passage flat retrieval often misses.
+\end{itemize}
+
+To overcome these challenges, this paper introduces an \textbf{Aviation Wiki-Based Semantic Knowledge Framework} for intelligent QA in OTA systems. Our primary contributions are fourfold:
+
+\begin{enumerate}
+    \item \textbf{C1 --- Aviation Semantic Tree Model:} We formalize aviation regulations into a five-level directed rooted tree $T = (V, E_{\text{hier}}, M)$ enriched with carrier, service, fare-class, route-scope, and temporal validity metadata $[t_{\text{start}}, t_{\text{end}}]$ to enforce deterministic policy scoping.
+    \item \textbf{C2 --- Wiki-Style Semantic Knowledge Representation:} We design a human-maintainable Wiki page schema encoding concepts, categories, typed infobox attributes, bilingual synonyms/redirects, and typed semantic cross-links that induce a lightweight Knowledge Graph $G$ without heavyweight OWL/RDF ontology construction.
+    \item \textbf{C3 --- Semantic-Aware Hybrid RAG:} We propose a five-stage inference pipeline integrating multi-entity/temporal NLU, deterministic Semantic Tree pruning with controlled hierarchical fallback, constrained hybrid retrieval (multilingual dense embeddings + BM25), bounded 1-hop KG expansion, and citation-grounded LLM generation.
+    \item \textbf{C4 --- Multi-Tier Experimental Evaluation:} We define a rigorous, leakage-free four-tier benchmark (single-condition, colloquial/multi-condition, temporal/cross-airline traps, and multi-hop KG exceptions) evaluating NLU, retrieval quality, and end-to-end answer faithfulness across seven baseline and ablation architectures.
+\end{enumerate}
+
+\section{Related Work}
+
+\subsection{Domain-Specific Question Answering with RAG}
+RAG mitigates parametric hallucination by conditioning LLM outputs on retrieved external evidence~\cite{lewis2020rag,gao2024rag}. In regulatory and customer-advisory domains, dense passage retrieval~\cite{karpukhin2020dpr} and multilingual neural encoders~\cite{wang2024me5} outperform pure lexical matching (BM25~\cite{robertson2009bm25}) on paraphrased queries, yet still struggle with strict metadata constraints, temporal versioning, and numerical fidelity. Moreover, Liu et al.~\cite{liu2024lost} demonstrate that LLMs degrade when relevant evidence is diluted inside long or noisy context windows, underscoring the need for high-precision, pre-pruned retrieval prior to generation.
+
+\subsection{Structured Knowledge, Semantic Trees, and Lightweight KGs}
+To overcome the structural blindness of flat chunking, recent studies incorporate hierarchical trees (e.g., RAPTOR~\cite{sarthi2024raptor}) and Knowledge Graphs (e.g., GraphRAG~\cite{edge2024graphrag}) into retrieval pipelines. While full ontology-driven KGs capture rich relational semantics, they incur high schema-engineering and maintenance costs in fast-changing commercial domains such as OTA operations. Conversely, pure hierarchical trees enforce clean taxonomic scoping but cannot represent horizontal cross-cutting rules (e.g., security liquid restrictions or no-show penalties shared across fare tiers). Our framework bridges both paradigms by adopting a \textit{Wiki-style representation}: OTA domain specialists maintain structured Wiki pages with typed infoboxes and lightweight cross-links, which simultaneously populate a deterministic Semantic Tree for pruning and a lightweight KG for bounded 1-hop exception expansion.
+
+\section{The Proposed Semantic Knowledge Framework}
+
+\subsection{System Architecture Overview}
+As illustrated in Fig.~\ref{fig:architecture}, the framework decouples offline Wiki knowledge curation from online semantic-aware inference:
+\begin{itemize}
+    \item \textbf{Offline Knowledge Structuring (C1 + C2):} Raw carrier tariff bulletins and Civil Aviation Authority of Vietnam (CAAV) rules are authored as schema-validated Wiki pages, indexed simultaneously into the Aviation Semantic Tree ($T$), a lightweight NetworkX Knowledge Graph ($G$), a BM25 lexical index, and a multilingual dense vector store (FAISS / PostgreSQL \texttt{pgvector}).
+    \item \textbf{Online Semantic-Aware Inference (C3):} Incoming OTA customer queries pass through Hybrid NLU, deterministic tree pruning, constrained hybrid scoring, bounded 1-hop KG expansion, and grounded LLM generation with mandatory source citations and abstention safeguards.
+\end{itemize}
+
+\begin{figure*}[t]
+\centering
+\begin{tikzpicture}[
+    node distance=0.55cm and 0.65cm,
+    box/.style={rectangle, rounded corners=3pt, draw=black!75, fill=blue!6, very thick, minimum height=0.85cm, align=center, font=\footnotesize},
+    store/.style={rectangle, rounded corners=2pt, draw=black!75, fill=green!8, thick, minimum height=0.75cm, align=center, font=\footnotesize},
+    arrow/.style={-{Stealth[length=2.2mm]}, thick}
+]
+    % Online Pipeline
+    \node[box, fill=gray!12, text width=1.8cm] (query) {OTA User\\Query $q$};
+    \node[box, right=of query, text width=2.2cm] (nlu) {1. Hybrid NLU\\$E(q), t_{\text{ref}}, I(q)$};
+    \node[box, right=of nlu, text width=2.4cm] (prune) {2. Semantic Tree\\Pruning $P(T, E, t)$};
+    \node[box, right=of prune, text width=2.5cm] (hybrid) {3. Constrained Hybrid\\Dense + BM25};
+    \node[box, right=of hybrid, text width=2.3cm] (kg) {4. Bounded 1-Hop\\KG Expansion};
+    \node[box, fill=orange!12, right=of kg, text width=2.2cm] (llm) {5. Grounded LLM\\+ Citations};
+
+    % Offline Knowledge Layer
+    \node[store, below=0.95cm of nlu, text width=2.5cm] (redirects) {Wiki Redirects\\\& Synonyms ($\mathcal{S}$)};
+    \node[store, below=0.95cm of prune, text width=2.6cm] (tree) {Aviation Semantic\\Tree $T=(V, E_{\text{hier}}, M)$};
+    \node[store, below=0.95cm of hybrid, text width=2.6cm] (vec) {Contextualized Index\\Dense + BM25};
+    \node[store, below=0.95cm of kg, text width=2.6cm] (graph) {Wiki-Induced KG\\$G=(V, E_{\text{hier}} \cup E_{\text{rel}})$};
+    \node[store, below=0.95cm of llm, text width=2.3cm] (infobox) {Structured Wiki\\Infoboxes ($\mathcal{A}$)};
+
+    % Online Arrows
+    \draw[arrow] (query) -- (nlu);
+    \draw[arrow] (nlu) -- (prune);
+    \draw[arrow] (prune) -- (hybrid);
+    \draw[arrow] (hybrid) -- (kg);
+    \draw[arrow] (kg) -- (llm);
+
+    % Knowledge Support Arrows
+    \draw[arrow, dashed] (redirects) -- (nlu);
+    \draw[arrow, dashed] (tree) -- (prune);
+    \draw[arrow, dashed] (vec) -- (hybrid);
+    \draw[arrow, dashed] (graph) -- (kg);
+    \draw[arrow, dashed] (infobox) -- (llm);
+\end{tikzpicture}
+\caption{Overall architecture of the proposed Aviation Wiki-Based Semantic Knowledge Framework for OTA Question Answering, coupling offline Wiki-based structured knowledge (C1--C2) with online Semantic-Aware Hybrid RAG inference (C3).}
+\label{fig:architecture}
+\end{figure*}
+
+\subsection{Aviation Semantic Tree Model (C1)}
+We model the aviation regulatory repository as a directed rooted tree with attached policy metadata:
+\begin{equation*}
+    T = (V, E_{\text{hier}}, M)
+\end{equation*}
+where $V = V_{\text{int}} \cup V_{\text{leaf}}$ is partitioned into five semantic levels:
+\begin{itemize}
+    \item \textbf{Level 0 (Root):} Domain root (\texttt{aviation}).
+    \item \textbf{Level 1 (Carrier / Authority):} Commercial carriers (\texttt{vietnam\_airlines}, \texttt{vietjet\_air}, \texttt{bamboo\_airways}, \texttt{vietravel\_airlines}) and shared civil aviation regulations (\texttt{caav\_general}).
+    \item \textbf{Level 2 (Service Domain):} Operational categories (\texttt{carry\_on\_baggage}, \texttt{checked\_baggage}, \texttt{ticket\_refund}, \texttt{ticket\_change}, \texttt{checkin\_policy}, \texttt{special\_rules}).
+    \item \textbf{Level 3 (Condition / Fare Tier):} Fare classes (\texttt{economy\_saver}, \texttt{economy\_flex}, \texttt{business}, \texttt{general}) and route scope (\texttt{domestic}, \texttt{international}).
+    \item \textbf{Level 4 (Versioned Policy Leaves, $V_{\text{leaf}}$):} Atomic, time-versioned regulation nodes.
+\end{itemize}
+
+Each leaf node $v \in V_{\text{leaf}}$ preserves its ancestor path $\text{Path}(v) = (v_0, v_1, \dots, v_4 = v)$ via $E_{\text{hier}}$ and carries a deterministic metadata tuple:
+\begin{equation*}
+    M(v) = \big\langle \text{airline}(v),\, \text{service}(v),\, \text{fare}(v),\, \text{route}(v),\, t_{\text{start}}(v),\, t_{\text{end}}(v),\, \text{status}(v) \big\rangle
+\end{equation*}
+where $[t_{\text{start}}(v), t_{\text{end}}(v)]$ specifies the valid effective period and $\text{status}(v) \in \{\texttt{active}, \texttt{superseded}\}$.
+
+\subsection{Wiki-Style Knowledge Representation \& Lightweight KG (C2)}
+Every policy leaf and auxiliary rule concept $v \in V$ is authored as a structured Wiki page:
+\begin{equation*}
+    W(v) = \big\langle \text{id}_v,\, \text{title}_v,\, \mathcal{C}_v,\, \mathcal{A}_v,\, \mathcal{S}_v,\, \mathcal{L}_v,\, \text{body}_v \big\rangle
+\end{equation*}
+where $\mathcal{C}_v$ denotes multi-dimensional categories, $\mathcal{A}_v$ is a typed \textit{Infobox} storing exact verifiable fields (e.g., \texttt{weight\_limit\_kg}, \texttt{fee\_vnd}, \texttt{refundable}, \texttt{deadline\_before\_departure\_min}), $\mathcal{S}_v$ is a set of bilingual redirects and colloquial synonyms (e.g., ``VNA'', ``SkyBoss'', ``h\`{a}nh l\'{y} x\'{a}ch tay'', ``carry-on''), and $\mathcal{L}_v \subseteq \{v\} \times \mathcal{R} \times V$ is a set of typed semantic cross-links with relation vocabulary:
+\begin{equation*}
+    \mathcal{R} = \{\texttt{requires},\, \texttt{related\_fee},\, \texttt{has\_exception},\, \texttt{supersedes},\, \texttt{governed\_by},\, \texttt{see\_also}\}.
+\end{equation*}
+The Wiki cross-links automatically induce a lightweight Knowledge Graph:
+\begin{equation*}
+    G = (V,\; E_{\text{hier}} \cup E_{\text{rel}}), \qquad E_{\text{rel}} = \bigcup_{v \in V} \mathcal{L}_v.
+\end{equation*}
+For dense and lexical indexing, each page is serialized into a contextualized representation $c_v = \text{Serialize}(\text{Path}(v), \text{title}_v, \mathcal{A}_v, \mathcal{S}_v, \text{body}_v)$ and mapped to a dense vector $\mathbf{e}_v = \text{Enc}(c_v) \in \mathbb{R}^d$.
+
+\subsection{Semantic-Aware Hybrid RAG Pipeline (C3)}
+
+\subsubsection{Multi-Carrier and Temporal Hybrid NLU}
+Given an OTA user query $q$ submitted at timestamp $t_q$, the Hybrid NLU module extracts structured constraints:
+\begin{equation*}
+    E(q) = \big\langle \mathcal{A}_q,\, \mathcal{S}_q,\, \mathcal{F}_q,\, r_q,\, t_{\text{ref}},\, I(q) \big\rangle
+\end{equation*}
+where $\mathcal{A}_q$ identifies the \textit{target} carrier(s) (distinguishing the queried carrier from background competitors mentioned in comparative traps), $\mathcal{S}_q$ and $\mathcal{F}_q$ capture target service domains and fare tiers normalized via Wiki redirects $\mathcal{S}$, $t_{\text{ref}}$ resolves explicit historical references (defaulting to $t_q$), and $I(q)$ classifies the query intent (\texttt{single\_policy}, \texttt{multi\_condition}, \texttt{comparative}, \texttt{temporal\_diff}, or \texttt{exception\_or\_fee}).
+
+\subsubsection{Deterministic Semantic Tree Pruning}
+Rather than searching the entire corpus, the framework deterministically prunes the Semantic Tree to isolate the admissible leaf subspace $V_{\text{cand}}$:
+\begin{equation}
+    V_{\text{cand}} = P(T, E(q), t_{\text{ref}}) = \Big\{ v \in V_{\text{leaf}} \;\Big|\; \text{Match}_{\text{tree}}(v, E(q)) \;\land\; t_{\text{start}}(v) \le t_{\text{ref}} \le t_{\text{end}}(v) \Big\}
+    \label{eq:pruning}
+\end{equation}
+where $\text{Match}_{\text{tree}}(v, E(q))$ enforces carrier scoping ($\text{airline}(v) \in \mathcal{A}_q \cup \{\texttt{caav\_general}\}$ when $\mathcal{A}_q \neq \emptyset$), service scoping ($\text{service}(v) \in \mathcal{S}_q$ when $\mathcal{S}_q \neq \emptyset$), and fare scoping ($\text{fare}(v) \in \mathcal{F}_q \cup \{\texttt{general}\}$ when $\mathcal{F}_q \neq \emptyset$). If $V_{\text{cand}} = \emptyset$ due to an over-constrained fare filter, a controlled \textit{Hierarchical Relaxation} drops the deepest constraint (\texttt{fare}, then \texttt{service}) while strictly preserving carrier and temporal boundaries.
+
+\subsubsection{Constrained Hybrid Dense--Lexical Scoring}
+Within $V_{\text{cand}}$, candidate policies are ranked by combining multilingual dense cosine similarity with min--max normalized BM25 lexical relevance:
+\begin{equation}
+    \text{Score}(q, v) = \alpha \cdot \frac{\mathbf{e}_q \cdot \mathbf{e}_v}{\|\mathbf{e}_q\|\,\|\mathbf{e}_v\|} + (1 - \alpha) \cdot \widetilde{\text{BM25}}(q, c_v), \quad \forall v \in V_{\text{cand}}
+    \label{eq:hybrid_score}
+\end{equation}
+where $\mathbf{e}_q = \text{Enc}(q_{\text{norm}})$ and $\alpha \in [0,1]$ balances semantic and exact-term matching. The top-$k$ leaves form $V_{\text{top-}k}$.
+
+\subsubsection{Bounded 1-Hop Lightweight KG Expansion}
+To handle cross-cutting exceptions and surcharges without diluting precision on simple queries, the system expands $V_{\text{top-}k}$ by at most $m$ temporally valid 1-hop neighbors along $E_{\text{rel}}$ whose semantic relevance to $q$ exceeds threshold $\tau_{\text{kg}}$:
+\begin{equation}
+    V_{\text{exp}} = \Big\{ u \in V \;\Big|\; \exists v \in V_{\text{top-}k},\, (v, r, u) \in E_{\text{rel}},\, \text{Sim}(\mathbf{e}_q, \mathbf{e}_u) \ge \tau_{\text{kg}},\, t_{\text{start}}(u) \le t_{\text{ref}} \le t_{\text{end}}(u) \Big\}
+    \label{eq:kg_expansion}
+\end{equation}
+The final grounded context set is $V_{\text{ctx}} = V_{\text{top-}k} \cup \operatorname{TopM}(V_{\text{exp}})$.
+
+\subsubsection{Structured Grounded LLM Generation}
+Each node $v \in V_{\text{ctx}}$ is serialized into a structured prompt block exposing its \texttt{page\_id}, $\text{Path}(v)$, effective validity dates, typed Infobox fields $\mathcal{A}_v$, policy body, and KG relation label. The LLM backbone is instructed to synthesize answers exclusively from $V_{\text{ctx}}$, cite exact \texttt{[page\_id]} identifiers and validity windows, verify numeric quantities against the Infobox, and abstain whenever evidence is insufficient.
+
+\section{Experimental Design and Evaluation Protocol (C4)}
+
+\subsection{Aviation Wiki Knowledge Base and Leakage-Free Benchmark}
+We construct a curated, Vietnamese-consistent Aviation Wiki Knowledge Base covering four commercial carriers operating in Vietnam (\textit{Vietnam Airlines}, \textit{Vietjet Air}, \textit{Bamboo Airways}, and \textit{Vietravel Airlines}) alongside general CAAV aviation security rules. The corpus comprises 120 core versioned policy leaves (4 carriers $\times$ 5 service domains $\times$ 3 fare classes $\times$ 2 validity periods: active 2025--2026 and superseded 2022--2024) plus 30--40 auxiliary Wiki concept pages (liquid restrictions, cabin dimensions, oversize/overweight fees, no-show penalties, credit-shell rules, boarding gate cutoffs, and travel document requirements), totaling $\sim$155 Wiki pages organized under a 200+ node Semantic Tree with 300+ typed KG links.
+
+To avoid synthetic data leakage, we compile an independent benchmark of $N = 240$ natural OTA customer queries (60 per tier) authored independently of the internal synonym lexicon and stratified into four difficulty tiers:
+\begin{itemize}
+    \item \textbf{Tier 1 (Single-Condition Direct):} Unambiguous single-carrier, single-service active queries.
+    \item \textbf{Tier 2 (Multi-Condition \& Colloquial):} Natural Vietnamese phrasing, abbreviations, and implicit fare references (e.g., cheapest ticket tier).
+    \item \textbf{Tier 3 (Temporal \& Cross-Airline Traps):} Queries contrasting historical (2023) vs.\ active (2026) regulations, or mentioning a competitor carrier before asking about the target airline.
+    \item \textbf{Tier 4 (Multi-Hop KG Exceptions \& Fees):} Inquiries requiring joint retrieval of a primary fare policy and a 1-hop KG-linked rule (e.g., carry-on baggage plus 100\,ml liquid restrictions or ticket rescheduling plus no-show penalties).
+\end{itemize}
+
+\subsection{Baselines, Ablations, and Evaluation Metrics}
+All retrieval-based and generative systems share the exact same multilingual dense encoder (e.g., \texttt{intfloat/multilingual-e5-small}) and LLM backbone (\texttt{temperature = 0.0}) to ensure fair comparison across seven configurations:
+(1) \textbf{Zero-Shot LLM}, (2) \textbf{BM25 Flat RAG}, (3) \textbf{Dense Flat RAG}, (4) \textbf{Hybrid Flat RAG (BM25 + Dense)}, (5) \textbf{Ablation: Wiki-Enriched Flat RAG (C2)}, (6) \textbf{Ablation: Semantic Tree + Wiki RAG (C1+C2)}, and (7) \textbf{Proposed Semantic-Aware RAG (Full C1+C2+C3)}.
+
+Performance is assessed across three evaluation levels:
+\begin{enumerate}
+    \item \textbf{NLU Accuracy:} Carrier F1, Service F1, Fare F1, Temporal Accuracy, and Intent Accuracy.
+    \item \textbf{Retrieval Quality:} Precision@1, Recall@3, MRR, NDCG@5, Cross-Airline Error (\%), Temporal Error (\%), Multi-Hop Coverage (\%), and Retrieval Latency (ms).
+    \item \textbf{End-to-End QA Quality:} RAGAS metrics~\cite{es2024ragas} (Context Precision, Context Recall, Faithfulness, Answer Relevancy), Key-Fact/Numeric Accuracy (\%), Hallucination Rate (\%), and End-to-End Latency (s), verified via paired bootstrap significance testing ($p < 0.01$).
+\end{enumerate}
+
+\subsection{Experimental Results (Pending Step 2 Execution)}
+Tables~\ref{tab:retrieval_results} and~\ref{tab:qa_results} define the exact reporting structure that will be automatically populated from the measured experimental runs in Phase~2 (intentionally left unpopulated in this specification draft to maintain strict empirical integrity).
+
+\begin{table*}[t]
+\centering
+\caption{Retrieval and Error-Rate Comparison Across Baselines and Ablations ($N = 240$ Queries; Populated Upon Phase~2 Execution)}
+\label{tab:retrieval_results}
+\begin{tabular}{lccccccc}
+\toprule
+\textbf{Method} & \textbf{P@1} & \textbf{R@3} & \textbf{MRR} & \textbf{Cross-Air.\ Err (\%)} & \textbf{Temp.\ Err (\%)} & \textbf{Multi-Hop Cov.\ (\%)} & \textbf{Lat.\ (ms)} \\
+\midrule
+BM25 Flat RAG (B2) & -- & -- & -- & -- & -- & -- & -- \\
+Dense Flat RAG (B3) & -- & -- & -- & -- & -- & -- & -- \\
+Hybrid Flat RAG (B4) & -- & -- & -- & -- & -- & -- & -- \\
+\midrule
+Wiki-Enriched Flat RAG (C2) & -- & -- & -- & -- & -- & -- & -- \\
+Semantic Tree + Wiki RAG (C1+C2) & -- & -- & -- & -- & -- & -- & -- \\
+\textbf{Proposed Semantic-Aware RAG (C1+C2+C3)} & \textbf{--} & \textbf{--} & \textbf{--} & \textbf{--} & \textbf{--} & \textbf{--} & \textbf{--} \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{table}[t]
+\centering
+\caption{End-to-End QA Evaluation via RAGAS and Factual Verification (Populated Upon Phase~2 Execution)}
+\label{tab:qa_results}
+\resizebox{\columnwidth}{!}{
+\begin{tabular}{lcccccc}
+\toprule
+\textbf{Method} & \textbf{Ctx.\ P} & \textbf{Ctx.\ R} & \textbf{Faith.} & \textbf{Ans.\ Rel.} & \textbf{Fact Acc.} & \textbf{Lat.\ (s)} \\
+\midrule
+Zero-Shot LLM (B1) & N/A & N/A & -- & -- & -- & -- \\
+Dense Flat RAG (B3) & -- & -- & -- & -- & -- & -- \\
+Hybrid Flat RAG (B4) & -- & -- & -- & -- & -- & -- \\
+\textbf{Proposed (C1--C3)} & \textbf{--} & \textbf{--} & \textbf{--} & \textbf{--} & \textbf{--} & \textbf{--} \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\section{Conclusion and Future Work}
+This paper presented an \textbf{Aviation Wiki-Based Semantic Knowledge Framework} designed for intelligent question answering in Online Travel Agency (OTA) systems. By unifying a five-level Aviation Semantic Tree (C1), a human-maintainable Wiki-style representation with typed infoboxes and lightweight KG cross-links (C2), and a five-stage Semantic-Aware Hybrid RAG pipeline (C3), the framework systematically addresses cross-policy interference, temporal insensitivity, taxonomic context fragmentation, and multi-hop exception omission.
+
+As part of our broader three-stage research roadmap, this Wiki-based semantic knowledge model and Semantic-Aware RAG architecture establish the verified domain-knowledge foundation for our next stage of work: developing a \textbf{Domain-Knowledge-Grounded OTA AI Agent} capable of multi-turn clarification, tool-augmented operational workflows (PNR lookup, refund/rescheduling fee calculation, and ancillary baggage booking), and strict policy-compliance guardrails grounded in Wiki infobox rules.
+
+\begin{thebibliography}{10}
+\bibitem{huang2025survey}
+L.~Huang, W.~Yu, W.~Ma, W.~Zhong, Z.~Feng, H.~Wang, Q.~Chen, W.~Peng, X.~Feng, B.~Qin, and T.~Liu, ``A survey on hallucination in large language models: Principles, taxonomy, challenges, and open questions,'' \textit{ACM Trans. Inf. Syst.}, vol.~43, no.~2, Art.~no.~42, pp.~1--55, Mar.~2025.
+
+\bibitem{lewis2020rag}
+P.~Lewis \textit{et al.}, ``Retrieval-augmented generation for knowledge-intensive NLP tasks,'' in \textit{Proc. Adv. Neural Inf. Process. Syst. (NeurIPS)}, vol.~33, 2020, pp.~9459--9474.
+
+\bibitem{gao2024rag}
+Y.~Gao \textit{et al.}, ``Retrieval-augmented generation for large language models: A survey,'' \textit{arXiv preprint arXiv:2312.10997}, 2024.
+
+\bibitem{edge2024graphrag}
+D.~Edge \textit{et al.}, ``From local to global: A Graph RAG approach to query-focused summarization,'' \textit{arXiv preprint arXiv:2404.16130}, 2024.
+
+\bibitem{sarthi2024raptor}
+P.~Sarthi \textit{et al.}, ``RAPTOR: Recursive abstractive processing for tree-organized retrieval,'' in \textit{Proc. Int. Conf. Learn. Represent. (ICLR)}, 2024.
+
+\bibitem{liu2024lost}
+N.~F.~Liu \textit{et al.}, ``Lost in the middle: How language models use long contexts,'' \textit{Trans. Assoc. Comput. Linguist. (TACL)}, vol.~12, pp.~157--173, 2024.
+
+\bibitem{karpukhin2020dpr}
+V.~Karpukhin \textit{et al.}, ``Dense passage retrieval for open-domain question answering,'' in \textit{Proc. Conf. Empir. Methods Nat. Lang. Process. (EMNLP)}, 2020, pp.~6769--6781.
+
+\bibitem{es2024ragas}
+S.~Es, J.~James, L.~Espinosa-Anke, and S.~Schockaert, ``RAGAS: Automated evaluation of retrieval augmented generation,'' in \textit{Proc. 18th Conf. Eur. Chapter Assoc. Comput. Linguist. (EACL): System Demonstrations}, 2024, pp.~150--158.
+
+\bibitem{robertson2009bm25}
+S.~Robertson and H.~Zaragoza, ``The probabilistic relevance framework: BM25 and beyond,'' \textit{Found. Trends Inf. Retr.}, vol.~3, no.~4, pp.~333--389, 2009.
+
+\bibitem{wang2024me5}
+L.~Wang, N.~Yang, X.~Huang, L.~Yang, R.~Majumder, and F.~Wei, ``Multilingual E5 text embeddings: A technical report,'' \textit{arXiv preprint arXiv:2402.05672}, 2024.
+\end{thebibliography}
+
+\end{document}

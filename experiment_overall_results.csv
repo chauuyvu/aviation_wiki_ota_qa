@@ -1,0 +1,5 @@
+Method,Precision@1,Recall@3,MRR,Cross-Airline Err (%),Temporal Err (%),Avg Latency (ms)
+Standard Flat RAG (Baseline),0.1444,0.3,0.2083,35.56,40.0,0.461
+Wiki-Enriched Flat RAG (C2),0.4056,0.8944,0.6407,5.56,55.56,0.505
+Semantic Tree Only (C1+C2),0.3111,0.9778,0.5861,2.22,0.0,0.122
+Proposed Semantic-aware RAG (C1+C2+C3),0.95,0.9778,0.9602,2.22,0.0,0.639

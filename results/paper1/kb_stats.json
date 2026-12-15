@@ -1,0 +1,98 @@
+{
+  "semantic_tree": {
+    "total_tree_nodes": 274,
+    "hierarchical_edges": 273,
+    "depth": 4,
+    "nodes_by_level": {
+      "L0": 1,
+      "L1": 5,
+      "L2": 26,
+      "L3": 86,
+      "L4": 156
+    },
+    "avg_branching_factor": 2.314,
+    "total_leaves": 156,
+    "core_leaves": 120,
+    "auxiliary_leaves": 36,
+    "is_valid_tree": true
+  },
+  "lightweight_kg": {
+    "kg_nodes": 156,
+    "kg_semantic_edges": 540,
+    "unified_graph_nodes": 274,
+    "unified_graph_total_edges": 813,
+    "edges_by_relation": {
+      "governed_by": 60,
+      "has_exception": 124,
+      "related_fee": 120,
+      "requires": 100,
+      "see_also": 76,
+      "supersedes": 60
+    },
+    "avg_out_degree": 3.462,
+    "avg_in_degree": 3.462,
+    "simple_graph_density": 0.0223,
+    "weakly_connected_components": 2,
+    "top_auxiliary_hubs": [
+      {
+        "page_id": "CAAV_DELAY_COMPENSATION_RULE",
+        "dependent_policies": 52,
+        "title": "Quyền lợi hành khách khi chuyến bay bị chậm hoặc hủy chuyến (Thông tư Bộ GTVT / CAAV)"
+      },
+      {
+        "page_id": "CAAV_LITHIUM_BATTERY_RULE",
+        "dependent_policies": 48,
+        "title": "Quy định mang pin Lithium và sạc dự phòng trên máy bay (CAAV)"
+      },
+      {
+        "page_id": "CAAV_ID_DOCUMENT_DOMESTIC",
+        "dependent_policies": 28,
+        "title": "Quy định giấy tờ tùy thân khi làm thủ tục chuyến bay nội địa (CAAV)"
+      },
+      {
+        "page_id": "CAAV_BOARDING_GATE_CLOSE",
+        "dependent_policies": 28,
+        "title": "Quy định thời gian đóng cửa khởi hành (Boarding Gate) tại sân bay (CAAV)"
+      },
+      {
+        "page_id": "CAAV_SPECIAL_BAGGAGE_RULE",
+        "dependent_policies": 28,
+        "title": "Quy định chung về hành lý đặc biệt, dụng cụ thể thao và xe đẩy trẻ em (CAAV)"
+      },
+      {
+        "page_id": "CAAV_LIQUID_RULE",
+        "dependent_policies": 24,
+        "title": "Quy định mang chất lỏng, gel và dung dịch xịt trong hành lý xách tay (CAAV)"
+      },
+      {
+        "page_id": "CAAV_DANGEROUS_GOODS_PROHIBITED",
+        "dependent_policies": 24,
+        "title": "Danh mục vật phẩm nguy hiểm bị cấm mang lên máy bay (CAAV)"
+      },
+      {
+        "page_id": "VNA_NOSHOW_PENALTY",
+        "dependent_policies": 18,
+        "title": "Quy định và mức phí bỏ chuyến (No-show) của Vietnam Airlines"
+      },
+      {
+        "page_id": "VJ_NOSHOW_PENALTY",
+        "dependent_policies": 18,
+        "title": "Quy định bỏ chuyến (No-show) và trễ giờ đổi vé của Vietjet Air"
+      },
+      {
+        "page_id": "QH_NOSHOW_PENALTY",
+        "dependent_policies": 18,
+        "title": "Quy định phí bỏ chuyến (No-show) của Bamboo Airways"
+      }
+    ]
+  },
+  "ota_maintenance_locality": {
+    "wiki_atomic_edits_per_rule_change": 1,
+    "avg_flat_docs_impacted_caav_rule": 29.5,
+    "avg_flat_docs_impacted_carrier_aux_rule": 8.71,
+    "avg_flat_docs_impacted_all_aux_rules": 13.33,
+    "edit_reduction_factor_caav": "29.5x",
+    "edit_reduction_factor_all_aux": "13.3x",
+    "max_fanout_single_rule": 52
+  }
+}
