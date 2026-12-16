@@ -54,20 +54,20 @@
 
 ### 3.1. Checklist thu thập dữ liệu bắt buộc — **Lưu Gia Huy (`@huy1108-h`) phụ trách FULL** (tick `[x]` khi hoàn thành)
 
-- [ ] **[Huy] Crawled Airline Info — Vietjet Air (`vietjetair.com`):** Lưu toàn bộ trang chính sách chính thức vào `data/raw/crawled/vietjet/` + ghi nguồn & ngày tải vào `data/raw/crawled/sources.csv`.
-- [ ] **[Huy] Crawled Airline Info — Sun PhuQuoc Airways (`sunphuquocairways.com`):** Lưu toàn bộ trang chính sách chính thức vào `data/raw/crawled/sun_phuquoc/` + ghi nguồn & ngày tải vào `data/raw/crawled/sources.csv`.
-- [ ] **[Huy] ~150 Airline Policy Records — Vietjet Air:** Điền vào `data/raw/policies/policies_vietjet.csv` theo mẫu `policies_template.csv` (4 hạng vé × 2 nhóm tuyến `<7h` & `>=7h` × đầy đủ nghiệp vụ & Infobox số liệu).
-- [ ] **[Huy] ~150 Airline Policy Records — Sun PhuQuoc Airways:** Điền vào `data/raw/policies/policies_sunphuquoc.csv` theo mẫu `policies_template.csv` (5 hạng vé × nhóm tuyến × đầy đủ nghiệp vụ & phụ phí) để gộp đủ **300 policy records**.
-- [ ] **[Huy] 50 câu FAQ thật — Vietjet Air:** Điền vào `data/raw/faq/faq_vietjet.csv` theo mẫu `faq_template.csv`, giữ nguyên cách hỏi thật & `source_url`.
-- [ ] **[Huy] 50 câu FAQ thật — Sun PhuQuoc Airways:** Điền vào `data/raw/faq/faq_sunphuquoc.csv` theo mẫu `faq_template.csv` để gộp đủ **100 FAQ**.
-- [ ] **[Huy] 8–10 quy định chung CAAV (nút KG dùng chung):** Chuẩn hóa vào `data/raw/policies/caav_general.csv` (chất lỏng 100ml, pin lithium, CCCD/VNeID, cửa khởi hành 15p, chậm chuyến >5h).
+- [x] **[Huy] Crawled Airline Info — Vietjet Air (`vietjetair.com`):** Lưu toàn bộ trang chính sách chính thức vào `data/raw/crawled/vietjet/` + ghi nguồn & ngày tải vào `data/raw/crawled/sources.csv`. *(Xong 2026-12-15: 48 tài liệu, gồm 17 nhóm FAQ — xem `data/raw/crawled/crawled_airline_info.xlsx`)*
+- [x] **[Huy] Crawled Airline Info — Sun PhuQuoc Airways (`sunphuquocairways.com`):** Lưu toàn bộ trang chính sách chính thức vào `data/raw/crawled/sun_phuquoc/` + ghi nguồn & ngày tải vào `data/raw/crawled/sources.csv`. *(Xong 2026-12-15: 98 tài liệu — script `scripts/crawl_airline_pages.py`)*
+- [x] **[Huy] ~150 Airline Policy Records — Vietjet Air:** Điền vào `data/raw/policies/policies_vietjet.csv` theo mẫu `policies_template.csv` (4 hạng vé × 2 nhóm tuyến `<7h` & `>=7h` × đầy đủ nghiệp vụ & Infobox số liệu). *(Xong 2026-12-15: 147 records — script `scripts/build_policy_records.py`, xem `data/raw/policies/policies_records.xlsx`)*
+- [x] **[Huy] ~150 Airline Policy Records — Sun PhuQuoc Airways:** Điền vào `data/raw/policies/policies_sunphuquoc.csv` theo mẫu `policies_template.csv` (5 hạng vé × nhóm tuyến × đầy đủ nghiệp vụ & phụ phí) để gộp đủ **300 policy records**. *(Xong 2026-12-15: 185 records; tổng 2 hãng 332 — mọi con số đã được kiểm tra khớp trang nguồn)*
+- [x] **[Huy] 50 câu FAQ thật — Vietjet Air:** Điền vào `data/raw/faq/faq_vietjet.csv` theo mẫu `faq_template.csv`, giữ nguyên cách hỏi thật & `source_url`. *(Xong 2026-12-16: 50 câu trích nguyên văn từ trang /vi/faq — script `scripts/build_faq.py`)*
+- [x] **[Huy] 50 câu FAQ thật — Sun PhuQuoc Airways:** Điền vào `data/raw/faq/faq_sunphuquoc.csv` theo mẫu `faq_template.csv` để gộp đủ **100 FAQ**. *(Xong 2026-12-16: 50 câu nguyên văn từ trang FAQ + mục FAQ (JSON-LD) của các trang dịch vụ; không tự đặt câu nào)*
+- [x] **[Huy] 8–10 quy định chung CAAV (nút KG dùng chung):** Chuẩn hóa vào `data/raw/policies/caav_general.csv` (chất lỏng 100ml, pin lithium, CCCD/VNeID, cửa khởi hành 15p, chậm chuyến >5h). *(Xong 2026-12-16: 10 records — chất lỏng quốc tế, pin lithium, vật phẩm nguy hiểm, giấy tờ nội địa (TT 14/2026/TT-BCA) & quốc tế, dịch vụ khi chậm, bồi thường ứng trước, miễn bồi thường, từ chối vận chuyển, đổi số hiệu = hủy chuyến (TT 48/2026/TT-BXD). Bỏ "cửa khởi hành 15p" vì 2 hãng quy định khác nhau, không phải quy định chung)*
 
 | Nguồn dữ liệu | Chỉ tiêu bắt buộc | Hãng bay mục tiêu | Thư mục lưu trong repo | Trạng thái |
 |---|---|---|---|---|
-| **Crawled airline information** | Thu thập đầy đủ các trang chính sách chính thức; **đo volume tự động** (số trang, số từ/token, số chunk) | Vietjet Air & Sun PhuQuoc Airways | `data/raw/crawled/vietjet/`<br>`data/raw/crawled/sun_phuquoc/` | `[ ] Chưa làm` |
-| **Airline policy records** | **300 bản ghi chính sách chuẩn hóa** (~150 Vietjet Air + ~150 Sun PhuQuoc Airways) | Vietjet Air & Sun PhuQuoc Airways | `data/raw/policies/policies_300.csv` | `[ ] Chưa làm` |
-| **FAQ** | **100 câu hỏi–đáp thực tế** (~50 Vietjet Air + ~50 Sun PhuQuoc Airways) | Vietjet Air & Sun PhuQuoc Airways | `data/raw/faq/faq_100.csv` | `[ ] Chưa làm` |
-| **CAAV General Rules** *(bổ sung KG)* | ~8–10 quy định chung của Cục Hàng không VN (chất lỏng, pin lithium, CCCD/VNeID, cửa khởi hành, chậm/hủy chuyến) | Áp dụng chung | `data/raw/policies/caav_general.csv` | `[ ] Chưa làm` |
+| **Crawled airline information** | Thu thập đầy đủ các trang chính sách chính thức; **đo volume tự động** (số trang, số từ/token, số chunk) | Vietjet Air & Sun PhuQuoc Airways | `data/raw/crawled/vietjet/`<br>`data/raw/crawled/sun_phuquoc/` | `[x] Đã crawl 146 tài liệu (đo volume chờ A1)` |
+| **Airline policy records** | **300 bản ghi chính sách chuẩn hóa** (~150 Vietjet Air + ~150 Sun PhuQuoc Airways) | Vietjet Air & Sun PhuQuoc Airways | `data/raw/policies/policies_300.csv` | `[x] Đã có 332 records (147 VJ + 185 SPA), chờ A2 gộp thành policies_300.csv` |
+| **FAQ** | **100 câu hỏi–đáp thực tế** (~50 Vietjet Air + ~50 Sun PhuQuoc Airways) | Vietjet Air & Sun PhuQuoc Airways | `data/raw/faq/faq_100.csv` | `[x] Đã có 100 FAQ thật (50 VJ + 50 SPA), chờ A2 gộp thành faq_100.csv` |
+| **CAAV General Rules** *(bổ sung KG)* | ~8–10 quy định chung của Cục Hàng không VN (chất lỏng, pin lithium, CCCD/VNeID, cửa khởi hành, chậm/hủy chuyến) | Áp dụng chung | `data/raw/policies/caav_general.csv` | `[x] Đã có 10 quy định chung (related_topics trỏ tới record 2 hãng)` |
 
 ### 3.2. Nguồn website chính thức cần thu thập
 

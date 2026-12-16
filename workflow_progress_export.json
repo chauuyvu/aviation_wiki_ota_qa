@@ -1,0 +1,317 @@
+[
+  {
+    "id": "p1",
+    "title": "Giai đoạn 1 — Thiết kế Kiến trúc C1–C4, Schema & Khởi tạo Repo",
+    "subtitle": "Nền tảng thiết kế thống nhất cho cả 3 bài báo (Paper 1 → Paper 2 → Paper 3).",
+    "statusType": "done",
+    "badgeText": "ĐÃ XONG",
+    "tasks": [
+      {
+        "id": "t1_1",
+        "done": true,
+        "owner": "Cả nhóm",
+        "title": "Chốt đề tài tổng thể & phân tách ranh giới 3 bài báo",
+        "desc": "Đã ghi chi tiết trong docs/01_SYSTEM_SPECIFICATION.md (Paper 1: Wiki Knowledge Model, Paper 2: Semantic-Aware RAG, Paper 3: OTA AI Agent).",
+        "knowledge": "Kiến thức nền: Cách tách đóng góp học thuật (Knowledge Modeling vs Retrieval/RAG vs Agentic Workflow) để tránh trùng lặp khi công bố 3 paper nối tiếp.",
+        "note": "Đã hoàn tất trong docs/01_SYSTEM_SPECIFICATION.md."
+      },
+      {
+        "id": "t1_2",
+        "done": true,
+        "owner": "Uy",
+        "title": "Xây dựng Schema Pydantic v2 chuẩn cho C1, C2, C3, C4",
+        "desc": "File src/schema.py đã định nghĩa TemporalWindow, TreeMetadata, WikiPolicyPage, InfoboxAttributes, SemanticLink, RAGResponse, BenchmarkQuery và đã thêm hãng SUN_PHUQUOC_AIRWAYS.",
+        "knowledge": "Kiến thức nền: Pydantic v2 validation, mô hình cây T=(V, E_hier, M) và trang Wiki W=(id, title, categories, infobox, synonyms, links, body).",
+        "note": "Đã kiểm thử pass (SCHEMA_OK)."
+      },
+      {
+        "id": "t1_3",
+        "done": true,
+        "owner": "Uy",
+        "title": "Khởi tạo GitHub Repo chung & cập nhật khung bài báo IEEE (paper/main.tex)",
+        "desc": "Repo chauuyvu/aviation_wiki_ota_qa đã push lên nhánh main; paper/main.tex đã sửa sạch lỗi font Eq. 1–3, thêm sơ đồ TikZ Figure 1 và gỡ bỏ toàn bộ số liệu giả định.",
+        "knowledge": "Công cụ: Git/GitHub, IEEEtran LaTeX (amsmath, tikz), biên dịch PDF trực tiếp trên Overleaf.",
+        "note": "Table I & II đang để '--' chờ số đo thật từ dữ liệu thật."
+      }
+    ]
+  },
+  {
+    "id": "p2_proto",
+    "title": "Giai đoạn 2A (Prototype) — Lõi thuật toán Paper 1 trên dữ liệu mẫu",
+    "subtitle": "Đã kiểm thử chạy thông suốt thuật toán C1 + C2 trên 156 trang mẫu 4 hãng cũ (chưa phải dữ liệu thật Vietjet + Sun PhuQuoc).",
+    "statusType": "done",
+    "badgeText": "XONG BẢN MẪU",
+    "tasks": [
+      {
+        "id": "t2p_1",
+        "done": true,
+        "owner": "Uy",
+        "title": "Cài đặt Aviation Semantic Tree 5 tầng & cắt tỉa nhánh Eq. (1)",
+        "desc": "File src/semantic_tree.py dựng cây NetworkX 5 tầng (L0→L4), hỗ trợ kế thừa thuộc tính và Hierarchical Relaxation (giữ chặt ràng buộc hãng + thời gian).",
+        "knowledge": "Kiến thức nền: Directed Rooted Tree trong NetworkX, Subtree Pruning, Controlled Relaxation.",
+        "note": "Hoạt động ổn định, sẽ chạy lại trực tiếp trên dữ liệu thật khi có data."
+      },
+      {
+        "id": "t2p_2",
+        "done": true,
+        "owner": "Uy",
+        "title": "Cài đặt Wiki Store, Lightweight KG NetworkX & Bộ kiểm định nhất quán",
+        "desc": "File src/wiki_store.py tự sinh đồ thị KG từ 6 loại liên kết Wiki có nhãn, kiểm định 0 broken link, 0 temporal overlap, 100% supersession chain.",
+        "knowledge": "Kiến thức nền: Wiki-Induced Lightweight KG G=(V, E_hier U E_rel), kiểm tra referential & temporal integrity.",
+        "note": "Đã xuất kết quả mẫu vào results/paper1/."
+      }
+    ]
+  },
+  {
+    "id": "p2_real",
+    "title": "Giai đoạn 2A (DỮ LIỆU THẬT) — Huy thu thập FULL dữ liệu Vietjet Air & Sun PhuQuoc Airways",
+    "subtitle": "ĐANG DỪNG TẠI BƯỚC NÀY (CHƯA LÀM) — Lưu Gia Huy (@huy1108-h) phụ trách thu thập trọn bộ dữ liệu thật vào data/raw/ theo các file template có sẵn.",
+    "statusType": "now",
+    "badgeText": "ĐANG TỚI · HUY PHỤ TRÁCH",
+    "tasks": [
+      {
+        "id": "t2r_1",
+        "done": true,
+        "owner": "Huy",
+        "title": "Thu thập Crawled Airline Info của Vietjet Air (vietjetair.com)",
+        "desc": "Tải/lưu các trang chính sách chính thức (Điều kiện vé Eco/Deluxe/SkyBoss/SkyBoss Business, Hành lý, Biểu phí, Check-in, Điều lệ vận chuyển) vào data/raw/crawled/vietjet/ và ghi log vào data/raw/crawled/sources.csv.",
+        "knowledge": "Kiến thức & cách làm: Dùng Python (requests/BeautifulSoup hoặc Playwright) nếu trang không chặn, hoặc lưu trực tiếp HTML/Markdown/PDF từ trình duyệt (hoàn toàn hợp lệ cho nghiên cứu). Bắt buộc ghi rõ source_url và captured_date vào sources.csv.",
+        "note": ""
+      },
+      {
+        "id": "t2r_2",
+        "done": true,
+        "owner": "Huy",
+        "title": "Thu thập Crawled Airline Info của Sun PhuQuoc Airways (sunphuquocairways.com)",
+        "desc": "Tải/lưu các trang chính sách chính thức (Economy Lite/Classic/Flex/Plus/Business, Hành lý xách tay 7/14kg, Ký gửi 23kg/2x23kg, Trẻ sơ sinh theo tuyến, Phí quá cân/quá khổ, Điều lệ) vào data/raw/crawled/sun_phuquoc/ và ghi sources.csv.",
+        "knowledge": "Kiến thức & cách làm: Lưu nguyên bản trang chính sách (HTML/MD/PDF) để sau đó chạy volume_profiler.py đo chính xác số trang, số từ/token, số chunk thay cho dòng 'volume to be measured'.",
+        "note": ""
+      },
+      {
+        "id": "t2r_3",
+        "done": true,
+        "owner": "Huy",
+        "title": "Chuẩn hóa ~150 Policy Records thật của Vietjet Air",
+        "desc": "Tách các điều khoản từ tài liệu chính thức thành file data/raw/policies/policies_vietjet.csv theo đúng cột trong policies_template.csv (4 hạng vé x 2 nhóm chặng <7h & >=7h x đầy đủ nghiệp vụ).",
+        "knowledge": "Kiến thức & cách làm: Mỗi dòng là 1 chính sách nguyên tử (atomic rule) có đủ các trường Infobox số học (weight_limit_kg, fee_vnd, dimensions_cm, refundable, changeable, deadline_min) và valid_from/valid_to.",
+        "note": ""
+      },
+      {
+        "id": "t2r_4",
+        "done": true,
+        "owner": "Huy",
+        "title": "Chuẩn hóa ~150 Policy Records thật của Sun PhuQuoc Airways",
+        "desc": "Tách các điều khoản từ tài liệu chính thức thành file data/raw/policies/policies_sunphuquoc.csv theo đúng cột trong policies_template.csv (5 hạng vé x nhóm tuyến Nội địa/Đông Nam Á/Quốc tế) để gộp đủ 300 policy records.",
+        "knowledge": "Kiến thức & cách làm: Dùng đúng file mẫu data/raw/policies/policies_template.csv (lưu UTF-8). Giữ nhất quán ngôn ngữ tiếng Việt kèm thuật ngữ hạng vé chuẩn.",
+        "note": ""
+      },
+      {
+        "id": "t2r_5",
+        "done": true,
+        "owner": "Huy",
+        "title": "Thu thập FULL 100 câu hỏi–đáp FAQ thật (50 Vietjet + 50 Sun PhuQuoc)",
+        "desc": "Lấy trực tiếp từ mục FAQ trên vietjetair.com (faq_vietjet.csv) và sunphuquocairways.com (faq_sunphuquoc.csv) theo đúng cột trong faq_template.csv, giữ nguyên source_url.",
+        "knowledge": "Kiến thức & quy tắc chống thiên vị (Anti-Data-Leakage): Tuyệt đối giữ cách hỏi tự nhiên thật của người dùng/FAQ, không sửa câu hỏi theo từ điển đồng nghĩa trong code để kết quả đánh giá RAG khách quan.",
+        "note": ""
+      },
+      {
+        "id": "t2r_6",
+        "done": true,
+        "owner": "Huy",
+        "title": "Bổ sung 8–10 quy định chung CAAV làm nút liên kết KG dùng chung",
+        "desc": "Chuẩn hóa các quy định chung của Cục Hàng không VN (chất lỏng 100ml, pin lithium, CCCD/VNeID mức 2, đóng cửa khởi hành 15 phút, chậm chuyến >5h hoàn vé) vào data/raw/policies/caav_general.csv.",
+        "knowledge": "Kiến thức nền: Các quy định CAAV tạo ra các liên kết 1-hop KG (has_exception, requires, governed_by) giúp chứng minh lợi ích giảm chi phí bảo trì OTA và trả lời câu hỏi multi-hop.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "p_a",
+    "title": "Giai đoạn A — Ingestion Pipeline, Đo Volume Crawl & Chạy lại Paper 1 trên Dữ liệu Thật",
+    "subtitle": "Biến dữ liệu trong data/raw/ thành Aviation Wiki KB chuẩn & đo chính xác toàn bộ thống kê dữ liệu cho báo cáo.",
+    "statusType": "todo",
+    "badgeText": "CHƯA LÀM",
+    "tasks": [
+      {
+        "id": "ta_1",
+        "done": false,
+        "owner": "Cả nhóm",
+        "title": "Viết src/ingest/volume_profiler.py đo chính xác Volume dữ liệu Crawl",
+        "desc": "Tự động đọc HTML/MD/TXT/PDF trong data/raw/crawled/, tính số file, dung lượng, số ký tự, số từ/token và số chunk (chunk_size=512) tách riêng cho Vietjet Air và Sun PhuQuoc Airways.",
+        "knowledge": "Kiến thức & thư viện: BeautifulSoup4 / pypdf / tiktoken hoặc đếm từ tiếng Việt. Xuất bảng CSV/JSON để điền trực tiếp vào Section IV-A bài báo.",
+        "note": ""
+      },
+      {
+        "id": "ta_2",
+        "done": false,
+        "owner": "Cả nhóm",
+        "title": "Cập nhật Schema hạng vé thật & viết src/ingest/build_real_wiki_kb.py",
+        "desc": "Cập nhật FareClass cho đúng Vietjet (eco, deluxe, skyboss, skyboss_business) và Sun PhuQuoc (economy_lite, classic, flex, plus, business), gộp 300 policy records + CAAV thành Wiki KB thật.",
+        "knowledge": "Kiến thức nền: Mapping dữ liệu dạng bảng CSV sang đối tượng Pydantic WikiPolicyPage, tự động tạo liên kết KG (related_fee, has_exception, supersedes).",
+        "note": ""
+      },
+      {
+        "id": "ta_3",
+        "done": false,
+        "owner": "Cả nhóm",
+        "title": "Chạy lại experiments/run_paper1_kb_eval.py trên dữ liệu thật 2 hãng",
+        "desc": "Kiểm định 0 lỗi nhất quán trên toàn bộ 300+ trang Wiki thật, xuất bảng thống kê Tree/KG/Maintenance Locality/Resolution mới vào results/paper1/.",
+        "knowledge": "Mục tiêu kiểm chứng: passed=true, broken_links=0, temporal_overlaps=0, infobox_completeness=100%.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "p_b",
+    "title": "Giai đoạn B — Xây dựng Hệ thống Semantic-Aware Hybrid RAG (Paper 2 — C3)",
+    "subtitle": "Nâng cấp từ retrieval mô phỏng lên pipeline RAG hoàn chỉnh có Multilingual Dense Embedding, BM25, 1-Hop KG và LLM thật.",
+    "statusType": "todo",
+    "badgeText": "CHƯA LÀM",
+    "tasks": [
+      {
+        "id": "tb_1",
+        "done": false,
+        "owner": "Uy",
+        "title": "Cài đặt src/embeddings.py (Multilingual Dense Embedding + BM25 + VectorStore)",
+        "desc": "Cài sentence-transformers (intfloat/multilingual-e5-small chạy tốt trên CPU) hoặc Gemini Embedding + rank-bm25, hỗ trợ lưu FAISS/NumPy (và tùy chọn PostgreSQL pgvector).",
+        "knowledge": "Kiến thức & thư viện: Dense bi-encoder đa ngôn ngữ (prefix 'query:' và 'passage:' cho E5), BM25Okapi, chuẩn hóa min-max điểm lai Score(q,v) = alpha*Dense + (1-alpha)*BM25 (Eq. 2).",
+        "note": ""
+      },
+      {
+        "id": "tb_2",
+        "done": false,
+        "owner": "Huy",
+        "title": "Cài đặt src/nlu.py (Hybrid NLU đa hãng, thời gian & câu so sánh)",
+        "desc": "Trích xuất cấu trúc E(q): target_airlines (phân biệt hãng cần hỏi với hãng đối thủ nhắc trước), services, fare_classes, route_scope, ref_year, intent.",
+        "knowledge": "Kiến thức nền: Kết hợp Wiki Redirect Normalization với LLM Structured JSON Output (hoặc bộ phân loại nhẹ) để xử lý câu nói đời thường ('vé rẻ nhất') và câu so sánh chéo Vietjet vs Sun PhuQuoc.",
+        "note": ""
+      },
+      {
+        "id": "tb_3",
+        "done": false,
+        "owner": "Uy",
+        "title": "Cài đặt src/kg_expander.py & src/retriever.py (Bounded 1-Hop KG + 6 cấu hình)",
+        "desc": "Cài đặt Eq. (3) mở rộng tối đa m=2 nút láng giềng 1-hop có lọc ngưỡng tau_kg và thời gian; cài đầy đủ 6 hệ thống retrieval (B2 BM25, B3 Dense Flat, B4 Hybrid Flat, A1 Wiki Flat, A2 Tree+Wiki, Proposed).",
+        "knowledge": "Kiến thức nền: Ablation design công bằng — tất cả hệ thống phải dùng chung 1 embedding model và cùng bộ dữ liệu.",
+        "note": ""
+      },
+      {
+        "id": "tb_4",
+        "done": false,
+        "owner": "Huy",
+        "title": "Cài đặt src/generator.py & src/pipeline.py (Grounded LLM + Citation + Abstention)",
+        "desc": "Tích hợp LLMClient (Gemini API qua file .env hoặc Ollama Qwen2.5 local), truyền prompt có Infobox + Tree Path + KG Context, bắt buộc trích dẫn [page_id] và từ chối trả lời khi thiếu căn cứ.",
+        "knowledge": "Kiến thức nền: Grounded prompting, temperature=0.0 để tái lập kết quả thực nghiệm, kiểm tra citation faithfulness.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "p_c",
+    "title": "Giai đoạn C — Thực nghiệm Nghiêm túc & Đánh giá C4 (Lấy số liệu thật cho Báo cáo)",
+    "subtitle": "Đo đủ 3 tầng NLU → Retrieval → End-to-End QA (RAGAS + Fact Accuracy) kèm kiểm định thống kê.",
+    "statusType": "todo",
+    "badgeText": "CHƯA LÀM",
+    "tasks": [
+      {
+        "id": "tc_1",
+        "done": false,
+        "owner": "Cả nhóm",
+        "title": "Xây bộ Benchmark 4 Tier từ 100 FAQ thật + câu hỏi thử thách bổ sung",
+        "desc": "Phân tầng 100 FAQ thật + mở rộng thêm các câu bẫy so sánh chéo Vietjet vs Sun PhuQuoc, bẫy thời gian và câu hỏi multi-hop KG (gán đủ gt_primary_ids, gt_kg_ids, gt_key_facts).",
+        "knowledge": "Kiến thức nền: Thiết kế benchmark phân tầng độ khó (Tier 1 Single, Tier 2 Colloquial/Multi, Tier 3 Temporal & Cross-Airline, Tier 4 Multi-Hop KG).",
+        "note": ""
+      },
+      {
+        "id": "tc_2",
+        "done": false,
+        "owner": "Uy",
+        "title": "Chạy thực nghiệm NLU & Retrieval + Kiểm định thống kê (p < 0.01)",
+        "desc": "Viết experiments/run_paper2_retrieval_eval.py đo Airline/Service/Fare F1, P@1, R@3, MRR, NDCG@5, Cross-Airline Err, Temporal Err, Multi-Hop Coverage, Latency + Wilcoxon / Paired Bootstrap test.",
+        "knowledge": "Kiến thức nền: IR Evaluation Metrics (MRR, NDCG@k), Paired Bootstrap Resampling (10,000 lần) trong scipy/numpy.",
+        "note": ""
+      },
+      {
+        "id": "tc_3",
+        "done": false,
+        "owner": "Huy",
+        "title": "Chạy đánh giá End-to-End QA (RAGAS + Numeric Fact Accuracy + Hallucination)",
+        "desc": "Viết experiments/run_paper2_e2e_rag_eval.py so sánh Zero-Shot LLM, Dense Flat RAG, Hybrid Flat RAG và Proposed trên Context Precision, Context Recall, Faithfulness, Answer Relevancy, Fact Accuracy và Hallucination Rate.",
+        "knowledge": "Kiến thức & thư viện: Framework RAGAS (Es et al., EACL 2024), kiểm tra tự động con số chính xác (kg, VND, phút/giờ) dựa trên Infobox.",
+        "note": ""
+      },
+      {
+        "id": "tc_4",
+        "done": false,
+        "owner": "Cả nhóm",
+        "title": "Sinh bảng LaTeX & biểu đồ chuẩn IEEE 300 DPI",
+        "desc": "Viết experiments/generate_paper_artifacts.py vẽ biểu đồ cột theo Tier, Ablation Study, khảo sát độ nhạy tham số alpha & tau_kg bằng matplotlib.",
+        "knowledge": "Công cụ: matplotlib/seaborn xuất PNG 300 DPI hoặc PDF vector để nhúng trực tiếp vào LaTeX.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "p_d",
+    "title": "Giai đoạn D — Hoàn thiện Báo cáo & Bản thảo Bài báo (Paper 1 & Paper 2)",
+    "subtitle": "Cập nhật toàn bộ số liệu đo thật vào LaTeX, phân tích lỗi và biên dịch PDF chuẩn IEEE.",
+    "statusType": "todo",
+    "badgeText": "CHƯA LÀM",
+    "tasks": [
+      {
+        "id": "td_1",
+        "done": false,
+        "owner": "Cả nhóm",
+        "title": "Điền số liệu đo thật & Volume dữ liệu crawl vào paper/main.tex",
+        "desc": "Cập nhật Section IV-A theo đúng 2 hãng Vietjet Air & Sun PhuQuoc Airways (300 policies, 100 FAQ, crawled volume thật) và thay thế toàn bộ '--' ở Table I & Table II.",
+        "knowledge": "Lưu ý học thuật: Ghi rõ tên model Embedding, LLM backbone, temperature, top-k, alpha, tau_kg và cấu hình phần cứng để đảm bảo Reproducibility.",
+        "note": ""
+      },
+      {
+        "id": "td_2",
+        "done": false,
+        "owner": "Cả nhóm",
+        "title": "Viết phân tích lỗi định tính (Case Studies) & tách riêng bản thảo Paper 1 / Paper 2",
+        "desc": "Trình bày 2–3 ví dụ thực tế nơi Flat RAG bị nhầm giữa Vietjet Air và Sun PhuQuoc Airways nhưng Proposed Framework trả lời đúng có trích dẫn; dọn file thử nghiệm cũ vào archive/.",
+        "knowledge": "Kiến thức viết bài báo IEEE: Error Analysis giúp bài báo thuyết phục hơn rất nhiều so với chỉ đưa bảng số.",
+        "note": ""
+      },
+      {
+        "id": "td_3",
+        "done": false,
+        "owner": "Cả nhóm",
+        "title": "Biên dịch PDF cuối cùng trên Overleaf & rà soát tài liệu tham khảo",
+        "desc": "Kiểm tra bố cục 2 cột IEEE (không để trang cuối trống), độ nét biểu đồ, công thức Eq. 1–3 và tính chính xác của toàn bộ 10+ tài liệu tham khảo.",
+        "knowledge": "Công cụ: Overleaf (pdfLaTeX compiler).",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "p_e",
+    "title": "Giai đoạn E (Tương lai — Paper 3) — OTA AI Agent & Giao diện Demo Streamlit",
+    "subtitle": "Kế thừa Paper 1 + Paper 2 thành tác tử AI có khả năng tư vấn nhiều lượt và thực thi nghiệp vụ OTA có kiểm chứng chính sách.",
+    "statusType": "future",
+    "badgeText": "DỰ ĐỊNH TƯƠNG LAI",
+    "tasks": [
+      {
+        "id": "te_1",
+        "done": false,
+        "owner": "Cả nhóm",
+        "title": "Xây dựng src/agent/ (Multi-Turn Slot Filling, OTA Tools & Policy Guardrails)",
+        "desc": "Phát triển dialogue_state.py (hỏi lại hãng/hạng vé/ngày bay nếu khách nói thiếu), ota_tools.py (tra cứu PNR, tính phí đổi/hoàn, mua thêm hành lý) và guardrails.py (kiểm chứng Infobox trước khi thực thi).",
+        "knowledge": "Kiến thức nền: ReAct / Plan-and-Execute Agent, Function Calling, Policy-Compliance Guardrails.",
+        "note": ""
+      },
+      {
+        "id": "te_2",
+        "done": false,
+        "owner": "Cả nhóm",
+        "title": "Xây giao diện Demo app/streamlit_app.py & thực nghiệm 60–100 kịch bản OTA",
+        "desc": "Hiển thị trực quan đường đi Semantic Tree + Subgraph KG 1-hop + so sánh song song Flat RAG vs Proposed; đo Task Completion Rate, Tool-Call Accuracy và Policy Compliance Rate.",
+        "knowledge": "Công cụ: Streamlit + PyVis/NetworkX để vẽ đồ thị tri thức tương tác trực tiếp khi bảo vệ đề tài.",
+        "note": ""
+      }
+    ]
+  }
+]
