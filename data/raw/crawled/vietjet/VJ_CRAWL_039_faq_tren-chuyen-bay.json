@@ -1,0 +1,104 @@
+{
+ "status": true,
+ "message": "Lấy dữ liệu thành công",
+ "faqs": [
+  {
+   "id": "b0a12e86-e4eb-4912-bfc6-fd91070c01c4",
+   "question": "Khi thực hiện chuyến bay tôi có được phục vụ ăn uống miễn phí không?",
+   "answer": "Quý khách sẽ được phục vụ ăn uống miễn phí trên chuyến bay khi mua hạng vé Skyboss của Vietjet. Các hạng vé còn lại không bao gồm suất ăn, nước uống trên máy bay.Tuy nhiên, Vietjet có bán suất ăn, nước uống và vật phẩm lưu niệm trên chuyến bay. Bạn vui lòng tham khảo thêm tại: Những dịch vụ trên chuyến bay\nhttp://www.vietjetair.com/Sites/Web/vi-Vn/NewsDetail/dich-vu-tren-chuyen-bay/%20460/nhung-dich-vu-tren-chuyen-bay.",
+   "priority": 1
+  },
+  {
+   "id": "5c17edc9-16e6-4dcf-a99d-6ce28976a58f",
+   "question": "Nếu chuyến bay không đầy, tôi có được tự ý đổi chỗ không?",
+   "answer": "Để đảm an toàn, an ninh và thuận tiện cho việc phục vụ trên chuyến bay, Quý khách vui lòng ngồi đúng số ghế in trên thẻ lên máy bay.",
+   "priority": 2
+  },
+  {
+   "id": "94efea39-d003-4c4f-a631-78b247bcc42a",
+   "question": "Những hành khách nào được ngồi ở hàng ghế thoát hiểm?",
+   "answer": "Hành khách ngồi tại hàng thoát hiểm là những hành khách đủ 18 tuổi, đảm bảo sức khỏe, nghe hiểu được tiếng Việt và/hoặc tiếng Anh.",
+   "priority": 3
+  },
+  {
+   "id": "12ccc913-5399-4117-8073-61b8b84db0f1",
+   "question": "Tôi có được phép mang thức ăn lên máy bay không?",
+   "answer": "Để đảm bảo sức khỏe cho quý khách trên suốt chuyến bay cũng như để không ảnh hưởng đến khách xung quanh, Vietjet hạn chế việc khách mang thức ăn lên máy bay và sử dụng trong chuyến bay.",
+   "priority": 4
+  },
+  {
+   "id": "50e5d602-6443-4808-8e92-ac56fb346c84",
+   "question": "Đối với hành khách đặc biệt như: hành khách khiếm thị, khiếm thính, xe lăn… Vietjet có tiếp viên phục vụ riêng trong suốt quá trình bay không?",
+   "answer": "Vietjet có chính sách dịch vụ hỗ trợ riêng đối với hành khách đặc biệt. Đối tượng hành khách này sẽ được ưu tiên hỗ trợ từ quầy thủ tục đến khi kết thúc chuyến bay, nhận lại hành lý. Tiếp viên trên chuyến bay cũng sẽ lưu ý ưu tiên hỗ trợ hành khách đặc biệt trong suốt quá trình thực hiện chuyến bay.",
+   "priority": 5
+  },
+  {
+   "id": "5b94e25b-a804-40ad-8d2f-3cb7d8e1631a",
+   "question": "Tôi có mang xe nôi lên máy bay được không?",
+   "answer": "Xe nôi em bé không được phép mang lên khoang hành khách. Xe nôi em bé được gửi trong khoang hành lý và miễn phí cước vận chuyển khi có em bé đi cùng.",
+   "priority": 6
+  },
+  {
+   "id": "153fa3af-ac0b-47c8-a037-986c79c266d1",
+   "question": "Tôi có thể mang theo thú nuôi lên khoang hành khách được không?",
+   "answer": "Vietjet rất tiếc vì chưa có dịch vụ vận chuyển thú nuôi trên các chuyến bay của Hãng",
+   "priority": 7
+  }
+ ],
+ "slugs": [
+  {
+   "languageId": "38d73b97-f22b-45b4-bd3f-3b055d44f2dc",
+   "languageShortName": "ko",
+   "slug": "기내서비스-1599453453330",
+   "name": "기내서비스"
+  },
+  {
+   "languageId": "2f321ebe-16dc-4c72-ac60-08f8a4e1f4f1",
+   "languageShortName": "en",
+   "slug": "in-flight-1619722334287",
+   "name": "In-Flight"
+  },
+  {
+   "languageId": "a6ca5a9f-6a9c-4f35-bf1c-c42ea3d62f14",
+   "languageShortName": "vi",
+   "slug": "tren-chuyen-bay-1619722285676",
+   "name": "Trên chuyến bay"
+  },
+  {
+   "languageId": "73efcbce-be6c-49da-a2ee-eeedf49a713d",
+   "languageShortName": "zh-CN",
+   "slug": "机上服务-1608608395619",
+   "name": "机上服务"
+  },
+  {
+   "languageId": "f2c04e87-4cd6-4f17-9c73-1bc4b8389b84",
+   "languageShortName": "ja",
+   "slug": "in-flight-1619722296530",
+   "name": "In-Flight"
+  },
+  {
+   "languageId": "bb3bc94e-9419-49a5-b6e0-3ada940db1ec",
+   "languageShortName": "th",
+   "slug": "in-flight-1619722325592",
+   "name": "In-Flight"
+  },
+  {
+   "languageId": "60184bdd-b4d6-412e-b76c-9972c1c64c99",
+   "languageShortName": "zh-TW",
+   "slug": "機上服務-17344265844130",
+   "name": "機上服務"
+  },
+  {
+   "languageId": "4cbaba9a-987f-40d0-93e2-62bb067045dc",
+   "languageShortName": "ru",
+   "slug": "часто-задаваемые-вопросы-в-полете-17031529103700",
+   "name": "Часто задаваемые вопросы В полете"
+  },
+  {
+   "languageId": "59d7d08a-922c-42dc-ba80-164e69f46acc",
+   "languageShortName": "cs",
+   "slug": "během-letu-17788134650830",
+   "name": "Během letu"
+  }
+ ]
+}

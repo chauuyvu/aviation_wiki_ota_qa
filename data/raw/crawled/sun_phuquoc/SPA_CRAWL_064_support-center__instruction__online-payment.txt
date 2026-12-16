@@ -1,0 +1,10 @@
+Hướng dẫn thanh toán
+
+Hướng dẫn thanh toán
+Quý khách có thể lựa chọn phương thức thanh toán ngay hoặc thanh toán sau.
+Thanh toán ngay
+Quý khách có thể lựa chọn phương thức thanh toán trực tuyến phù hợp với nhu cầu và điều kiện của mình để hoàn tất giao dịch đặt vé một cách thuận tiện, nhanh chóng và an toàn.
+Thanh toán sau
+Khi lựa chọn thanh toán sau, hệ thống sẽ hiển thị màn hình xác nhận đặt chỗ thành công, thông tin Mã đặt chỗ và thời gian Quý khách cần hoàn thành thanh toán (theo giờ địa phương). Email xác nhận thông tin đặt chỗ được gửi ngay sau đó tới địa chỉ thư điện tử Quý khách đã đăng ký (thời gian cần hoàn tất thanh toán đề cập trong email hiển thị theo giờ quốc tế GMT). Đặt chỗ của Quý khách sẽ tự động hủy nếu việc thanh toán không được hoàn tất sau thời hạn được đề cập.
+Quý khách có thể hoàn thành việc thanh toán cho một đặt chỗ trả sau qua:
+Chọn mục Đặt chỗ của tôi trên Website/Ứng dụng di động của Sun PhuQuoc Airways, nhập Mã đặt chỗ và Họ của khách bay để kiểm tra chi tiết đặt chỗ và thực hiện thanh toán bằng các phương thức thanh toán trực tuyến hiện có (thẻ quốc tế và các phương thức thanh toán địa phương).

@@ -1,0 +1,27 @@
+Chính sách thanh toán
+
+Chính sách thanh toán
+Thanh toán sau
+Thanh toán ngay
+Thanh toán sau
+Thông tin chi tiết
+Khi lựa chọn thanh toán sau, hệ thống sẽ hiển thị màn hình xác nhận đặt chỗ thành công, thông tin Mã đặt chỗ và thời gian Quý khách cần hoàn thành thanh toán (theo giờ địa phương). Email xác nhận thông tin đặt chỗ được gửi ngay sau đó tới địa chỉ thư điện tử Quý khách đã đăng ký (thời gian cần hoàn tất thanh toán đề cập trong email hiển thị theo giờ quốc tế GMT). Đặt chỗ của Quý khách sẽ tự động hủy nếu việc thanh toán không được hoàn tất sau thời hạn được đề cập.
+Quý khách có thể hoàn thành việc thanh toán cho một đặt chỗ trả sau qua:
+Chọn mục Đặt chỗ của tôi trên Website/Ứng dụng di động của Sun PhuQuoc Airways, nhập Mã đặt chỗ và Họ của khách bay để kiểm tra chi tiết đặt chỗ và thực hiện thanh toán bằng các phương thức thanh toán trực tuyến hiện có (thẻ quốc tế và các phương thức thanh toán địa phương).
+
+[Tab ẩn: Chính sách thanh toán > Thanh toán ngay > Thẻ quốc tế]
+Quý khách có thể chọn thanh toán ngay bằng thẻ tín dụng/ ghi nợ quốc tế bao gồm thẻ Visa, Master, JCB, Amex. Thông tin thẻ thanh toán của Quý khách được mã hoá và bảo mật hoàn toàn theo tiêu chuẩn PCIDSS.
+Lưu ý: Để bảo vệ Quyền lợi cho Quý khách, Sun PhuQuoc Airways có thể yêu cầu xác thực thẻ thanh toán đã sử dụng để mua vé ngẫu nhiên. Trong trường hợp giao dịch của Quý khách cần được xác thực, vui lòng thực hiện xác thực theo hướng dẫn.
+Việc xác thực thẻ có thể tiến hành qua email, tại các phòng vé chính hãng của
+Sun PhuQuoc Airways
+hoặc tại quầy làm thủ tục được
+Sun PhuQuoc Airways
+chỉ định tại một số sân bay. Những thông tin chủ thẻ cần cung cấp khi xác thực thẻ bao gồm:
+1. Thẻ thanh toán quốc tế đã được sử dụng để mua vé trên website/ ứng dụng di động của
+Sun PhuQuoc Airways
+;
+2. Thẻ căn cước hoặc hộ chiếu của chủ thẻ thanh toán;
+3. Thẻ căn cước hoặc hộ chiếu của khách bay (trường hợp mua hộ);
+4. Giấy ủy quyền xác thực thẻ;
+5. Vé điện tử;
+6. Chứng từ chứng minh giao dịch thanh toán thành công từ ngân hàng phát hành thẻ (trong một số trường hợp đặc biệt);

@@ -1,0 +1,146 @@
+{
+ "status": true,
+ "message": "Lấy dữ liệu thành công",
+ "faqs": [
+  {
+   "id": "702f2927-c623-4848-9a92-f126fcb88893",
+   "question": "Hành trình nối chuyến là gì?",
+   "answer": "<p>&nbsp;</p>\n<p>H&agrave;nh tr&igrave;nh nối chuyến bao gồm hai chuyến bay c&oacute; số hiệu kh&aacute;c nhau do Vietjet khai th&aacute;c với thời gian nối chuyến trong c&ugrave;ng ng&agrave;y hoặc kh&aacute;c ng&agrave;y nếu chuyến bay nối chuyến trong ng&agrave;y h&ocirc;m sau, tuy nhi&ecirc;n thời gian nối chuyến kh&ocirc;ng qu&aacute; hai mươi tư (24) tiếng.</p>",
+   "priority": 1
+  },
+  {
+   "id": "f90bb9a0-9003-4986-8fce-771a2070cc90",
+   "question": "Thời gian tối thiểu cho hành trình nối chuyến là bao nhiêu?",
+   "answer": "<ul>\n<li>Thời gian nối chuyến tối thiểu cho h&agrave;nh tr&igrave;nh Quốc tế - Quốc tế l&agrave; 90 ph&uacute;t. V&iacute; dụ: Melbourne - Tp. Hồ Ch&iacute; Minh &ndash; Singapore, thời gian nối chuyến tối thiểu tại s&acirc;n bay Quốc tế T&acirc;n Sơn Nhất-Tp.HCM l&agrave; 90 ph&uacute;t.<br><br></li>\n<li>Thời gian nối chuyến tối thiểu cho h&agrave;nh tr&igrave;nh Quốc tế - Nội địa hoặc Nội địa &ndash; Quốc tế l&agrave; 150 ph&uacute;t. V&iacute; dụ: Melbourne - Tp. Hồ Ch&iacute; Minh &ndash; H&agrave; Nội hoặc H&agrave; Nội - Tp. Hồ Ch&iacute; Minh &ndash; Melbourne, thời gian nối chuyến tối thiểu tại s&acirc;n bay Quốc tế T&acirc;n Sơn Nhất-Tp.HCM l&agrave; 150 ph&uacute;t.</li>\n</ul>\n<p>&nbsp;</p>",
+   "priority": 2
+  },
+  {
+   "id": "ee5e0075-d438-4ba1-9f67-d896f36c5c0e",
+   "question": "Tôi có hành trình nối chuyến giữa quốc tế và nội địa Việt Nam (Sydney - Tp. Hồ Chí Minh - Hà Nội), hành lý của tôi có được gửi đến Hà Nội hay không?",
+   "answer": "<p>&nbsp;</p>\n<p>Đối với h&agrave;nh tr&igrave;nh nối chuyến giữa chuyến bay quốc tế v&agrave; chuyến bay nội địa Việt Nam, h&agrave;nh l&yacute; của h&agrave;nh kh&aacute;ch sẽ được gửi đến điểm đầu ti&ecirc;n trong h&agrave;nh tr&igrave;nh nội địa.</p>\n<p>Như trường hợp cụ thể n&agrave;y, h&agrave;nh l&yacute; của Qu&yacute; kh&aacute;ch sẽ được gửi đến ga đến quốc tế s&acirc;n bay T&acirc;n Sơn Nhất &ndash; Tp. Hồ Ch&iacute; Minh</p>\n<p>Qu&yacute; kh&aacute;ch sẽ thực hiện nhập cảnh v&agrave; nhận lại h&agrave;nh l&yacute; k&yacute; gửi tại băng chuyền h&agrave;nh l&yacute; ga đến (th&ocirc;ng tin băng chuyền được hiển thị chi tiết tr&ecirc;n bảng điện chung) sau đ&oacute; tiếp tục di chuyển sang sảnh D4 ga đi nội địa s&acirc;n bay T&acirc;n Sơn Nhất để l&agrave;m thủ tục v&agrave; gửi h&agrave;nh l&yacute; cho chuyến bay từ Tp. Hồ Ch&iacute; Minh đi H&agrave; Nội.</p>\n<ul>\n<li>Vui l&ograve;ng tham khảo ti&ecirc;u chuẩn về h&agrave;nh l&yacute;<a href=\"https://www.vietjetair.com/vi/pages/de-co-chuyen-bay-tot-dep-1578323501979/dieu-kien-ve-1641466500765\" target=\"_blank\" rel=\"noopener\"> tại đ&acirc;y</a></li>\n<li>Vui l&ograve;ng tham khảo ph&iacute; gửi h&agrave;nh l&yacute; của Vietjet <a href=\"https://www.vietjetair.com/vi/pages/de-co-chuyen-bay-tot-dep-1578323501979/phi-va-le-phi-1578483039924\" target=\"_blank\" rel=\"noopener\">tại đ&acirc;y</a></li>\n</ul>",
+   "priority": 3
+  },
+  {
+   "id": "35d70767-2d8d-41be-840d-585c2b5568c2",
+   "question": "Tôi có hành trình nối chuyến giữa quốc tế và nội địa Việt Nam (Sydney - Tp. Hồ Chí Minh - Đà Nẵng), tại Tp. Hồ Chí Minh tôi có phải làm thủ tục gì không?",
+   "answer": "<p>&nbsp;</p>\n<p>Đối với h&agrave;nh tr&igrave;nh nối chuyến giữa chuyến bay quốc tế v&agrave; chuyến bay nội địa Việt Nam, h&agrave;nh kh&aacute;ch sẽ được l&agrave;m thủ tục bao gồm thẻ l&ecirc;n m&aacute;y bay v&agrave; h&agrave;nh l&yacute; k&yacute; gửi sẽ được gửi s&acirc;n bay trung chuyển l&agrave; ga đến Quốc tế T&acirc;n Sơn Nhất-Tp. Hồ Ch&iacute; Minh.</p>\n<p>&nbsp;</p>\n<p>Tại ga đến quốc tế T&acirc;n Sơn Nhất, h&agrave;nh kh&aacute;ch sẽ l&agrave;m thủ tục nhập cảnh, lấy h&agrave;nh l&yacute; k&yacute; gửi nếu c&oacute; tại băng chuyền h&agrave;nh l&yacute; ga đến (th&ocirc;ng tin băng chuyền được hiển thị chi tiết tr&ecirc;n bảng điện chung) v&agrave; di chuyển qua sảnh D4 nh&agrave; ga nội địa T&acirc;n Sơn Nhất để l&agrave;m tiếp thủ tục h&agrave;nh kh&ocirc;ng, gửi h&agrave;nh l&yacute; cho chuyến bay nội địa từ Tp. Hồ Ch&iacute; Minh về Đ&agrave; Nẵng.</p>\n<p>&nbsp;</p>",
+   "priority": 4
+  },
+  {
+   "id": "599e9384-3158-496f-ad98-78fe541638ca",
+   "question": "Tôi có hành trình nối chuyến giữa nội địa Việt Nam và quốc tế ví dụ như Hà Nội - Tp. Hồ Chí Minh - Melbourne, hành lý của tôi có được gửi từ Hà Nội về Melbourne không?",
+   "answer": "<p>&nbsp;</p>\n<p>Đối với h&agrave;nh tr&igrave;nh nối chuyến giữa nội địa Việt Nam v&agrave; quốc tế, h&agrave;nh kh&aacute;ch sẽ phải l&agrave;m thủ tục h&agrave;ng kh&ocirc;ng cho từng chặng, v&agrave; h&agrave;nh l&yacute; k&yacute; gửi sẽ được gửi cho từng chặng.</p>\n<p>&nbsp;</p>\n<p>Trường hợp cụ thể n&agrave;y, h&agrave;nh kh&aacute;ch di chuyển đến sảnh E nh&agrave; ga nội địa s&acirc;n bay quốc tế Nội B&agrave;i để l&agrave;m thủ tục v&agrave; gửi h&agrave;nh l&yacute; cho c&aacute;c chuyến bay đi Tp. Hồ Ch&iacute; Minh. Tại s&acirc;n bay quốc tế T&acirc;n Sơn Nhất- Tp.Hồ Ch&iacute; Minh, Qu&yacute; kh&aacute;ch sẽ lấy h&agrave;nh l&yacute;, di chuyển qua nh&agrave; ga quốc tế - D&atilde;y G hoặc H để l&agrave;m thủ tục l&ecirc;n m&aacute;y bay v&agrave; gửi h&agrave;nh l&yacute; cho chặng quốc tế tiếp theo (Tp. Hồ Ch&iacute; Minh đi Melbourne).</p>\n<p>- Vui l&ograve;ng tham khảo ti&ecirc;u chuẩn về h&agrave;nh l&yacute; <a href=\"https://www.vietjetair.com/vi/pages/de-co-chuyen-bay-tot-dep-1578323501979/dieu-kien-ve-1641466500765\" target=\"_blank\" rel=\"noopener\">tại đ&acirc;y </a></p>\n<p>- Vui l&ograve;ng tham khảo ph&iacute; gửi h&agrave;nh l&yacute; của Vietjet<a href=\"https://www.vietjetair.com/vi/pages/de-co-chuyen-bay-tot-dep-1578323501979/phi-va-le-phi-1578483039924\" target=\"_blank\" rel=\"noopener\"> tại đ&acirc;y</a></p>",
+   "priority": 5
+  },
+  {
+   "id": "b1683098-8d56-4247-8c23-5e1e892945b2",
+   "question": "Tôi có hành trình nối chuyến quốc tế Melbourne - Tp. Hồ Chí Minh - Đài Bắc, do thời gian chờ nối chuyến của tôi tại Tp. Hồ Chí Minh là 20 tiếng, tôi muốn nhập cảnh vào Tp. Hồ Chí Minh chơi có được không?",
+   "answer": "<p>&nbsp;</p>\n<p>Trường hợp kh&aacute;ch muốn nhập cảnh tại s&acirc;n bay trung chuyển: h&agrave;nh kh&aacute;ch phải c&oacute; đầy đủ giấy tờ, visa cho việc nhập cảnh tại quốc gia trung chuyển (Việt Nam).</p>\n<p>- Vui l&ograve;ng tham khảo giấy tờ nhập cảnh cho người nước ngo&agrave;i v&agrave;o Việt Nam <a href=\"https://lanhsuvietnam.gov.vn/Lists/BaiViet/B%C3%A0i%20vi%E1%BA%BFt/DispForm.aspx?List=dc7c7d75%2D6a32%2D4215%2Dafeb%2D47d4bee70eee&amp;ID=306\" target=\"_blank\" rel=\"noopener\">tại đ&acirc;y</a></p>\n<p>&nbsp;</p>",
+   "priority": 6
+  },
+  {
+   "id": "0768352d-6606-4789-ad83-bbb42b78fd2f",
+   "question": "Tôi mua 2 vé khác nhau 1 vé từ Melbourne về Tp. Hồ Chí Minh và vé khác từ Tp. Hồ Chí Minh đi Bangkok trong cùng 1 ngày của cùng hãng VietJet thì tôi có được làm thủ tục đến Bangkok không?",
+   "answer": "<p>&nbsp;</p>\n<p>Trong trường hợp n&agrave;y nếu Qu&yacute; kh&aacute;ch muốn được l&agrave;m thủ tục v&agrave; gửi h&agrave;nh l&yacute; (nếu c&oacute;) đến Bangkok, khi l&agrave;m thủ tục h&agrave;ng kh&ocirc;ng tại Melbourne, Qu&yacute; kh&aacute;ch sẽ phải xuất tr&igrave;nh cả 02 v&eacute; m&aacute;y bay cho nh&acirc;n vi&ecirc;n l&agrave;m thủ tục. Trường hợp nếu kh&aacute;ch kh&ocirc;ng xuất tr&igrave;nh v&eacute; thứ 02 (v&eacute; từ Tp.Hồ Ch&iacute; Minh đi Bangkok), nh&acirc;n vi&ecirc;n chỉ c&oacute; thể l&agrave;m thủ tục cho Qu&yacute; kh&aacute;ch theo h&agrave;nh tr&igrave;nh của v&eacute; thứ 01 (từ Melbourne về Tp. Hồ Ch&iacute; Minh).</p>\n<p>&nbsp;</p>\n<p>Tại Tp. Hồ Ch&iacute; Minh, Qu&yacute; kh&aacute;ch sẽ phải c&oacute; đầy đủ giấy tờ để l&agrave;m thủ tục nhập cảnh theo quy định của nh&agrave; chức tr&aacute;ch (Việt Nam), lấy h&agrave;nh l&yacute; k&yacute; gửi (nếu c&oacute;) v&agrave; di chuyển qua ga đi quốc tế tại d&atilde;y quầy G &ndash; H để l&agrave;m thủ tục cho chuyến bay Tp.Hồ Ch&iacute; Minh đi Bangkok. Do đ&oacute;, việc xuất tr&igrave;nh đầy đủ v&eacute; m&aacute;y bay v&agrave; giấy tờ tại điểm khởi h&agrave;nh đầu ti&ecirc;n l&agrave; rất quan trọng để được l&agrave;m thủ tục v&agrave; gửi h&agrave;nh l&yacute; (nếu c&oacute;) đến điểm cuối của h&agrave;nh tr&igrave;nh.</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>",
+   "priority": 7
+  },
+  {
+   "id": "2daf7419-8d05-415c-8d38-75a381c1260e",
+   "question": "Tôi có hành trình nối chuyến quốc tế Melbourne - Tp. Hồ Chí Minh - Narita, khi làm thủ tục hàng không tại Melbourne tôi phải xuất trình các giấy tờ gì?",
+   "answer": "<p>&nbsp;</p>\n<p>Khi l&agrave;m thủ tục h&agrave;ng kh&ocirc;ng tại s&acirc;n bay khời h&agrave;nh (Melbourne) Qu&yacute; kh&aacute;ch được y&ecirc;u cầu xuất tr&igrave;nh đầy đủ giấy tờ du lịch theo quy định của nh&agrave; chức tr&aacute;ch điểm cuối của h&agrave;nh tr&igrave;nh (Narita).</p>\n<p>&nbsp;</p>",
+   "priority": 8
+  },
+  {
+   "id": "9132d60b-165d-40a5-8ef5-a674eeb15aee",
+   "question": "Tôi có hành trình nối chuyến quốc tế Melbourne - Tp. Hồ Chí Minh - Narita, thời gian chờ nối chuyến tại Tp. Hồ Chí Minh của tôi trong vòng 24 tiếng, khi đến Tp. Hồ Chí Minh tôi có phải làm thủ tục gì không?",
+   "answer": "<p>&nbsp;</p>\n<p>Th&ocirc;ng thường tại Melbourne, h&agrave;nh kh&aacute;ch sẽ được l&agrave;m thủ tục v&agrave; gửi h&agrave;nh l&yacute; (nếu c&oacute;) đến điểm cuối của h&agrave;nh tr&igrave;nh l&agrave; Narita. Khi đến s&acirc;n bay quốc tế T&acirc;n Sơn Nhất- Tp. Hồ Ch&iacute; Minh, h&agrave;nh kh&aacute;ch di chuyển qua khu vực ph&ograve;ng chờ để chuẩn bị l&ecirc;n m&aacute;y bay m&agrave; kh&ocirc;ng phải l&agrave;m thủ tục nhập cảnh v&agrave; lấy h&agrave;nh l&yacute;.</p>\n<p>&nbsp;</p>\n<p>Đối với những h&agrave;nh kh&aacute;ch chưa được l&agrave;m thủ tục hoặc chưa c&oacute; thẻ l&ecirc;n m&aacute;y bay chặng tiếp theo (Tp. Hồ Ch&iacute; Minh đi Narita): h&agrave;nh kh&aacute;ch di chuyển tới khu vực quầy nối chuyến &ldquo;Transit/Transfer Desk&rdquo; để được nh&acirc;n vi&ecirc;n phục vụ mặt đất hỗ trợ ho&agrave;n tất c&aacute;c thủ tục h&agrave;ng kh&ocirc;ng, di chuyển qua khu vực ph&ograve;ng chờ để chuẩn bị l&ecirc;n m&aacute;y bay, h&agrave;nh kh&aacute;ch kh&ocirc;ng phải l&agrave;m thủ tục nhập cảnh v&agrave; lấy h&agrave;nh l&yacute;.</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>",
+   "priority": 9
+  },
+  {
+   "id": "1072c729-6346-4371-87ce-956b8287eca9",
+   "question": "Tôi có hành trình nối chuyến quốc tế Melbourne - Tp. Hồ Chí Minh - Đài Loan, thời gian chờ nối chuyến tại Tp. Hồ Chí Minh của tôi quá 24 tiếng, khi đến Tp. Hồ Chí Minh tôi có phải làm thủ tục gì không?",
+   "answer": "<p>&nbsp;</p>\n<p>Đối với h&agrave;nh tr&igrave;nh c&oacute; thời gian nối chuyến qu&aacute; 24 tiếng, tại điểm khởi h&agrave;nh (Melbourne) h&agrave;nh kh&aacute;ch sẽ được l&agrave;m thủ tục v&agrave; gửi h&agrave;nh l&yacute; (nếu c&oacute;) đến điểm trung chuyển (Tp. Hồ Ch&iacute; Minh).</p>\n<p>&nbsp;</p>\n<p>Tại Tp. Hồ Ch&iacute; Minh h&agrave;nh kh&aacute;ch sẽ l&agrave;m thủ tục nhập cảnh v&agrave; nhận lại h&agrave;nh l&yacute; k&yacute; gửi nếu c&oacute; tại khu vực ga đến, sau đ&oacute; h&agrave;nh kh&aacute;ch sẽ tiếp tục di chuyển l&ecirc;n khu vực ga đi Quốc tế T&acirc;n Sơn Nhất (Lầu 3) khu vực d&atilde;y G-H để l&agrave;m thủ tục cho h&agrave;nh tr&igrave;nh tiếp theo (Tp. Hồ Ch&iacute; Minh đi Đ&agrave;i Bắc. Do đ&oacute;, h&agrave;nh kh&aacute;ch phải c&oacute; đầy đủ giấy tờ, visa cho việc nhập cảnh tại quốc gia trung chuyển (Việt Nam).&nbsp;</p>\n<ul>\n<li>Vui l&ograve;ng tham khảo giấy tờ nhập cảnh cho người nước ngo&agrave;i v&agrave;o Việt Nam <a href=\"https://lanhsuvietnam.gov.vn/Lists/BaiViet/B%C3%A0i%20vi%E1%BA%BFt/DispForm.aspx?List=dc7c7d75%2D6a32%2D4215%2Dafeb%2D47d4bee70eee&amp;ID=306\" target=\"_blank\" rel=\"noopener\">tại đ&acirc;y</a></li>\n</ul>\n<p>&nbsp;</p>",
+   "priority": 10
+  },
+  {
+   "id": "f4d272ae-590e-40b1-8c10-7367680c0760",
+   "question": "Tôi có hành trình nối chuyến, khi mua gói hành lý tôi có phải mua hành lý cho từng chặng hay gói hành lý được tính cho cả hành trình?",
+   "answer": "<p>&nbsp;</p>\n<p>Trường hợp h&agrave;nh kh&aacute;ch c&oacute; h&agrave;nh tr&igrave;nh nối chuyến v&agrave; mua g&oacute;i h&agrave;nh l&yacute;, g&oacute;i h&agrave;nh l&yacute; n&agrave;y sẽ được &aacute;p dụng cho to&agrave;n bộ h&agrave;nh tr&igrave;nh v&agrave; &aacute;p dụng gi&aacute; cho h&agrave;nh l&yacute; li&ecirc;n chặng.</p>\n<ul>\n<li>Vui l&ograve;ng tham khảo ti&ecirc;u chuẩn về h&agrave;nh l&yacute;<a href=\"https://www.vietjetair.com/vi/pages/de-co-chuyen-bay-tot-dep-1578323501979/dieu-kien-ve-1641466500765\" target=\"_blank\" rel=\"noopener\"> tại đ&acirc;y </a></li>\n<li>Vui l&ograve;ng tham khảo ph&iacute; gửi h&agrave;nh l&yacute; của Vietjet <a href=\"https://www.vietjetair.com/vi/pages/de-co-chuyen-bay-tot-dep-1578323501979/phi-va-le-phi-1578483039924\" target=\"_blank\" rel=\"noopener\">tại đ&acirc;y</a></li>\n</ul>\n<p>&nbsp;</p>",
+   "priority": 11
+  },
+  {
+   "id": "9e55b161-b60b-47ac-bf3c-a40148c1b629",
+   "question": "Khu vực thủ tục và phòng chờ của Vietjet tại Melbourne ở đâu?",
+   "answer": "<ul>\n<li>Tại Melbourne, khu vực l&agrave;m thủ tục của Vietjet tại ga đi quốc tế, nằm ở nh&agrave; ga số 2( Tầng 1).</li>\n<li>Từ Khu thương mại trung t&acirc;m Melbourne (CBD), h&agrave;nh kh&aacute;ch c&oacute; thể đi Uber hoặc SkyBus đến s&acirc;n bay.&nbsp;</li>\n<li>Ph&ograve;ng chờ VIP/ CIP/ Business/ Skyboss của Viejet l&agrave; ph&ograve;ng chờ Plaza Premium &ndash; nằm gần cổng số 9, Ga đi quốc tế.</li>\n</ul>",
+   "priority": 12
+  },
+  {
+   "id": "e8ea44e9-31de-4a79-80b4-61580cd36037",
+   "question": "Khu vực thủ tục và phòng chờ của Vietjet tại Sydney ở đâu?",
+   "answer": "<ul>\n<li>Tại Sydney, khu vực l&agrave;m thủ tục của Vietjet tại ga đi Quốc tế, nằm ở Nh&agrave; ga số 1 (Tầng 1).</li>\n<li>Từ trung t&acirc;m th&agrave;nh phố Sydney, h&agrave;nh kh&aacute;ch c&oacute; thể đi Uber hoặc Airport City Link (t&agrave;u) đến s&acirc;n bay.</li>\n<li>Ph&ograve;ng chờ VIP/CIP/Thương gia/Skyboss của Vietjet l&agrave; ph&ograve;ng chờ Plaza Premium &ndash; nằm gần cổng 25, Ga đi quốc tế.</li>\n</ul>",
+   "priority": 13
+  },
+  {
+   "id": "9d66a67c-abc5-42e2-b532-90c2283bc84b",
+   "question": "Vietjet có dịch vụ check in online cho các chuyến bay ở Melbourne và Sydney không?",
+   "answer": "<ul>\n<li>C&oacute;, tại cả Melbourne v&agrave; Sydney, h&agrave;nh kh&aacute;ch c&oacute; thể l&agrave;m thủ tục trực tuyến qua website ch&iacute;nh thức của Vietjet tại <a href=\"http://www.vietjetair.com\">www.vietjetair.com</a></li>\n<li>Tuy nhi&ecirc;n, h&agrave;nh kh&aacute;ch được khuyến kh&iacute;ch n&ecirc;n in lại Thẻ l&ecirc;n m&aacute;y bay trực tuyến v&agrave; x&aacute;c thực giấy tờ th&ocirc;ng h&agrave;nh trực tiếp tại Quầy l&agrave;m thủ tục v&agrave; k&yacute; gửi h&agrave;nh l&yacute; tại s&acirc;n bay (nếu c&oacute;).</li>\n<li>Thời gian l&agrave;m thủ tục trực tuyến: Từ 24 giờ đến 90 ph&uacute;t trước giờ khởi h&agrave;nh.</li>\n</ul>",
+   "priority": 14
+  }
+ ],
+ "slugs": [
+  {
+   "languageId": "a6ca5a9f-6a9c-4f35-bf1c-c42ea3d62f14",
+   "languageShortName": "vi",
+   "slug": "faqs---noi-chuyen-16798927661990",
+   "name": "FAQs - Nối chuyến"
+  },
+  {
+   "languageId": "2f321ebe-16dc-4c72-ac60-08f8a4e1f4f1",
+   "languageShortName": "en",
+   "slug": "faqs---connecting-flights-17037598971150",
+   "name": "FAQs - connecting flights"
+  },
+  {
+   "languageId": "f2c04e87-4cd6-4f17-9c73-1bc4b8389b84",
+   "languageShortName": "ja",
+   "slug": "よくあるご質問---乗り継ぎ便について-16811270483420",
+   "name": "よくあるご質問 - 乗り継ぎ便について"
+  },
+  {
+   "languageId": "73efcbce-be6c-49da-a2ee-eeedf49a713d",
+   "languageShortName": "zh-CN",
+   "slug": "faqs---联程问题解答-16811270483422",
+   "name": "FAQs - 联程问题解答"
+  },
+  {
+   "languageId": "60184bdd-b4d6-412e-b76c-9972c1c64c99",
+   "languageShortName": "zh-TW",
+   "slug": "faqs-17036924065101",
+   "name": "FAQs"
+  },
+  {
+   "languageId": "bb3bc94e-9419-49a5-b6e0-3ada940db1ec",
+   "languageShortName": "th",
+   "slug": "คำถามที่พบบ่อย---การต่อเที่ยวบิน-17037598971151",
+   "name": "คำถามที่พบบ่อย - การต่อเที่ยวบิน"
+  },
+  {
+   "languageId": "4cbaba9a-987f-40d0-93e2-62bb067045dc",
+   "languageShortName": "ru",
+   "slug": "чаво-стыковочные-рейсы-17036522838670",
+   "name": "ЧАВО – Стыковочные рейсы"
+  },
+  {
+   "languageId": "59d7d08a-922c-42dc-ba80-164e69f46acc",
+   "languageShortName": "cs",
+   "slug": "časte-dotazy-navazujici-lety-17788142506070",
+   "name": "Časté dotazy – navazující lety"
+  },
+  {
+   "languageId": "38d73b97-f22b-45b4-bd3f-3b055d44f2dc",
+   "languageShortName": "ko",
+   "slug": "faqs-연결-운항-16811270483421",
+   "name": "FAQs – 연결 운항"
+  }
+ ]
+}

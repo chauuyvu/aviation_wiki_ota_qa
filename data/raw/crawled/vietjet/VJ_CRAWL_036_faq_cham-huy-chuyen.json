@@ -1,0 +1,86 @@
+{
+ "status": true,
+ "message": "Lấy dữ liệu thành công",
+ "faqs": [
+  {
+   "id": "2c1d86ab-ceb9-4900-b3b1-6dc525849063",
+   "question": "Lịch bay của Vietjet sau khi công bố có thay đổi không? Tại sao thay đổi?",
+   "answer": "<p>&nbsp;</p>\n<p>Vietjet vẫn c&oacute; thể thay đổi lịch bay sau khi đ&atilde; c&ocirc;ng bố v&igrave; nhiều l&yacute; do như: thời tiết, kỹ thuật, an ninh v.v... Do đ&oacute; ch&uacute;ng t&ocirc;i mong qu&yacute; kh&aacute;ch cung cấp ch&iacute;nh x&aacute;c số điện thoại li&ecirc;n lạc v&agrave; thư điện tử sẽ gi&uacute;p Vietjet nhanh ch&oacute;ng cập nhật th&ocirc;ng tin đến kh&aacute;ch h&agrave;ng về lịch bay, chuyến bay v&agrave; c&aacute;c th&ocirc;ng tin c&oacute; li&ecirc;n quan kh&aacute;c trong trường hợp cần thiết.</p>\n<p>&nbsp;</p>",
+   "priority": 1
+  },
+  {
+   "id": "b6d7250c-0a6e-467e-894a-d5077f2c06ee",
+   "question": "Tôi có đặt chỗ trên chuyến bay của Vietjet nhưng chuyến bay lại bị trễ, tôi có được hỗ trợ hay bồi thường không?",
+   "answer": "<p>&nbsp;</p>\n<p>T&ugrave;y theo từng trường hợp cụ thể, mức thời gian lịch bay thay đổi cụ thể, Vietjet sẽ c&oacute; c&aacute;c phương &aacute;n hỗ trợ hoặc bồi thường đ&uacute;ng theo ch&iacute;nh s&aacute;ch của H&atilde;ng cũng như qui định của Bộ Giao Th&ocirc;ng Vận Tải.</p>\n<p>&nbsp;</p>",
+   "priority": 2
+  },
+  {
+   "id": "48364032-105c-4380-9521-5191cbcb1405",
+   "question": "Tôi có đặt vé trên chuyến bay của Vietjet nhưng chuyến bay bị hủy sẽ được hỗ trợ như thế nào?",
+   "answer": "<p>&nbsp;</p>\n<p>Trong trường hợp chuyến bay bị hủy Vietjet sẽ đưa ra c&aacute;c phương &aacute;n hỗ trợ để h&agrave;nh kh&aacute;ch c&oacute; thể chọn lựa:</p>\n<ul>\n<li>Chuyển sang chuyến bay c&ugrave;ng chặng gần nhất (c&ograve;n chỗ).</li>\n<li>Chuyển sang c&aacute;c chuyến bay c&ugrave;ng chặng bất kỳ (c&ograve;n chỗ) nhưng kh&ocirc;ng muộn sớm/muộn hơn 72 tiếng so với giờ khởi h&agrave;nh dự kiến.</li>\n<li>Chuyển sang chuyến bay kh&aacute;c c&oacute; h&agrave;nh tr&igrave;nh tương đương để h&agrave;nh kh&aacute;ch c&oacute; thể đến được điểm đến tr&ecirc;n h&agrave;nh tr&igrave;nh.</li>\n<li>Bảo lưu gi&aacute; trị v&eacute; trong v&ograve;ng 180 ng&agrave;y.</li>\n</ul>\n<p>&nbsp;</p>",
+   "priority": 3
+  },
+  {
+   "id": "dd4463b3-f565-4c02-9da1-c1b31a4a60de",
+   "question": "Tôi đặt vé trên chuyến bay của Vietjet từ Phú Quốc đến Tp.HCM và nối chuyến đến Bangkok bằng Tiger Air. Tuy nhiên, chuyến bay của Vietjet trễ 1 giờ ảnh hưởng đến chuyến nối tiếp đi Bangkok của tôi. Vietjet có bồi thường cho tôi không?",
+   "answer": "<p>&nbsp;</p>\n<p>Vietjet rất lấy l&agrave;m tiếc v&igrave; việc trễ chuyến đ&atilde; ảnh hưởng đến kế hoạch của qu&yacute; kh&aacute;ch. Tuy nhi&ecirc;n, Ch&uacute;ng t&ocirc;i chỉ vận chuyển đơn chặng v&agrave; kh&ocirc;ng chịu tr&aacute;ch nhiệm dưới bất kỳ h&igrave;nh thức n&agrave;o về việc nối chuyến, kể cả trường hợp qu&yacute; kh&aacute;ch nhỡ chuyến bay tiếp theo.</p>\n<p>&nbsp;</p>",
+   "priority": 4
+  }
+ ],
+ "slugs": [
+  {
+   "languageId": "2f321ebe-16dc-4c72-ac60-08f8a4e1f4f1",
+   "languageShortName": "en",
+   "slug": "irregular-operation-1619090170192",
+   "name": "Irregular operation"
+  },
+  {
+   "languageId": "f2c04e87-4cd6-4f17-9c73-1bc4b8389b84",
+   "languageShortName": "ja",
+   "slug": "イレギュラリティー-1619161656693",
+   "name": "イレギュラリティー"
+  },
+  {
+   "languageId": "a6ca5a9f-6a9c-4f35-bf1c-c42ea3d62f14",
+   "languageShortName": "vi",
+   "slug": "cham-huy-chuyen-1619090170192",
+   "name": "Chậm hủy chuyến"
+  },
+  {
+   "languageId": "73efcbce-be6c-49da-a2ee-eeedf49a713d",
+   "languageShortName": "zh-CN",
+   "slug": "不可抗力因素-17344265305420",
+   "name": "不可抗力因素"
+  },
+  {
+   "languageId": "38d73b97-f22b-45b4-bd3f-3b055d44f2dc",
+   "languageShortName": "ko",
+   "slug": "불규칙한-작동-16274023841130",
+   "name": "불규칙한 작동"
+  },
+  {
+   "languageId": "bb3bc94e-9419-49a5-b6e0-3ada940db1ec",
+   "languageShortName": "th",
+   "slug": "ปัญหาการปฏิบัติการบิน-16998595571790",
+   "name": "ปัญหาการปฏิบัติการบิน"
+  },
+  {
+   "languageId": "60184bdd-b4d6-412e-b76c-9972c1c64c99",
+   "languageShortName": "zh-TW",
+   "slug": "不可抗力因素-17344265305421",
+   "name": "不可抗力因素"
+  },
+  {
+   "languageId": "4cbaba9a-987f-40d0-93e2-62bb067045dc",
+   "languageShortName": "ru",
+   "slug": "часто-задаваемые-вопросы-о-задержке-и-отмене-рейса-17031514589150",
+   "name": "Часто задаваемые вопросы о Задержке и отмене рейса"
+  },
+  {
+   "languageId": "59d7d08a-922c-42dc-ba80-164e69f46acc",
+   "languageShortName": "cs",
+   "slug": "nepravidelny-provoz-17788133783720",
+   "name": "Nepravidelný provoz"
+  }
+ ]
+}

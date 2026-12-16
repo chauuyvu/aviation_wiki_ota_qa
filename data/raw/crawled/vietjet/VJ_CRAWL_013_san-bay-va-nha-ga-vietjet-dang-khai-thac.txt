@@ -1,0 +1,123 @@
+Sân bay và nhà ga Vietjet đang khai thác
+
+Sân bay tại Việt Nam (bao gồm các cảng hàng không thuộc Việt Nam)
+QUỐC GIA | THÀNH PHỐ/TỈNH | TÊN SÂN BAY | MÃ SÂN BAY | NHÀ GA
+VIỆT NAM | Sân bay quốc tế tại Việt Nam
+TP. Hà Nội | Sân bay quốc tế Nội Bài | HAN | Nhà ga nội địa T1 Nhà ga quốc tế T2
+TP. Hồ Chí Minh | Sân bay quốc tế Tân Sơn Nhất | SGN | Nhà ga nội địa T1 Nhà ga quốc tế T2
+TP. Đà Nẵng | Sân bay quốc tế Đà Nẵng | DAD | Nhà ga nội địa T1 Nhà ga quốc tế T2
+Đặc khu Phú Quốc, tỉnh An Giang | Sân bay quốc tế Phú Quốc | PQC | Nhà ga nội địa, quốc tế
+Tỉnh Khánh Hòa | Sân bay quốc tế Cam Ranh | CXR | Nhà ga nội địa T1 Nhà ga quốc tế T2
+TP. Cần Thơ | Sân bay quốc tế Cần Thơ | VCA | Nhà ga nội địa, quốc tế
+Tỉnh Lâm Đồng | Sân bay quốc tế Liên Khương | DLI | Nhà ga nội địa, quốc tế
+TP. Hải Phòng | Sân bay quốc tế Cát Bi | HPH | Nhà ga nội địa, quốc tế
+TP. Huế | Sân bay quốc tế Phú Bài | HUI | Nhà ga nội địa T1 Nhà ga quốc tế T2
+Đặc khu Vân Đồn, Tỉnh Quảng Ninh | Sân bay quốc tế Vân Đồn | VDO | Nhà ga nội địa, quốc tế
+Tỉnh Nghệ An | Sân bay quốc tế Vinh | VII | Nhà ga nội địa, quốc tế
+Sân bay nội địa tại Việt Nam
+Tỉnh Điện Biên | Sân bay Điện Biên | DIN | Nhà ga nội địa
+Tỉnh Thanh Hóa | Sân bay Thọ Xuân | THD | Nhà ga nội địa
+Tỉnh Quảng Trị | Sân bay Đồng Hới | VDH | Nhà ga nội địa
+Tỉnh Đắk Lắk | Sân bay Buôn Ma Thuột | BMV | Nhà ga nội địa
+Tỉnh Đắk Lắk | Sân bay Tuy Hòa | TBB | Nhà ga nội địa
+Tỉnh Gia Lai | Sân bay Phù Cát | UIH | Nhà ga nội địa
+Tỉnh Gia Lai | Sân bay Pleiku | PXU | Nhà ga nội địa
+TP. Đà Nẵng | Sân bay Chu Lai | VCL | Nhà ga nội địa
+Đặc khu Côn Đảo, TP. Hồ Chí Minh | Sân bay Côn Đảo | VCS | Nhà ga nội địa
+Tỉnh Cà Mau | Sân bay Cà Mau | CAH | Nhà ga nội địa
+Sân bay quốc tế (bao gồm các cảng hàng không tại nước ngoài)
+QUỐC GIA | THÀNH PHỐ/TỈNH | TÊN SÂN BAY | MÃ SÂN BAY | NHÀ GA
+ẤN ĐỘ | Mumbai | Sân bay quốc tế Chhatrapati Shivaji | BOM | Nhà ga T2
+New Delhi | Sân bay quốc tế Indira Gandhi | DEL | Nhà ga T3
+Kochi | Sân bay quốc tế Cochin | COK | Nhà ga T3
+Ahmedabad | Sân bay quốc tế Sardar Vallabhbhai Patel | AMD | Nhà ga T2
+Tiruchirappalli | Sân bay quốc tế Tiruchirappalli | TRZ | Nhà ga T3
+Hyderabad | Sân bay quốc tế Rajiv Gandhi | HYD | Nhà ga Chính
+Bangalore | Sân bay quốc tế Kempegowda | BLR | Nhà ga T2
+NHẬT BẢN | Tokyo (Haneda) | Sân bay quốc tế Tokyo (Haneda) | HND | Nhà ga T3
+Osaka | Sân bay quốc tế Kansai | KIX | Nhà ga T1
+Tokyo (Narita) | Sân bay quốc tế Narita | NRT | Nhà ga T2
+Nagoya | Sân bay quốc tế Chubu Centrair | NGO | Nhà ga T1
+Fukuoka | Sân bay quốc tế Fukuoka | FUK | Nhà ga quốc tế
+Hiroshima | Sân bay Hiroshima | HIJ |
+Shizuoka | Sân bay Mt. Fuji Shizuoka | FSZ | Sảnh khởi hành quốc tế Tầng 2
+HÀN QUỐC | Busan | Sân bay quốc tế Gimhae | PUS | Nhà ga quốc tế
+Daegu | Sân bay quốc tế Daegu | TAE | Nhà ga quốc tế
+Incheon | Sân bay quốc tế Incheon | ICN | Nhà ga T1
+MALAYSIA | Kuala Lumpur | Sân bay quốc tế Kuala Lumpur (KLIA) | KUL | Nhà ga chính KLIA
+SINGAPORE | Singapore | Sân bay quốc tế Changi | SIN | Nhà ga T4
+INDONESIA | Jakarta | Sân bay quốc tế Soekarno-Hatta | CGK | Nhà ga T3 Ultimate
+Bali | Sân bay quốc tế Ngurah Rai (Denpasar) | DPS | Nhà ga quốc tế
+CAMBODIA | Xiêm Riệp | Sân bay quốc tế Siem Reap–Angkor | SAI | Nhà ga quốc tế T1
+MYANMAR | Yangon | Sân bay quốc tế Yangon | RGN | Nhà ga T1
+KAZAKHSTAN | Almaty | Sân bay quốc tế Almaty | ALA | Nhà ga T2
+Astana | Sân bay quốc tế Nursultan Nazarbayev | NQZ | Nhà ga T1
+UZBEKISTAN | Taskent | Sân bay quốc tế Vostosny | TAS | Nhà ga chính
+ÚC | Melbourne | Sân bay quốc tế Melbourne (Tullamarine) | MEL | Nhà ga T2
+Sydney | Sân bay quốc tế Sydney (Kingsford Smith) | SYD | Nhà ga T1
+Brisbane | Sân bay quốc tế Brisbane | BNE | Nhà ga quốc tế
+Perth | Sân bay quốc tế Perth | PER | Nhà ga T1
+THÁI LAN | Bangkok | Sân bay quốc tế Suvarnabhumi | BKK | Nhà ga chính
+Chiang Mai | Sân bay quốc tế Chiang Mai | CNX | Nhà ga quốc tế (VJ) Nhà ga nội địa (VZ)
+Chiang Rai | Sân bay quốc tế Chiang Rai | CEI | Nhà ga quốc tế
+Hat Yai | Sân bay quốc tế Hat Yai | HDY | Nhà ga quốc tế
+Khon Kaen | Sân bay Khon Kaen | KKC | Nhà ga quốc tế 1
+Krabi | Sân bay quốc tế Krabi | KBV | Nhà ga T1
+Nakhon Si Thammarat | Sân bay Nakhon Si Thammarat | NST |
+Phuket | Sân bay quốc tế Phuket | HKT | Nhà ga T2
+Surat Thani | Sân bay quốc tế Surat Thani | URT | Nhà ga quốc tế
+Ubon Ratchathani | Sân bay Ubon Ratchathani | UBP |
+Udon Thani | Sân bay quốc tế Udon Thani | UTH | Nhà ga chính
+Rayong | Sân bay quốc tế U-Tapao–Rayong–Pattaya | UTP | Nhà ga T2
+TRUNG QUỐC | Hợp Phì | Sân bay quốc tế Tân Kiều Hợp Phì | HFE |
+Hải Khẩu | Sân bay quốc tế Mỹ Lan Hải Khẩu | HAK |
+Bao Đầu | Sân bay Bao Đầu | BAV |
+Cáp Nhĩ Tân | Sân bay quốc tế Thái Bình Cáp Nhĩ Tân | HRB |
+Changsha | Sân bay quốc tế Changsha Huanghua | CSX |
+Côn Minh | Sân bay quốc tế Kunming Changshui | KMG |
+Đại Liên | Sân bay quốc tế Đại Liên | DLC |
+Tế Nam | Sân bay quốc tế Tế Nam | TNA |
+Hàng Châu | Sân bay quốc tế Hàng Châu | HGH |
+Hà Đông | Sân bay quốc tế Ngân Xuyên | INC |
+Hô Hòa Hạo Đặc | Sân bay quốc tế Bạch Tháp | HET |
+Lan Châu Trung Xuyên | Sân bay quốc tế Trung Xuyên | LHW |
+Lộc Khẩu Nam Kinh | Sân bay quốc tế Lộc Khẩu Nam Kinh | NKG |
+Nam Thông | Sân bay quốc tế Hưng Đông Nam Thông | NTG |
+Nam Xương | Sân bay quốc tế Xương Bắc Nam Xương | KHN |
+Ngạc Nhĩ Đa Tư | Sân bay Ngạc Nhĩ Đa Tư | DSN |
+Nghĩa Ô | Sân bay Nghĩa Ô | YIW |
+Ngô Vu Nam Ninh | Sân bay quốc tế Ngô Vu Nam Ninh | NNG |
+Ninh Ba | Sân bay quốc tế Lịch Xã Ninh Ba | NGB |
+Phúc Châu | Sân bay quốc tế Trường Lạc Phúc Châu | FOC |
+Thanh Đảo | Sân bay quốc tế Lưu Đình Thanh Đảo | TAO |
+Quý Dương | Sân bay Long Động Bảo Quý Dương | KWE |
+Tây An | Sân bay quốc tế Hàm Dương Tây An | XIY | Nhà ga T5
+Thạch Gia Trang | Sân bay quốc tế Chính Định Thạch Gia Trang | SJW |
+Thái Nguyên | Sân bay quốc tế Vũ Túc Thái Nguyên | TYN |
+Thành Đô | Sân bay quốc tế Song Lưu Thành Đô | CTU |
+Thẩm Dương | Sân bay quốc tế Đào Tiên Thẩm Dương | SHE |
+Thiên Tân | Sân bay quốc tế Tân Hải Thiên Tân | TSN |
+Thường Châu | Sân bay Bôn Ngưu Thường Châu | CZX |
+Thượng Hải | Sân bay quốc tế Phố Đông Thượng Hải | PVG | Nhà ga T2
+Trịnh Châu | Sân bay quốc tế Tân Trịnh Trịnh Châu | CGO |
+Trùng Khánh | Sân bay quốc tế Giang Bắc Trùng Khánh | CKG |
+Trương Gia Giới | Sân bay Hà Hoa Trương Gia Giới | DYG |
+Trường Xuân | Sân bay quốc tế Long Gia Trường Xuân | CGQ |
+Tuyền Châu | Sân bay quốc tế Tấn Gia Tuyền Châu | JJN |
+Vô Tích | Sân bay quốc tế Thạc Phóng Vô Tích | WUX |
+Vũ Hán | Sân bay quốc tế Thiên Hà Vũ Hán | WUH |
+Từ Châu | Sân bay Quan Âm Từ Châu | XUZ |
+Bắc Kinh | Sân bay quốc tế Đại Hưng Bắc Kinh | PKX |
+Quảng Châu | Sân bay quốc tế Bạch Vân Quảng Châu | CAN | Nhà ga T3
+HỒNG KÔNG (TRUNG QUỐC) | Hồng Kông | Sân bay quốc tế Hồng Kông | HKG | Nhà ga T2
+ĐÀI LOAN (TRUNG QUỐC) | Cao Hùng | Sân bay quốc tế Cao Hùng | KHH | Nhà ga quốc tế
+Đài Bắc | Sân bay quốc tế Đài Loan Đào Viên | TPE | Nhà ga T1
+Đài Nam | Sân bay Đài Nam | TNN | Nhà ga quốc tế
+Đài Trung | Sân bay quốc tế Đài Trung | RMQ | Nhà ga T2
+MA CAU (TRUNG QUỐC) | Ma Cau | Sân bay quốc tế Ma Cau | MFM | Nhà ga quốc tế
+PHILIPPINES | Manila | Sân bay quốc tế Ninoy Aquino | MNL | Nhà ga T1
+Cebu | Sân bay quốc tế Mactan-Cebu | CEB | Nhà ga T2
+Angeles, Pampanga | Sân bay quốc tế Clark | CRK | Nhà ga T2
+CỘNG HOÀ SÉC | Praha | Sân bay quốc tế Václav Havel Praha | PRG | Nhà ga T1
+SRI LANKA | Colombo | Sân bay quốc tế Bandaranaike | CMB | Nhà ga quốc tế
+MALDIVES | Malé | Sân bay Quốc tế Velana | MLE | Nhà ga T1

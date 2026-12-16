@@ -1,0 +1,28 @@
+Thanh toán đa tiền tệ
+
+Thanh toán đa tiền tệ
+Thanh toán đa tiền tệ (Multiple Currency Pricing - MCP)
+Thanh toán đa tiền tệ (MCP) cho phép Quý khách thanh toán mã đặt chỗ bằng một trong các đơn vị tiền tệ được cung cấp. Chức năng hiện hỗ trợ cho các loại thẻ tín dụng sau:
+- Visa
+- MasterCard
+- Japan Credit Bureau (JCB)
+Đơn vị Tiền tệ được chấp nhận
+Quý khách có thể lựa chọn một trong các loại tiền tệ sau để quy đổi và thanh toán:
+- VND – Đồng Việt Nam
+- USD – Đô la Mỹ
+- HKD – Đô la Hồng Kông
+- SGD – Đô la Singapore
+- THB – Baht Thái Lan
+- MYR – Ringgit Malaysia
+- KRW – Won Hàn Quốc
+- INR – Rupee Ấn Độ
+- CNY – Nhân dân tệ Trung Quốc
+- TWD – Đô la Đài Loan mới
+Điều kiện và Điều khoản
+- Tỷ giá hối đoái được áp dụng tại thời điểm xuất vé được xem là tỷ giá cuối cùng.
+- Nếu Quý khách chọn thanh toán bằng đơn vị tiền tệ thông qua Thanh toán đa tiền tệ (MCP), tổng số tiền thanh toán theo đơn vị tiền tệ đã chọn sẽ được hiển thị trên vé điện tử gửi về email của Quý khách.
+- Khoản hoàn tiền sẽ được xử lý bằng đơn vị tiền tệ mà Quý khách đã chọn khi xuất vé và áp dụng cùng tỷ giá hối đoái tại thời điểm xuất vé.
+- Sun PhuQuoc Airways có quyền hủy giao dịch bất kỳ thời điểm nào sau đó nếu phát hiện hoặc có dấu hiệu cho thấy giao dịch thẻ tín dụng có hành vi gian lận.
+- Sun PhuQuoc Airways là hãng hàng không có trụ sở tại Việt Nam. Đối với các khoản thanh toán bằng thẻ quốc tế, ngân hàng phát hành thẻ của Quý khách có thể áp dụng các khoản phí bổ sung như phí giao dịch quốc tế hoặc phí chuyển đổi ngoại tệ. Các khoản phí này sẽ khác nhau tùy theo ngân hàng, loại thẻ và đơn vị tiền tệ thanh toán.
+- Sun PhuQuoc Airways không tham gia vào việc áp dụng các khoản phí này và không chịu trách nhiệm đối với các khoản phí đó. Chủ thẻ nên liên hệ trực tiếp với ngân hàng phát hành thẻ để biết thêm thông tin về các khoản phí áp dụng và điều khoản sử dụng thẻ.
+- Các điều khoản này và danh sách các loại tiền tệ khả dụng có thể được thay đổi bất kỳ lúc nào mà không cần thông báo trước.

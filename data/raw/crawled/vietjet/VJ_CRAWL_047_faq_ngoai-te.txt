@@ -1,0 +1,78 @@
+Câu hỏi thường gặp - Ngoại tệ
+
+Hỏi: Tôi có thể mua ngoại tệ nào?
+Đáp: Hiện tại bạn có thể mua AUD, EUR, USD, JPY, CAD, THB.
+
+Hỏi: Giới hạn tối đa tôi có thể mua ngoại tệ là bao nhiêu?
+Đáp: Tối đa là 5.000 USD/lần xuất cảnh (các loại ngoại tệ khác quy đổi tương đương) theo quy định đính kèm.
+
+Hỏi: Tôi có thể nhận ngoại tệ sau bao lâu?
+Đáp: Bạn có thể nhận ngoại tệ ngay sau khi thanh toán và muộn nhất vào 16h30 sau 2 ngày kể từ ngày giao dịch hoàn tất (không tính thứ Bảy, Chủ Nhật và ngày lễ).
+Trường hợp KH đăng ký mua ngoại tệ thành công trước 16h30: KH có thể nhận ngay và chậm nhất là 2 ngày sau kể từ ngày đăng ký mua ngoại tệ thành công (giờ nhận trong giờ làm việc theo quy định của HDBank).
+Trường hợp KH đăng ký mua ngoại tệ thành công sau 16h30: KH có thể nhận trong vòng 3 ngày làm việc (giờ nhận trong giờ làm việc theo quy định của HDBank).
+
+Hỏi: Tôi có thể thanh toán bằng phương thức nào?
+Đáp: Khách
+hàng
+có thể thanh toán qua ứng dụng ngân hàng có hỗ trợ việc QR.
+
+Hỏi: Tôi có thể mua ngoại tệ trước ngày khởi hành bao lâu?
+Đáp: Bạn chỉ có thể mua ngoại tệ trong vòng 15 ngày trước ngày khởi hành.
+
+Hỏi: Điều gì xảy ra nếu tôi không nhận ngoại tệ đúng hạn?
+Đáp: Bạn cần đến phòng giao dịch HDBank để hủy giao dịch và hoàn tiền.
+
+Hỏi: Tôi có thể đổi ngoại tệ đã mua sang loại khác không?
+Đáp: Không, ngoại tệ đã mua không thể đổi sang loại khác.
+
+Hỏi: Tôi có thể hủy giao dịch sau khi đã thanh toán không?
+Đáp: Bạn có thể hủy giao dịch tại HDBank nếu chưa nhận ngoại tệ và sẽ không bị tính phí hủy. Số tiền sẽ được hoàn trả vào tài khoản mà bạn đã sử dụng để mua ngoại tệ.
+
+Hỏi: Tỷ giá có thay đổi trong quá trình thanh toán không?
+Đáp: Có, nếu tỷ giá thay đổi, bạn cần nạp thêm tiền để tiếp tục giao dịch.
+
+Hỏi: Nếu tỷ giá tại thời điểm đăng ký mua ngoại tệ khác với tỷ giá tại thời điểm nhận ngoại tệ thì sao?
+Đáp: HDBank xét tỷ giá tại thời điểm Khách hàng đăng ký mua ngoại tệ so sánh với tỷ giá trần (mức cao nhất) của ngày Khách hàng nhận ngoại tệ:
+·
+Nếu tỷ giá tại thời điểm đăng ký > tỷ giá trần ngày nhận ngoại tệ, giao dịch sẽ được thực hiện theo tỷ giá trần, và HDBank hoàn tiền thừa cho khách hàng.
+·
+Nếu tỷ giá tại thời điểm đăng ký
+≤
+tỷ giá trần ngày nhận ngoại tệ, giao dịch sẽ được thực hiện đúng theo tỷ giá tại thời điểm đăng ký.
+Khách hàng luôn được mua ngoại tệ với mức giá tốt nhất, trong phạm vi cam kết theo tỷ giá trần – sàn do HDBank công bố.
+
+Hỏi: Tôi có thể mua ngoại tệ cho người khác không?
+Đáp: Khách
+hàng
+vẫn có thể đặt ngoại tệ cho người khác với thông tin tương ứng như trên mã vé máy bay.
+
+Hỏi: Mua bán ngoại tệ áp dụng cho hành khách có hành trình bay như thế nào?
+Đáp: Áp dụng cho hành khách có vé máy bay quốc tế khứ hồi của Vietjet.
+
+Hỏi: Hành khách có thể mua ngoại tệ qua đâu?
+Đáp: Đăng ký mua ngoại tệ qua Web/App Vietjet Air.
+
+Hỏi: Có được mua ngoại tệ khi vé chưa thanh toán không?
+Đáp: Khách hàng
+vẫn đăng ký mua ngoại tệ trên App/ Web Vietjet Air khi vé máy bay chưa được thanh toán thành công (trạng thái chờ thanh toán), trường hợp để nhận thành công ngoại tệ tại quầy thì bắt buộc vé máy bay phải được thanh toán thành công.
+
+Hỏi: Khi đang giao dịch thanh toán đổi ngoại tệ mà tỉ giá lên thì làm sao?
+Đáp: Khách hàng phải nạp thêm để tiếp tục giao dịch.
+
+Hỏi: Mua bán ngoại tệ có áp dụng cho chuyến bay quốc nội Việt Nam không?
+Đáp: Không áp dụng cho hành khách có chuyến bay quốc nội Việt Nam.
+
+Hỏi: Các giấy tờ bắt buộc phải có khi ra ngân hàng là gì?
+Đáp: Khách hàng cần đem theo Passport/Visa và mã QR nhận được sau khi thanh toán thành công.
+
+Hỏi: Tôi muốn thay đổi chi nhánh nhận ngoại tệ sau khi thanh toán thành công thì có được không?
+Đáp: Không, khách hàng chỉ có thể nhận ngoại tệ tại chi nhánh đã đăng ký.
+
+Hỏi: Tôi có cần mở tài khoản tại ngân hàng HDBank để sử dụng dịch vụ không?
+Đáp: Khách hàng không cần mở tài khoản tại HDBank.
+
+Hỏi: Tôi có thể nhận ngoại tệ bằng cách nào?
+Đáp: Nhận ngoại tệ mặt tại quầy giao dịch CN/PGD HDBank, nơi khách hàng đã chọn khi mua ngoại tệ.
+
+Hỏi: Hiện tại có áp dụng bất kỳ phí giao dịch nào cho khách hay không?
+Đáp: Hiện tại chưa áp dụng bất kỳ các loại phí nào cho Khách hàng.

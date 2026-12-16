@@ -1,0 +1,212 @@
+{
+ "status": true,
+ "message": "Lấy dữ liệu thành công",
+ "faqs": [
+  {
+   "id": "92fa580d-0d07-44e7-a574-42f4a076c40e",
+   "question": "Làm thủ tục chuyến bay trực tuyến (Web Check-in) là gì?",
+   "answer": "Dịch vụ làm thủ tục trực tuyến là dịch vụ cung cấp cho khách việc tự làm thủ tục lên máy bay từ bất cứ thiết bị nào có nối mạng internet và kết nối được với website của Vietjet. Hành khách làm thủ tục trực tuyến có thể tự lựa chọn chỗ ngồi trên chuyến bay và các dịch vụ khác.",
+   "priority": 1
+  },
+  {
+   "id": "13078d90-d153-4301-8e7d-2c1c3bb90338",
+   "question": "Tôi chưa được xác nhận chỗ trên chuyến bay, tôi có thể làm thủ tục trực tuyến được không?",
+   "answer": "Việc làm thủ tục trực tuyến chỉ áp dụng cho các hành khách đã có vé điện tử còn hiệu lực, đã xác nhận chỗ trên chuyến bay.",
+   "priority": 2
+  },
+  {
+   "id": "19d04ce7-82df-4b62-b00f-3a5e5dd7354c",
+   "question": "Tôi có yêu cầu về dịch vụ xe lăn, tôi có thể làm thủ tục trực tuyến được không?",
+   "answer": "Hiện nay việc làm thủ tục trực tuyến không áp dụng cho các hành khách có yêu cầu dịch vụ đặc biệt. Do đó, nếu Quý khách yêu cầu dịch vụ xe lăn vui lòng liên hệ với Phòng vé hoặc Tổng đài của Vietjet ít nhất 24 tiếng trước giờ khởi hành dự kiến để đặt dịch vụ.",
+   "priority": 3
+  },
+  {
+   "id": "b86b511c-98aa-4d12-882f-69e9eadb2d48",
+   "question": "Những chuyến bay nào của Vietjet tôi có thể làm thủ tục trực tuyến?",
+   "answer": "<p>Qu&yacute; kh&aacute;ch tham khảo chi tiết th&ocirc;ng tin v&agrave; ho&agrave;n tất thủ tục trực tuyến <span style=\"color: #0861ff;\"><a style=\"color: #0861ff;\" href=\"https://www.vietjetair.com/vi/checkin\" target=\"_blank\" rel=\"noopener\">tại đ&acirc;y</a></span>.</p>",
+   "priority": 4
+  },
+  {
+   "id": "16d6a666-05e7-442b-b50d-1b95b5121b36",
+   "question": "Tôi có thể làm thủ tục trực tuyến cho chuyến bay của mình vào thời điểm nào?",
+   "answer": "<p>Qu&yacute; kh&aacute;ch c&oacute; thể l&agrave;m thủ tục trực tuyến trong khoảng thời gian từ 24 giờ đến 01 giờ trước giờ khởi h&agrave;nh theo lịch của chuyến bay.</p>",
+   "priority": 5
+  },
+  {
+   "id": "90766f0b-4b45-41d9-84c7-50549ed234bd",
+   "question": "Đoàn khách của tôi gồm 10 người, tôi có thể làm thủ tục trực tuyến được không?",
+   "answer": "Tự làm thủ tục không áp dụng cho trường hợp một mã đặt chỗ có hơn 9 khách.",
+   "priority": 6
+  },
+  {
+   "id": "5e6f0263-72c1-4968-97c1-de2bd5065731",
+   "question": "Tôi có thể làm thủ tục trực tuyến cho hành trình khứ hồi không ?",
+   "answer": "Đối với hành trình khứ hồi, thời gian làm thủ tục trực tuyến trong vòng 24 giờ đến 01 giờ trước giờ khởi hành của mỗi chuyến bay.",
+   "priority": 7
+  },
+  {
+   "id": "9d11eca6-bd88-4ef2-ad01-3f371cf47614",
+   "question": "Tại sao tôi không thực hiện làm thủ tục trực tuyến được?",
+   "answer": "Nếu không làm được thủ tục trực tuyến, Quý khách cần kiểm tra lại các thông tin cá nhân và thông tin đặt chỗ. Một số lý do không cho phép làm thủ tục trực tuyến như sau:\n. Quý khách có yêu cầu các dịch vụ đặc biệt.\n. Quý khách đi cùng trẻ nhỏ dưới 02 tuổi.\n. Quý khách đi trên chuyến bay của hãng hàng không khác khai thác.\n. Mã đặt chỗ của Quý khách chưa được xác nhận\n. Quý khách chưa thanh toán tiền vé\n. Thông tin Quý khách nhập có thể chưa đúng\n. Thời gian làm thủ tục của Quý khách nằm ngoài thời gian cho phép làm thủ tục là từ 24 giờ đến 01 giờ trước giờ khởi hành dự kiến",
+   "priority": 8
+  },
+  {
+   "id": "b4d399ce-17b9-4ec9-8e81-047a4904f67c",
+   "question": "Tôi đã hoàn tất làm thủ tục trực tuyến, vậy khi đến sân bay tôi phải làm gì tiếp theo?",
+   "answer": "Khi đã hoàn tất việc làm thủ tục trực tuyến, hành khách cần thực hiện các thủ tục sau tại sân bay:\n-Trường hợp khách có hành lý ký gửi hoặc chưa in thẻ lên máy bay phải có mặt tại quầy thủ tục sân bay muộn nhất 50 phút trước giờ khởi hành dự kiến để gửi hành lý và in thẻ lên máy bay, vì chúng tôi đóng quầy trước 40 phút so với giờ khởi hành dự kiến của chuyến bay. Chúng tôi có quầy LÀM THỦ TỤC TRỰC TUYẾN phục vụ cho hành khách đã tự làm thủ tục trực tuyến. Sau khi hoàn tất hành khách tiếp tục qua cửa kiểm tra an ninh, vào phòng chờ và lên tàu bay.\n-Trường hợp khách không có hành lý ký gửi và đã có thẻ lên máy bay tự in sẽ qua cửa anh ninh, vào phòng chờ và lên tàu bay. Hành khách vui lòng có mặt tại cửa khởi hành 30 phút trước giờ khởi hành dự kiến để ra tàu bay, cửa ra tàu bay sẽ đóng trước 15 phút so với giờ khởi hành dự kiến.\nHành khách tự làm thủ tục trực tuyến bằng ứng dụng Vietjet Air trên thiết bị di động (mobile app) có thể sử dụng thẻ lên máy bay từ thiết bị di động, không cần in thẻ lên máy bay.",
+   "priority": 9
+  },
+  {
+   "id": "60d7d645-5bd3-4363-98d7-a27f7ef66d9a",
+   "question": "Khi tôi đã hoàn tất việc làm thủ tục trực tuyến, có thể xảy ra trường hợp tôi phải làm thủ tục lại từ đầu hoặc phải thay đổi vị trí ghế ngồi khi lên sân bay hay không?",
+   "answer": "Hệ thống làm thủ tục trực tuyến là nhằm tạo sự thuận tiện cho hành khách khi đi trên các chuyến bay của Vietjet, do đó Vietjet sẽ luôn đảm bảo giữ chỗ cho những hành khách đã hoàn tất việc làm thủ tục trên internet và thực hiện xác nhận thẻ theo đúng thời gian quy định. Tuy nhiên, trong một số trường hợp nhất định như liên quan đến vấn đề an toàn, an ninh của chuyến bay hoặc các tình huống cần thiết khác, Vietjet có thể phải yêu cầu hành khách đã hoàn tất việc làm thủ tục trực tuyến thực hiện việc làm thủ tục lại tại quầy, thay đổi vị trí ghế mà không cần báo trước. Để đảm bảo an toàn chuyến bay, Vietjet rất mong sự thông cảm của hành khách.",
+   "priority": 10
+  },
+  {
+   "id": "2100dca7-7222-4a5b-a0d8-f4ca24d1229d",
+   "question": "Nếu tôi chưa thể hoàn tất việc làm thủ tục trên mạng vì nhiều lý do thì tôi sẽ phải làm gì?",
+   "answer": "Trong trường hợp Quý khách không thể hoàn tất việc làm thủ tục trên mạng, vui lòng đến sân bay theo đúng thời gian quy định để hoàn tất thủ tục.",
+   "priority": 11
+  },
+  {
+   "id": "61a3ea54-e13e-4c5a-b9ac-a3f866139485",
+   "question": "Tại sao phải xuất trình Căn cước công dân khi làm thủ tục các chuyến bay quốc nội?",
+   "answer": "<p>Xuất tr&igrave;nh Căn cước c&ocirc;ng d&acirc;n khi l&agrave;m thủ tục chuyến bay quốc nội để chứng minh người đi đ&uacute;ng l&agrave; người c&oacute; t&ecirc;n tr&ecirc;n v&eacute;. Ngo&agrave;i ra Qu&yacute; kh&aacute;ch cũng phải xuất tr&igrave;nh được m&atilde; đặt chỗ để đảm bảo cho việc kh&ocirc;ng nhầm v&eacute; của kh&aacute;ch kh&aacute;c.</p>",
+   "priority": 12
+  },
+  {
+   "id": "986fbc4c-cd57-4e4d-b9bc-0aba1129db58",
+   "question": "Khi làm thủ tục tôi có cần xuất trình vé điện tử?",
+   "answer": "Khi làm thủ tục Quý khách phải xuất trình vé điện tử hoặc cung cấp thông tin về mã đặt chỗ cho chúng tôi.",
+   "priority": 13
+  },
+  {
+   "id": "a553370e-c084-497f-bf85-ba55348f1846",
+   "question": "Tôi bị mất CCCD, tôi có thể sử dụng loại giấy tờ nào thay thế?",
+   "answer": "<p>Qu&yacute; kh&aacute;ch c&oacute; thể sử dụng c&aacute;c giấy tờ thay thế kh&aacute;c c&ograve;n hiệu lực như: Chứng minh thư của qu&acirc;n đội, chứng minh thư c&ocirc;ng An, thẻ đảng vi&ecirc;n, thẻ nh&agrave; b&aacute;o, hộ chiếu.</p>",
+   "priority": 14
+  },
+  {
+   "id": "765e8b11-7e66-4ad1-8a8d-d84716b1397f",
+   "question": "Tôi phải có mặt tại quầy làm thủ tục check-in muộn nhất là bao nhiêu phút trước giờ khởi hành?",
+   "answer": "<p>Qu&yacute; kh&aacute;ch n&ecirc;n đến quầy l&agrave;m thủ tục check-in sớm để ho&agrave;n tất c&aacute;c thủ tục chuyến bay, đặc biệt trong c&aacute;c giai đoạn cao điểm, đ&ocirc;ng kh&aacute;ch.</p>\n<p>Theo quy định, quầy l&agrave;m thủ tục sẽ đ&oacute;ng <strong>40 ph&uacute;t </strong>trước giờ khởi h&agrave;nh dự kiến đối với c&aacute;c chuyến bay nội địa;</p>\n<p><strong>60 ph&uacute;t </strong>trước giờ khởi h&agrave;nh dự kiến đối với c&aacute;c chuyến bay qu&ocirc;c tế xuất ph&aacute;t từ Nhật Bản, H&agrave;n Quốc, Ấn Độ;</p>\n<p><strong>50 ph&uacute;t </strong>trước giờ khởi h&agrave;nh dự kiến đối với c&aacute;c chuyến bay qu&ocirc;c tế kh&aacute;c.</p>",
+   "priority": 15
+  },
+  {
+   "id": "c41e0f98-533d-4f6b-9240-5c92a9d35d76",
+   "question": "Tôi có thể nhờ bạn (đi cùng chuyến bay) làm thủ tục trước cho mình?",
+   "answer": "Theo quy định về an ninh Hàng Không mỗi hành khách phải có mặt tại quầy khi làm thủ tục. Do đó, Quý khách không thể nhờ người khác làm thủ tục cho mình.",
+   "priority": 16
+  },
+  {
+   "id": "3d4b0ecc-81e4-4538-b8fe-4fb2d0afed81",
+   "question": "Tôi sẽ phải làm gì khi đã sát giờ bay mà vẫn còn kẹt lại tại khu vực làm thủ tục hoặc khu vực soi chiếu an ninh?",
+   "answer": "Khi Quý khách ở trong tình trạng nói trên, Quý khách hãy thông báo ngay cho nhân viên của Vietjet và họ sẽ cố gắng hết sức để hỗ trợ Quý khách. Quý khách hãy lưu ý những thông báo của chúng tôi về giờ khởi hành, giờ đóng quầy khi Quý khách đang xếp hàng làm thủ tục.",
+   "priority": 17
+  },
+  {
+   "id": "5dd19782-3dc2-454d-9d98-2f6670a9f551",
+   "question": "Tôi đã làm thủ tục chuyến bay nhưng bị trễ giờ lên máy bay. Tôi sẽ được giải quyết như thế nào?",
+   "answer": "Để đảm bảo chuyến bay đúng giờ, tất cả hành khách phải đến cửa ra máy bay ít nhất 30 phút trước giờ cất cánh. Nếu Quý khách không có mặt tại cửa ra máy bay ít nhất 15 phút trước giờ khởi hành, máy bay sẽ đóng cửa và cất cánh. Vietjet sẽ không chịu trách nhiệm cho các trường hợp đến cửa khởi hành trễ.",
+   "priority": 18
+  },
+  {
+   "id": "273e4fda-a88a-4ca3-8b32-d1d206a7366d",
+   "question": "Làm thủ tục chuyến bay (check-in) và làm thủ tục lên tàu (boarding) có gì khác nhau?",
+   "answer": "Sau khi làm thủ tục chuyến bay, Quý khách được xác nhận thực hiện chuyến bay, gửi hành lý và nhận được Thẻ lên tàu. Thủ tục lên tàu là khi hành khách thực sự có mặt trên máy bay.\nDo vậy, sau khi làm thủ tục chuyến bay, Quý khách lưu ý bố trí đủ thời gian thực hiện các thủ tục kiểm tra an ninh và thủ tục xuất cảnh để đảm bảo có mặt tại cửa lên máy bay đúng giờ.",
+   "priority": 19
+  },
+  {
+   "id": "b9bc1a6f-2e8e-46d9-968a-ab39a44d13a0",
+   "question": "Tôi chưa có tài khoản VNeID thì có được làm Thủ tục bằng Sinh trắc học không?",
+   "answer": "<p>Kh&ocirc;ng. H&agrave;nh kh&aacute;ch cần cập nhật t&agrave;i khoản định danh điện tử VNeID mức 2 v&agrave; đảm bảo đang sử dụng phi&ecirc;n bản ứng dụng mới nhất.</p>",
+   "priority": 20
+  },
+  {
+   "id": "744e41bd-6027-4e5b-9252-9391b50a2367",
+   "question": "Thủ tục bằng Sinh trắc học (Check-in FaceID) có thay thế quầy làm thủ tục không?",
+   "answer": "<p>Kh&ocirc;ng bắt buộc. Đ&acirc;y l&agrave; lựa chọn th&ecirc;m gi&uacute;p tiết kiệm thời gian. H&agrave;nh kh&aacute;ch vẫn c&oacute; thể chọn l&agrave;m thủ tục tại quầy như trước đ&acirc;y.</p>",
+   "priority": 21
+  },
+  {
+   "id": "688bda95-4f1f-4422-9b47-4a42f775df31",
+   "question": "Tính năng này áp dụng ở sân bay nào?",
+   "answer": "<p>&Aacute;p dụng thử nghiệm giai đoạn đầu tại s&acirc;n bay quốc tế Nội B&agrave;i - Th&agrave;nh phố H&agrave; Nội. Danh s&aacute;ch sẽ được cập nhật t&ugrave;y theo tiến độ triển khai v&agrave; ho&agrave;n thiện hệ thống của Bộ C&ocirc;ng an c&ocirc;ng bố.</p>",
+   "priority": 22
+  },
+  {
+   "id": "cd82b414-bc49-42e8-b0aa-d2f96be90913",
+   "question": "Khách sử dụng xe lăn có thể check-in bằng FaceID không?",
+   "answer": "<p>C&oacute;. Miễn l&agrave; khu&ocirc;n mặt kh&aacute;ch r&otilde; r&agrave;ng trong khung nhận diện camera v&agrave; đ&atilde; đăng k&yacute; sinh trắc học tr&ecirc;n VNeID, hệ thống vẫn nhận diện v&agrave; hỗ trợ b&igrave;nh thường.</p>",
+   "priority": 23
+  },
+  {
+   "id": "d2520dca-cc59-4e0d-87fc-c2fb7d80ad32",
+   "question": "Khách nước ngoài có sử dụng được không?",
+   "answer": "<p>Hiện tại chưa &aacute;p dụng cho kh&aacute;ch nước ngo&agrave;i. T&iacute;nh năng chỉ d&agrave;nh cho c&ocirc;ng d&acirc;n Việt Nam đ&atilde; đăng k&yacute; sinh trắc học tr&ecirc;n VNeID.</p>",
+   "priority": 24
+  },
+  {
+   "id": "cb161655-7d11-44d0-aed9-0abff82d4003",
+   "question": "Thông tin cá nhân có được bảo mật không?",
+   "answer": "<p>C&oacute;. Dữ liệu FaceID được đối so&aacute;t trực tiếp với hệ thống của Bộ C&ocirc;ng an. Vietjet kh&ocirc;ng lưu trữ dữ liệu sinh trắc học của h&agrave;nh kh&aacute;ch.</p>",
+   "priority": 27
+  }
+ ],
+ "slugs": [
+  {
+   "languageId": "38d73b97-f22b-45b4-bd3f-3b055d44f2dc",
+   "languageShortName": "ko",
+   "slug": "비행-절차-1599453517718",
+   "name": "비행 절차"
+  },
+  {
+   "languageId": "2f321ebe-16dc-4c72-ac60-08f8a4e1f4f1",
+   "languageShortName": "en",
+   "slug": "flight-procedures-1619722426262",
+   "name": "Flight procedures"
+  },
+  {
+   "languageId": "a6ca5a9f-6a9c-4f35-bf1c-c42ea3d62f14",
+   "languageShortName": "vi",
+   "slug": "thu-tuc-chuyen-bay-1619722384700",
+   "name": "Thủ tục chuyến bay"
+  },
+  {
+   "languageId": "73efcbce-be6c-49da-a2ee-eeedf49a713d",
+   "languageShortName": "zh-CN",
+   "slug": "航行途中-1608608410903",
+   "name": "航行途中"
+  },
+  {
+   "languageId": "60184bdd-b4d6-412e-b76c-9972c1c64c99",
+   "languageShortName": "zh-TW",
+   "slug": "登機手續-17344265473410",
+   "name": "登機手續"
+  },
+  {
+   "languageId": "bb3bc94e-9419-49a5-b6e0-3ada940db1ec",
+   "languageShortName": "th",
+   "slug": "flight-procedures-1619722418511",
+   "name": "Flight procedures"
+  },
+  {
+   "languageId": "f2c04e87-4cd6-4f17-9c73-1bc4b8389b84",
+   "languageShortName": "ja",
+   "slug": "飛行手順-16273812161910",
+   "name": "飛行手順"
+  },
+  {
+   "languageId": "4cbaba9a-987f-40d0-93e2-62bb067045dc",
+   "languageShortName": "ru",
+   "slug": "часто-задаваемые-вопросы-о-оформлении-полетов-17031534470170",
+   "name": "Часто задаваемые вопросы о оформлении полетов"
+  },
+  {
+   "languageId": "59d7d08a-922c-42dc-ba80-164e69f46acc",
+   "languageShortName": "cs",
+   "slug": "letove-postupy-17788135019070",
+   "name": "Letové postupy"
+  }
+ ]
+}

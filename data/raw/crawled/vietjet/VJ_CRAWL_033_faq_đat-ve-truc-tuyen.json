@@ -1,0 +1,128 @@
+{
+ "status": true,
+ "message": "Lấy dữ liệu thành công",
+ "faqs": [
+  {
+   "id": "db11d8bd-d132-454a-a865-8dfeed0e5bfc",
+   "question": "Tôi có thể đặt chỗ, mua vé máy bay trên website của Vietjet cho các chuyến bay nào?",
+   "answer": "<p>Qu&yacute; kh&aacute;ch c&oacute; thể đặt chỗ, mua v&eacute; tr&ecirc;n c&aacute;c chuyến bay nội địa, quốc tế do Vietjet khai th&aacute;c.</p>",
+   "priority": 1
+  },
+  {
+   "id": "09a5a022-cf4c-4626-96d8-b6aafd747f2b",
+   "question": "Tôi có thể đặt chỗ, mua vé máy bay trên website của Vietjet bao lâu trước giờ khởi hành? và thời hạn thanh toán vé là bao lâu?",
+   "answer": "Quý khách có thể đặt chỗ, mua vé máy bay trên website của Vietjet tối thiểu 4 giờ trước giờ khởi hành. Quý khách vui lòng thanh toán trong vòng 24 giờ kể từ khi đặt chỗ và tối thiểu 12 giờ trước giờ khởi hành.",
+   "priority": 2
+  },
+  {
+   "id": "dfcef8b3-24d6-47e6-935d-cba98524e0d5",
+   "question": "Tôi có thể đặt chỗ, mua vé máy bay trên website của Vietjet cho trẻ sơ sinh dưới 2 tuổi được không?",
+   "answer": "Quý khách có thể đặt chỗ, mua vé cho trẻ sơ sinh dưới 2 tuổi ngồi chung ghế với người lớn. Để có thêm thông tin quý khách vui lòng liên hệ tổng đài 19001886",
+   "priority": 3
+  },
+  {
+   "id": "ea4ac122-a61e-4ce7-998e-05e9814fcf57",
+   "question": "Tôi có thể đặt chỗ, mua vé máy bay trên website của Vietjet tối đa cho bao nhiêu người trong một lần giao dịch?",
+   "answer": "Quý khách có thể đặt chỗ, mua vé được tối đa cho 9 người (không kể trẻ sơ sinh dưới 2 tuổi) trong một lần giao dịch.",
+   "priority": 4
+  },
+  {
+   "id": "764b8a1d-7fd9-4c05-8f4b-c9dcdaa9a841",
+   "question": "Tôi muốn mua vé may bay trên website với số lượng trên 10 người thì phải làm sao?",
+   "answer": "Đối với các trường hợp mua vé đoàn quý khách lòng liên hệ địa chỉ email: group@vietjetair.com",
+   "priority": 5
+  },
+  {
+   "id": "e25dbf29-0101-4082-8406-1349aee08ec1",
+   "question": "Làm thế nào để chọn được giá tốt nhất khi mua vé máy bay trên website của Vietjet ?",
+   "answer": "Khi tìm kiếm chuyến bay trên website của Vietjet Air, hệ thống luôn hiển thị thông tin từ mức giá thấp nhất còn chỗ tại thời điểm đó để Quý khách dễ dàng lựa chọn, đồng thời Quý khách có thể nhấp vào ô “tìm giá vé rẻ nhất”. Quý khách vui lòng tham khảo chi tiết về các loại giá vé máy bay và điều kiện áp dụng.",
+   "priority": 6
+  },
+  {
+   "id": "4ee08e98-42d4-4822-9c78-fed93ca8e350",
+   "question": "Tôi mua vé với loại hành trình “nhiều chặng”, hệ thống luôn hiển thị mức giá thấp nhất, làm thế nào để lựa chọn mức giá linh hoạt hơn?",
+   "answer": "<p>Bạn c&oacute; thể mua h&agrave;nh tr&igrave;nh một chiều hoặc h&agrave;nh tr&igrave;nh khứ hồi ri&ecirc;ng cho từng chặng, hệ thống sẽ hiển thị tất cả gi&aacute; v&eacute; của chỗ ngồi c&ograve;n trống để bạn lựa chọn.</p>",
+   "priority": 7
+  },
+  {
+   "id": "9df27390-9970-4dce-89a1-7fce8ea865c1",
+   "question": "Có bao nhiêu hạng vé trên chuyến bay Vietjet, và các loại vé khác nhau như thê nào?",
+   "answer": "<p>C&oacute; 4 hạng v&eacute; tr&ecirc;n chuyến bay Vietjet: <strong>Skyboss Business</strong>, <strong>Skyboss</strong>, <strong>Deluexe</strong>, <strong>Eco</strong>. (<span style=\"color: #0041ff;\"><a style=\"color: #0041ff;\" href=\"https://www.vietjetair.com/vi/pages/de-co-chuyen-bay-tot-dep-1578323501979/dieu-kien-ve-1641466500765\" target=\"_blank\" rel=\"noopener\">chi tiết tại đ&acirc;y</a></span>)</p>",
+   "priority": 8
+  },
+  {
+   "id": "8303c35d-977f-4576-a1d8-51825f392571",
+   "question": "Sau khi thanh toán thành công trên website của Vietjet, tôi sẽ nhận vé máy bay như thế nào?",
+   "answer": "Ngay sau khi thanh toán thành công, hệ thống sẽ thông báo giao dịch thành công và gửi kèm mã đặt chỗ. Quý khách vui lòng lưu lại mã đặt chỗ của mình để thuận tiện cho việc tra cứu thông tin hành trình và vé điện tử. Vietjet đồng thời gửi thư xác nhận thông tin hành trình và vé máy bay điện tử tới địa chỉ thư điện tử mà Quý khách đã đăng ký.\nNếu Quý khách không nhận được thư điện tử xác nhận thông tin hành trình và vé máy bay từ Vietjet trong vòng 30 phút sau khi thanh toán thành công, Quý khách vui lòng thực hiện kiểm tra lại mã đặt chỗ của Quý khách theo hướng dẫn sau: Vào trang web của Vietjet, đến phần Thông tin đặt chỗ, chọn Quản lý đặt chỗ và nhập các thông tin như yêu cầu để kiểm tra Mã đặt chỗ. Trường hợp không tìm thấy mã đặt chỗ, Quý khách có thể liên hệ Trung tâm chăm sóc khách hàng 19001886 của chúng tôi để được trợ giúp.",
+   "priority": 9
+  },
+  {
+   "id": "69382b8f-7811-4aba-8c37-54a617e91511",
+   "question": "Vì sao sau khi giao dịch thành công tôi vẫn không nhận được xác nhận hành trình và vé điện tử?",
+   "answer": "Trường hợp này tôi phải làm thế nào? Có thể bạn đã ghi không đúng địa chỉ email trong lúc đặt vé. Trong trường hợp bạn đã đặt vé và có mã đặt chỗ vui lòng liên hệ với trung tâm hỗ trợ khách hàng 19001886 để được hỗ trợ thêm.",
+   "priority": 10
+  },
+  {
+   "id": "e56e5c7c-de7b-43cb-8f3f-03faa5fb7d7c",
+   "question": "Thủ tục thay đổi đặt chỗ, thay đổi hành trình vé máy bay đã mua trên website của Vietjet như thế nào?",
+   "answer": "Để thay đổi đặt chỗ, hành trình đối với vé mua trên trang web http://vietjetair.com của Vietjet, Quý khách có thể tự thay đổi bằng cách vào trang web của Vietjet, đến phần Thông tin đặt chỗ, chọn Quản lý đặt chỗ và nhập các thông tin như yêu cầu để thực hiện thay đổi hoặc Quý khách vui lòng liên hệ các phòng vé hoặc tổng đài của Vietjet để được trợ giúp. Việc thay đổi đặt chỗ, hành trình được áp dụng theo điều kiện của giá vé",
+   "priority": 11
+  }
+ ],
+ "slugs": [
+  {
+   "languageId": "a6ca5a9f-6a9c-4f35-bf1c-c42ea3d62f14",
+   "languageShortName": "vi",
+   "slug": "đat-ve-truc-tuyen-1599452837844",
+   "name": "Đặt vé trực tuyến"
+  },
+  {
+   "languageId": "38d73b97-f22b-45b4-bd3f-3b055d44f2dc",
+   "languageShortName": "ko",
+   "slug": "온라인-예약-1619078525984",
+   "name": "온라인 예약"
+  },
+  {
+   "languageId": "73efcbce-be6c-49da-a2ee-eeedf49a713d",
+   "languageShortName": "zh-CN",
+   "slug": "在线预订-1619078525984",
+   "name": "在线预订"
+  },
+  {
+   "languageId": "2f321ebe-16dc-4c72-ac60-08f8a4e1f4f1",
+   "languageShortName": "en",
+   "slug": "online-booking-1619078525984",
+   "name": "Online booking"
+  },
+  {
+   "languageId": "f2c04e87-4cd6-4f17-9c73-1bc4b8389b84",
+   "languageShortName": "ja",
+   "slug": "オンライン予約-1619161512377",
+   "name": "オンライン予約"
+  },
+  {
+   "languageId": "60184bdd-b4d6-412e-b76c-9972c1c64c99",
+   "languageShortName": "zh-TW",
+   "slug": "線上訂位-17344264725940",
+   "name": "線上訂位"
+  },
+  {
+   "languageId": "bb3bc94e-9419-49a5-b6e0-3ada940db1ec",
+   "languageShortName": "th",
+   "slug": "ออนไลน์-16998615838100",
+   "name": "ออนไลน์"
+  },
+  {
+   "languageId": "4cbaba9a-987f-40d0-93e2-62bb067045dc",
+   "languageShortName": "ru",
+   "slug": "часто-задаваемые-вопросы-об-онлайн-бронировании-16685894231490",
+   "name": "Часто задаваемые вопросы об онлайн-бронировании"
+  },
+  {
+   "languageId": "59d7d08a-922c-42dc-ba80-164e69f46acc",
+   "languageShortName": "cs",
+   "slug": "online-rezervace-17788133025650",
+   "name": "Online rezervace"
+  }
+ ]
+}

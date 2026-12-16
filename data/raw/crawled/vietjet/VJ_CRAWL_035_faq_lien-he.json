@@ -1,0 +1,86 @@
+{
+ "status": true,
+ "message": "Lấy dữ liệu thành công",
+ "faqs": [
+  {
+   "id": "13aaca83-d6f4-4f26-95f2-5ec862eb2cb7",
+   "question": "Tôi cần được tư vấn về các dịch vụ của Vietjet tôi phải liên hệ với ai?",
+   "answer": "<p>&nbsp;</p>\n<p>Bạn vui l&ograve;ng li&ecirc;n hệ tồng đ&agrave;i hổ trợ kh&aacute;ch h&agrave;ng s&ocirc; 19001886 hoặc gửi email về địa chỉ 19001886@vietjetair.com để được tư vấn c&aacute;c th&ocirc;ng tin về c&aacute;c sản phẩm, dịch vụ của Vietjet (tiếng Anh hoặc tiếng Việt).</p>\n<p>&nbsp;</p>",
+   "priority": 1
+  },
+  {
+   "id": "37cdc763-4a6c-454b-8786-58fee85dd2b7",
+   "question": "Tôi muốn đặt chỗ cho đoàn khách trên 10 người tôi có thể liên hệ như thế nào?",
+   "answer": "<p>&nbsp;</p>\n<p>Bạn vui l&ograve;ng gửi th&ocirc;ng tin v&agrave;o hộp mail:&nbsp;<a href=\"mailto:group@vietjetair.com\">group@vietjetair.com</a></p>\n<p>&nbsp;</p>",
+   "priority": 2
+  },
+  {
+   "id": "5a6f92f1-53c1-452f-b1df-5b77696f3bcd",
+   "question": "Tôi muốn trở thành đại lý của Vietjet, tôi phải liên hệ với ai?",
+   "answer": "<p>&nbsp;</p>\n<p>Để đăng k&yacute; l&agrave;m đại l&yacute; của Vietjet, Bạn vui l&ograve;ng gửi email về c&aacute;c địa chỉ sau:</p>\n<ul>\n<li>Miền Nam: <a href=\"mailto:sales_south@vietjetair.com\">sales_south@vietjetair.com </a></li>\n<li>Miền Bắc: <a href=\"mailto:sales_north@vietjetair.com\">sales_north@vietjetair.com </a></li>\n<li>Miền Trung: <a href=\"mailto:sales_middle@vietjetair.com\">sales_middle@vietjetair.com</a></li>\n</ul>\n<p>&nbsp;</p>",
+   "priority": 3
+  },
+  {
+   "id": "792c9f66-a241-49e5-9a91-426ae4d22a8c",
+   "question": "Tôi muốn gửi thông tin phản hồi đến Vietjet, tôi phải gửi thông tin đến địa chỉ nào? Hoặc liên hệ với ai?",
+   "answer": "<p>&nbsp;</p>\n<p>Bạn vui l&ograve;ng gửi th&ocirc;ng tin đến địa chỉ email: 19001886@vietjetair.com hoặc li&ecirc;n hệ tổng đ&agrave;i hỗ trợ kh&aacute;ch h&agrave;ng 19001886, tổng đ&agrave;i vi&ecirc;n sẽ tiếp nhận th&ocirc;ng tin v&agrave; phản hồi kết quả đến Qu&yacute; kh&aacute;ch trong v&ograve;ng từ 3 đến 5 ng&agrave;y l&agrave;m việc (tiếng Anh hoặc tiếng Việt).</p>\n<p>&nbsp;</p>",
+   "priority": 4
+  }
+ ],
+ "slugs": [
+  {
+   "languageId": "a6ca5a9f-6a9c-4f35-bf1c-c42ea3d62f14",
+   "languageShortName": "vi",
+   "slug": "lien-he-1599453111329",
+   "name": "Liên hệ"
+  },
+  {
+   "languageId": "38d73b97-f22b-45b4-bd3f-3b055d44f2dc",
+   "languageShortName": "ko",
+   "slug": "문의하기-1599453111329",
+   "name": "문의하기"
+  },
+  {
+   "languageId": "2f321ebe-16dc-4c72-ac60-08f8a4e1f4f1",
+   "languageShortName": "en",
+   "slug": "contact-us-1599453111329",
+   "name": "Contact us"
+  },
+  {
+   "languageId": "73efcbce-be6c-49da-a2ee-eeedf49a713d",
+   "languageShortName": "zh-CN",
+   "slug": "联系我们-1608608347164",
+   "name": "联系我们"
+  },
+  {
+   "languageId": "f2c04e87-4cd6-4f17-9c73-1bc4b8389b84",
+   "languageShortName": "ja",
+   "slug": "お問い合わせ-1619161636105",
+   "name": "お問い合わせ"
+  },
+  {
+   "languageId": "bb3bc94e-9419-49a5-b6e0-3ada940db1ec",
+   "languageShortName": "th",
+   "slug": "contact-us-1619721130015",
+   "name": "Contact us"
+  },
+  {
+   "languageId": "60184bdd-b4d6-412e-b76c-9972c1c64c99",
+   "languageShortName": "zh-TW",
+   "slug": "聯絡我們-17344265099690",
+   "name": "聯絡我們"
+  },
+  {
+   "languageId": "4cbaba9a-987f-40d0-93e2-62bb067045dc",
+   "languageShortName": "ru",
+   "slug": "faq-контакт-17031479242990",
+   "name": "FAQ Контакт"
+  },
+  {
+   "languageId": "59d7d08a-922c-42dc-ba80-164e69f46acc",
+   "languageShortName": "cs",
+   "slug": "kontaktujte-nas-17788133493410",
+   "name": "Kontaktujte nás"
+  }
+ ]
+}

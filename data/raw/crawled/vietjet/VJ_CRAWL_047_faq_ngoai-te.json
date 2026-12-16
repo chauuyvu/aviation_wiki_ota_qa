@@ -1,0 +1,152 @@
+{
+ "status": true,
+ "message": "Lấy dữ liệu thành công",
+ "faqs": [
+  {
+   "id": "ebf9ea60-ab70-4bfd-8e49-b08f57e85943",
+   "question": "Tôi có thể mua ngoại tệ nào?",
+   "answer": "<p class=\"MsoNormal\" style=\"line-height: 150%;\"><span style=\"mso-spacerun: 'yes'; font-family: Cambria; mso-fareast-font-family: DengXian; font-size: 12.0000pt;\">Hiện tại bạn c&oacute; thể mua AUD, EUR, USD, JPY, CAD, THB.</span></p>",
+   "priority": 1
+  },
+  {
+   "id": "8ade4aa7-8e12-43e1-b4c5-8a99a596e0a9",
+   "question": "Giới hạn tối đa tôi có thể mua ngoại tệ là bao nhiêu?",
+   "answer": "<p class=\"MsoNormal\"><span style=\"mso-spacerun: 'yes'; font-family: Cambria; mso-fareast-font-family: DengXian; font-size: 12.0000pt;\">Tối đa l&agrave; 5.000 USD/lần xuất cảnh (c&aacute;c loại ngoại tệ kh&aacute;c quy đổi tương đương) theo quy định đ&iacute;nh k&egrave;m.</span></p>",
+   "priority": 2
+  },
+  {
+   "id": "f13957b7-ad28-4190-99f7-83b6a9d553a3",
+   "question": "Tôi có thể nhận ngoại tệ sau bao lâu?",
+   "answer": "<p class=\"MsoNormal\"><span style=\"mso-spacerun: 'yes'; font-family: Cambria; mso-fareast-font-family: DengXian; font-size: 12.0000pt;\">Bạn c&oacute; thể nhận ngoại tệ ngay sau khi thanh to&aacute;n v&agrave; muộn nhất v&agrave;o 16h30 sau 2 ng&agrave;y kể từ ng&agrave;y giao dịch ho&agrave;n tất (kh&ocirc;ng t&iacute;nh thứ Bảy, Chủ Nhật v&agrave; ng&agrave;y lễ).</span></p>\n<p class=\"MsoNormal\">&nbsp;</p>\n<p class=\"MsoNormal\"><span style=\"mso-spacerun: 'yes'; font-family: Cambria; mso-fareast-font-family: DengXian; font-size: 12.0000pt;\">Trường hợp KH đăng k&yacute; mua ngoại tệ th&agrave;nh c&ocirc;ng trước 16h30: KH c&oacute; thể nhận ngay v&agrave; chậm nhất l&agrave; 2 ng&agrave;y sau kể từ ng&agrave;y đăng k&yacute; mua ngoại tệ th&agrave;nh c&ocirc;ng (giờ nhận trong giờ l&agrave;m việc theo quy định của HDBank).</span></p>\n<p class=\"MsoNormal\">&nbsp;</p>\n<p class=\"MsoNormal\"><span style=\"mso-spacerun: 'yes'; font-family: Cambria; mso-fareast-font-family: DengXian; font-size: 12.0000pt;\">Trường hợp KH đăng k&yacute; mua ngoại tệ th&agrave;nh c&ocirc;ng sau 16h30: KH c&oacute; thể nhận trong v&ograve;ng 3 ng&agrave;y l&agrave;m việc (giờ nhận trong giờ l&agrave;m việc theo quy định của HDBank).</span></p>",
+   "priority": 3
+  },
+  {
+   "id": "2d4edc02-5aab-4993-a4a3-9a48cf18d03c",
+   "question": "Tôi có thể thanh toán bằng phương thức nào?",
+   "answer": "<p class=\"MsoNormal\"><span style=\"mso-spacerun: 'yes'; font-family: Cambria; mso-fareast-font-family: DengXian; font-size: 12.0000pt;\">Kh&aacute;ch</span><span style=\"mso-spacerun: 'yes'; font-family: Cambria; mso-fareast-font-family: DengXian; font-size: 12.0000pt;\">&nbsp;h&agrave;ng</span><span style=\"mso-spacerun: 'yes'; font-family: Cambria; mso-fareast-font-family: DengXian; font-size: 12.0000pt;\"> c&oacute; thể thanh to&aacute;n qua ứng dụng ng&acirc;n h&agrave;ng c&oacute; hỗ trợ việc QR.</span></p>",
+   "priority": 4
+  },
+  {
+   "id": "78a364bd-c087-4be2-8cf8-34e05feb78af",
+   "question": "Tôi có thể mua ngoại tệ trước ngày khởi hành bao lâu?",
+   "answer": "<p class=\"MsoNormal\"><span style=\"mso-spacerun: 'yes'; font-family: Cambria; mso-fareast-font-family: DengXian; font-size: 12.0000pt;\">Bạn chỉ c&oacute; thể mua ngoại tệ trong v&ograve;ng 15 ng&agrave;y trước ng&agrave;y khởi h&agrave;nh.</span></p>",
+   "priority": 5
+  },
+  {
+   "id": "a2e59d3a-320c-4891-8d92-4b3419f589f8",
+   "question": "Điều gì xảy ra nếu tôi không nhận ngoại tệ đúng hạn?",
+   "answer": "<p class=\"MsoNormal\"><span style=\"mso-spacerun: 'yes'; font-family: Cambria; mso-fareast-font-family: DengXian; font-size: 12.0000pt;\">Bạn cần đến ph&ograve;ng giao dịch HDBank để hủy giao dịch v&agrave; ho&agrave;n tiền.</span></p>",
+   "priority": 6
+  },
+  {
+   "id": "2c10b444-792f-451f-b1ab-68f899733da6",
+   "question": "Tôi có thể đổi ngoại tệ đã mua sang loại khác không?",
+   "answer": "<p class=\"MsoNormal\"><span style=\"mso-spacerun: 'yes'; font-family: Cambria; mso-fareast-font-family: DengXian; font-size: 12.0000pt;\">Kh&ocirc;ng, ngoại tệ đ&atilde; mua kh&ocirc;ng thể đổi sang loại kh&aacute;c.</span></p>",
+   "priority": 7
+  },
+  {
+   "id": "46e7d95e-b193-4e35-9d25-81e3423c887b",
+   "question": "Tôi có thể hủy giao dịch sau khi đã thanh toán không?",
+   "answer": "<p class=\"MsoNormal\"><span style=\"font-family: Cambria; letter-spacing: 0pt; font-size: 12pt;\">Bạn c&oacute; thể hủy giao dịch tại HDBank nếu chưa nhận ngoại tệ v&agrave; sẽ kh&ocirc;ng bị t&iacute;nh ph&iacute; hủy. Số tiền sẽ được ho&agrave;n trả v&agrave;o t&agrave;i khoản m&agrave; bạn đ&atilde; sử dụng để mua ngoại tệ.</span></p>",
+   "priority": 8
+  },
+  {
+   "id": "8379403f-891e-4c51-a86a-3558b358133b",
+   "question": "Tỷ giá có thay đổi trong quá trình thanh toán không?",
+   "answer": "<p class=\"MsoNormal\"><span style=\"mso-spacerun: 'yes'; font-family: Cambria; mso-fareast-font-family: DengXian; font-size: 12.0000pt;\">C&oacute;, nếu tỷ gi&aacute; thay đổi, bạn cần nạp th&ecirc;m tiền để tiếp tục giao dịch.</span></p>",
+   "priority": 9
+  },
+  {
+   "id": "2078ee4a-bcb0-4871-a0e8-6fd6ca5cad38",
+   "question": "Nếu tỷ giá tại thời điểm đăng ký mua ngoại tệ khác với tỷ giá tại thời điểm nhận ngoại tệ thì sao?",
+   "answer": "<p class=\"MsoNormal\" style=\"line-height: 150%;\"><span style=\"mso-spacerun: 'yes'; font-family: Cambria; mso-fareast-font-family: DengXian; font-size: 12.0000pt;\">HDBank x&eacute;t tỷ gi&aacute; tại thời điểm Kh&aacute;ch h&agrave;ng đăng k&yacute; mua ngoại tệ so s&aacute;nh với tỷ gi&aacute; trần (mức cao nhất) của ng&agrave;y Kh&aacute;ch h&agrave;ng nhận ngoại tệ:&nbsp;</span></p>\n<p class=\"15\" style=\"margin-left: 36.0000pt; text-indent: -18.0000pt; line-height: 150%; mso-list: l0 level1 lfo1;\"><!-- [if !supportLists]--><span style=\"font-family: Symbol; mso-fareast-font-family: DengXian; mso-bidi-font-family: Cambria; font-size: 12.0000pt;\">&middot;&nbsp;</span><!--[endif]--><span style=\"mso-spacerun: 'yes'; font-family: Cambria; mso-fareast-font-family: DengXian; font-size: 12.0000pt;\">Nếu tỷ gi&aacute; tại thời điểm đăng k&yacute; &gt; tỷ gi&aacute; trần ng&agrave;y nhận ngoại tệ, giao dịch sẽ được thực hiện theo tỷ gi&aacute; trần, v&agrave; HDBank ho&agrave;n tiền thừa cho kh&aacute;ch h&agrave;ng.&nbsp;</span></p>\n<p class=\"15\" style=\"margin-left: 36.0000pt; text-indent: -18.0000pt; line-height: 150%; mso-list: l0 level1 lfo1;\"><!-- [if !supportLists]--><span style=\"font-family: Symbol; mso-fareast-font-family: DengXian; mso-bidi-font-family: Cambria; font-size: 12.0000pt;\">&middot;&nbsp;</span><!--[endif]--><span style=\"mso-spacerun: 'yes'; font-family: Cambria; mso-fareast-font-family: DengXian; font-size: 12.0000pt;\">Nếu tỷ gi&aacute; tại thời điểm đăng k&yacute; </span><span style=\"mso-spacerun: 'yes'; font-family: DengXian; mso-ascii-font-family: Cambria; mso-hansi-font-family: Cambria; mso-bidi-font-family: Cambria; font-size: 12.0000pt;\">&le;</span><span style=\"mso-spacerun: 'yes'; font-family: Cambria; mso-fareast-font-family: DengXian; font-size: 12.0000pt;\"> tỷ gi&aacute; trần ng&agrave;y nhận ngoại tệ, giao dịch sẽ được thực hiện đ&uacute;ng theo tỷ gi&aacute; tại thời điểm đăng k&yacute;.&nbsp;</span></p>\n<p class=\"MsoNormal\" style=\"line-height: 150%;\"><span style=\"mso-spacerun: 'yes'; font-family: Cambria; mso-fareast-font-family: DengXian; font-size: 12.0000pt;\">Kh&aacute;ch h&agrave;ng lu&ocirc;n được mua ngoại tệ với mức gi&aacute; tốt nhất, trong phạm vi cam kết theo tỷ gi&aacute; trần &ndash; s&agrave;n do HDBank c&ocirc;ng bố.&nbsp;</span></p>",
+   "priority": 10
+  },
+  {
+   "id": "608d209b-81b3-4b85-8e9a-a1b60fff4b85",
+   "question": "Tôi có thể mua ngoại tệ cho người khác không?",
+   "answer": "<p class=\"MsoNormal\"><span style=\"mso-spacerun: 'yes'; font-family: Cambria; mso-fareast-font-family: DengXian; font-size: 12.0000pt;\">Kh&aacute;ch</span><span style=\"mso-spacerun: 'yes'; font-family: Cambria; mso-fareast-font-family: DengXian; font-size: 12.0000pt;\">&nbsp;h&agrave;ng</span><span style=\"mso-spacerun: 'yes'; font-family: Cambria; mso-fareast-font-family: DengXian; font-size: 12.0000pt;\"> vẫn c&oacute; thể đặt ngoại tệ cho người kh&aacute;c với th&ocirc;ng tin tương ứng như tr&ecirc;n m&atilde; v&eacute; m&aacute;y bay.</span></p>",
+   "priority": 11
+  },
+  {
+   "id": "38653bfd-b685-40dc-9c46-c74244a44cfa",
+   "question": "Mua bán ngoại tệ áp dụng cho hành khách có hành trình bay như thế nào?",
+   "answer": "<p class=\"MsoNormal\"><span style=\"mso-spacerun: 'yes'; font-family: Cambria; mso-fareast-font-family: DengXian; font-size: 12.0000pt;\">&Aacute;p dụng cho h&agrave;nh kh&aacute;ch c&oacute; v&eacute; m&aacute;y bay quốc tế khứ hồi của Vietjet.</span></p>",
+   "priority": 12
+  },
+  {
+   "id": "ac3d883c-dade-4aa8-a3a1-c7c54105d41d",
+   "question": "Hành khách có thể mua ngoại tệ qua đâu?",
+   "answer": "<p class=\"MsoNormal\"><span style=\"mso-spacerun: 'yes'; font-family: Cambria; mso-fareast-font-family: DengXian; font-size: 12.0000pt;\">Đăng k&yacute; mua ngoại tệ qua Web/App Vietjet Air.</span></p>",
+   "priority": 13
+  },
+  {
+   "id": "5e5f9845-3817-4e02-a523-bcedf753a3be",
+   "question": "Có được mua ngoại tệ khi vé chưa thanh toán không?",
+   "answer": "<p class=\"MsoNormal\"><span style=\"mso-spacerun: 'yes'; font-family: Cambria; mso-fareast-font-family: DengXian; font-size: 12.0000pt;\">Kh&aacute;ch h&agrave;ng</span><span style=\"mso-spacerun: 'yes'; font-family: Cambria; mso-fareast-font-family: DengXian; font-size: 12.0000pt;\"> vẫn đăng k&yacute; mua ngoại tệ tr&ecirc;n App/ Web Vietjet Air khi v&eacute; m&aacute;y bay chưa được thanh to&aacute;n th&agrave;nh c&ocirc;ng (trạng th&aacute;i chờ thanh to&aacute;n), trường hợp để nhận th&agrave;nh c&ocirc;ng ngoại tệ tại quầy th&igrave; bắt buộc v&eacute; m&aacute;y bay phải được thanh to&aacute;n th&agrave;nh c&ocirc;ng.</span></p>",
+   "priority": 14
+  },
+  {
+   "id": "f28415e7-55b1-4caa-aaba-df70910553d2",
+   "question": "Khi đang giao dịch thanh toán đổi ngoại tệ mà tỉ giá lên thì làm sao?",
+   "answer": "<p class=\"MsoNormal\"><span style=\"mso-spacerun: 'yes'; font-family: Cambria; mso-fareast-font-family: DengXian; font-size: 12.0000pt;\">Kh&aacute;ch h&agrave;ng phải nạp th&ecirc;m để tiếp tục giao dịch.</span></p>",
+   "priority": 15
+  },
+  {
+   "id": "664f9b74-46df-4f9f-95d5-fabb9a8d3fa5",
+   "question": "Mua bán ngoại tệ có áp dụng cho chuyến bay quốc nội Việt Nam không?",
+   "answer": "<p class=\"MsoNormal\"><span style=\"mso-spacerun: 'yes'; font-family: Cambria; mso-fareast-font-family: DengXian; font-size: 12.0000pt;\">Kh&ocirc;ng &aacute;p dụng cho h&agrave;nh kh&aacute;ch c&oacute; chuyến bay quốc nội Việt Nam.</span></p>",
+   "priority": 16
+  },
+  {
+   "id": "b2749586-41de-464c-967a-02df4aa1025c",
+   "question": "Các giấy tờ bắt buộc phải có khi ra ngân hàng là gì?",
+   "answer": "<p class=\"MsoNormal\"><span style=\"mso-spacerun: 'yes'; font-family: Cambria; mso-fareast-font-family: DengXian; font-size: 12.0000pt;\">Kh&aacute;ch h&agrave;ng cần đem theo Passport/Visa v&agrave; m&atilde; QR nhận được sau khi thanh to&aacute;n th&agrave;nh c&ocirc;ng.&nbsp;</span></p>",
+   "priority": 17
+  },
+  {
+   "id": "39c3a5a3-ea92-4810-8506-639b09a7b23a",
+   "question": "Tôi muốn thay đổi chi nhánh nhận ngoại tệ sau khi thanh toán thành công thì có được không?",
+   "answer": "<p class=\"MsoNormal\"><span style=\"mso-spacerun: 'yes'; font-family: Cambria; mso-fareast-font-family: DengXian; font-size: 12.0000pt;\">Kh&ocirc;ng, kh&aacute;ch h&agrave;ng chỉ c&oacute; thể nhận ngoại tệ tại chi nh&aacute;nh đ&atilde; đăng k&yacute;.</span></p>",
+   "priority": 18
+  },
+  {
+   "id": "82ea3766-8e08-4c03-a753-ddedbb670d49",
+   "question": "Tôi có cần mở tài khoản tại ngân hàng HDBank để sử dụng dịch vụ không?",
+   "answer": "<p class=\"MsoNormal\"><span style=\"mso-spacerun: 'yes'; font-family: Cambria; mso-fareast-font-family: DengXian; font-size: 12.0000pt;\">Kh&aacute;ch h&agrave;ng kh&ocirc;ng cần mở t&agrave;i khoản tại HDBank.</span></p>",
+   "priority": 19
+  },
+  {
+   "id": "d2dbfd6b-3365-4d2e-a345-c2719cc97799",
+   "question": "Tôi có thể nhận ngoại tệ bằng cách nào?",
+   "answer": "<p class=\"MsoNormal\"><span style=\"mso-spacerun: 'yes'; font-family: Cambria; mso-fareast-font-family: DengXian; font-size: 12.0000pt;\">Nhận ngoại tệ mặt tại quầy giao dịch CN/PGD HDBank, nơi kh&aacute;ch h&agrave;ng đ&atilde; chọn khi mua ngoại tệ.</span></p>",
+   "priority": 20
+  },
+  {
+   "id": "1c4a4697-a741-4c82-be1d-5a5abc41c910",
+   "question": "Hiện tại có áp dụng bất kỳ phí giao dịch nào cho khách hay không?",
+   "answer": "<p class=\"MsoNormal\"><span style=\"mso-spacerun: 'yes'; font-family: Cambria; mso-fareast-font-family: DengXian; font-size: 12.0000pt;\">Hiện tại chưa &aacute;p dụng bất kỳ c&aacute;c loại ph&iacute; n&agrave;o cho Kh&aacute;ch h&agrave;ng.&nbsp;</span></p>",
+   "priority": 21
+  }
+ ],
+ "slugs": [
+  {
+   "languageId": "a6ca5a9f-6a9c-4f35-bf1c-c42ea3d62f14",
+   "languageShortName": "vi",
+   "slug": "ngoai-te-17452094384690",
+   "name": "Ngoại tệ"
+  },
+  {
+   "languageId": "59d7d08a-922c-42dc-ba80-164e69f46acc",
+   "languageShortName": "cs",
+   "slug": "časte-dotazy-k-směně-cizich-měn-17788145360400",
+   "name": "Časté dotazy k směně cizích měn"
+  },
+  {
+   "languageId": "2f321ebe-16dc-4c72-ac60-08f8a4e1f4f1",
+   "languageShortName": "en",
+   "slug": "foreign-exchange-faq-17452095373100",
+   "name": "Foreign exchange FAQ"
+  }
+ ]
+}

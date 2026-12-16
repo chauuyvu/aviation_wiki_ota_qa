@@ -1,0 +1,30 @@
+Phương thức thanh toán
+
+Phương thức thanh toán
+Thanh toán ngay
+Thanh toán sau
+Thanh toán ngay
+Sun PhuQuoc Airways cung cấp nhiều phương thức thanh toán trực tuyến an toàn và thuận tiện, giúp Quý khách dễ dàng hoàn tất giao dịch khi đặt vé và mua các dịch vụ bổ trợ.
+Thẻ quốc tế
+Quý khách có thể thanh toán bằng thẻ tín dụng hoặc thẻ ghi nợ quốc tế Visa, Mastercard, JCB và American Express (Amex). Thông tin thẻ được bảo vệ theo tiêu chuẩn bảo mật PCI DSS.
+Lưu ý về xác thực thẻ thanh toán
+Để bảo vệ quyền lợi của Quý khách và đảm bảo an toàn giao dịch, Sun PhuQuoc Airways có thể lựa chọn ngẫu nhiên một số giao dịch để yêu cầu xác thực thẻ thanh toán đã sử dụng để mua vé. Nếu giao dịch của Quý khách thuộc diện cần xác thực, vui lòng thực hiện theo hướng dẫn của Sun PhuQuoc Airways.
+Việc xác thực thẻ có thể được thực hiện qua email, tại các phòng vé chính thức của Sun PhuQuoc Airways hoặc tại quầy làm thủ tục do Sun PhuQuoc Airways chỉ định tại một số sân bay.
+Tùy theo yêu cầu xác thực, chủ thẻ và/hoặc khách bay cần cung cấp các giấy tờ, thông tin sau:
+1. Thẻ thanh toán quốc tế đã sử dụng để mua vé trên website hoặc ứng dụng di động của Sun PhuQuoc Airways;
+2. Thẻ căn cước hoặc hộ chiếu của chủ thẻ thanh toán;
+3. Thẻ căn cước hoặc hộ chiếu của khách bay (trong trường hợp mua vé hộ);
+4. Giấy ủy quyền xác thực thẻ (nếu áp dụng);
+5. Vé điện tử;
+6. Chứng từ do ngân hàng phát hành thẻ cung cấp, xác nhận giao dịch thanh toán thành công (trong một số trường hợp đặc biệt).
+VietQR
+Quý khách có thể quét mã VietQR bằng ứng dụng ngân hàng hoặc ví điện tử có hỗ trợ để hoàn tất thanh toán nhanh chóng và thuận tiện.
+VNPAY-QR
+Quý khách có thể quét mã VNPAY-QR bằng ứng dụng ngân hàng hoặc ứng dụng thanh toán có hỗ trợ. Phương thức này áp dụng cho các giao dịch đặt vé trên website và ứng dụng di động của Sun PhuQuoc Airways với điểm mua vé tại Việt Nam.
+Ví điện tử MoMo
+Quý khách có thể thanh toán qua ví điện tử MoMo. Vui lòng làm theo hướng dẫn trên giao diện thanh toán để xác nhận và hoàn tất giao dịch. Phương thức này áp dụng cho các giao dịch đặt vé với điểm mua vé tại Việt Nam.
+
+[Tab ẩn: Phương thức thanh toán > Thanh toán sau > Thông tin chi tiết]
+Khi lựa chọn thanh toán sau, hệ thống sẽ hiển thị màn hình xác nhận đặt chỗ thành công, thông tin Mã đặt chỗ và thời gian Quý khách cần hoàn thành thanh toán (theo giờ địa phương). Email xác nhận thông tin đặt chỗ được gửi ngay sau đó tới địa chỉ thư điện tử Quý khách đã đăng ký (thời gian cần hoàn tất thanh toán đề cập trong email hiển thị theo giờ quốc tế GMT). Đặt chỗ của Quý khách sẽ tự động hủy nếu việc thanh toán không được hoàn tất sau thời hạn được đề cập.
+Quý khách có thể hoàn thành việc thanh toán cho một đặt chỗ trả sau qua:
+Chọn mục Đặt chỗ của tôi trên Website/Ứng dụng di động của Sun PhuQuoc Airways, nhập Mã đặt chỗ và Họ của khách bay để kiểm tra chi tiết đặt chỗ và thực hiện thanh toán bằng các phương thức thanh toán trực tuyến hiện có (thẻ quốc tế, thẻ nội địa, mã QR, ví VNPay,...).

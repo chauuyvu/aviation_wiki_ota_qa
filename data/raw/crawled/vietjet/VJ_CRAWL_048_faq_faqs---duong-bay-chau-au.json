@@ -1,0 +1,152 @@
+{
+ "status": true,
+ "message": "Lấy dữ liệu thành công",
+ "faqs": [
+  {
+   "id": "e7491085-9b03-4e8c-882f-c40cb953a1fc",
+   "question": "Sau khi xuống tàu bay tại sân bay Almaty (ALA), tôi phải làm gì?",
+   "answer": "<p>Qu&yacute; kh&aacute;ch vui l&ograve;ng di chuyển theo biển chỉ dẫn hoặc hướng dẫn của nh&acirc;n vi&ecirc;n tại ga đến s&acirc;n bay Almaty để ho&agrave;n tất thủ tục nhập cảnh v&agrave;o Kazakhstan.</p>",
+   "priority": 1
+  },
+  {
+   "id": "a5f6bf76-7db8-4d98-a5bb-28f45e449db3",
+   "question": "Tôi có cần giữ lại thẻ lên tàu bay sau khi đến sân bay Almaty (ALA) không?",
+   "answer": "<p>Qu&yacute; kh&aacute;ch n&ecirc;n giữ lại thẻ l&ecirc;n t&agrave;u bay cho đến khi ho&agrave;n tất thủ tục v&agrave; rời khỏi s&acirc;n bay.</p>",
+   "priority": 2
+  },
+  {
+   "id": "d0e78884-84fd-4f60-9151-db21d078a68a",
+   "question": "Hành lý ký gửi (nếu có) của tôi nhận ở đâu?",
+   "answer": "<p>Qu&yacute; kh&aacute;ch sẽ nhận h&agrave;nh l&yacute; k&yacute; gửi tại khu vực băng chuyền ga đến s&acirc;n bay Almaty (ALA).</p>",
+   "priority": 3
+  },
+  {
+   "id": "04101e1a-2114-44a2-8b20-90187ce4c6a5",
+   "question": "Vé của tôi có hành trình bay Hà Nội – Praha hoặc Praha – Hà Nội, tôi có phải xuống tàu bay ở sân bay Almaty (ALA) không?",
+   "answer": "<p><strong>C&Oacute;</strong>. Tất cả h&agrave;nh kh&aacute;ch phải xuống t&agrave;u bay tại s&acirc;n bay Almaty (ALA). Nếu qu&yacute; kh&aacute;ch tiếp tục h&agrave;nh tr&igrave;nh đến Praha hoặc H&agrave; Nội, vui l&ograve;ng giữ thẻ l&ecirc;n t&agrave;u bay v&agrave; theo d&otilde;i biển chỉ dẫn hoặc hướng dẫn của nh&acirc;n vi&ecirc;n s&acirc;n bay để đi theo luồng d&agrave;nh cho h&agrave;nh kh&aacute;ch nối chuyến, qua kiểm tra an ninh v&agrave; đến khu vực cửa khởi h&agrave;nh của chuyến bay tiếp theo.</p>",
+   "priority": 4
+  },
+  {
+   "id": "26a98d32-5918-43f9-ac28-22a0d571689c",
+   "question": "Khi xuống tàu bay tại Almaty, tôi có phải mang theo toàn bộ hành lý xách tay và tư trang cá nhân không?",
+   "answer": "<p><strong>C&Oacute;</strong>. Tất cả h&agrave;nh kh&aacute;ch phải mang theo to&agrave;n bộ h&agrave;nh l&yacute; x&aacute;ch tay v&agrave; tư trang c&aacute; nh&acirc;n xuống t&agrave;u bay. Sau đ&oacute;, qu&yacute; kh&aacute;ch theo d&otilde;i biển chỉ dẫn hoặc hướng dẫn của nh&acirc;n vi&ecirc;n s&acirc;n bay để di chuyển đến khu vực kiểm tra an ninh v&agrave; cửa khởi h&agrave;nh của chuyến bay tiếp theo.</p>",
+   "priority": 5
+  },
+  {
+   "id": "807bbd23-4cac-4878-a1e2-106262663421",
+   "question": "Tôi có cần làm thủ tục check-in lại tại sân bay Almaty (ALA) không?",
+   "answer": "<p><strong>KH&Ocirc;NG</strong>. Qu&yacute; kh&aacute;ch chỉ cần thực hiện theo hướng dẫn của nh&acirc;n vi&ecirc;n tại s&acirc;n bay Almaty v&agrave; sử dụng thẻ l&ecirc;n t&agrave;u bay đ&atilde; được ph&aacute;t tại s&acirc;n bay khởi h&agrave;nh cho h&agrave;nh tr&igrave;nh tiếp theo.</p>",
+   "priority": 6
+  },
+  {
+   "id": "94feabc1-cd83-4283-a266-f2e13aa3d5a6",
+   "question": "Tôi có cần lấy thẻ lên tàu bay mới tại Almaty không?",
+   "answer": "<p><strong>KH&Ocirc;NG</strong>. Qu&yacute; kh&aacute;ch được cấp thẻ l&ecirc;n t&agrave;u bay cho cả h&agrave;nh tr&igrave;nh tại s&acirc;n bay xuất ph&aacute;t. Vui l&ograve;ng giữ kỹ thẻ l&ecirc;n t&agrave;u bay để sử dụng cho chặng tiếp theo từ Almaty.</p>",
+   "priority": 7
+  },
+  {
+   "id": "b3f47c98-3339-40cd-bb5c-660942d1a7aa",
+   "question": "Tôi có cần giữ thẻ lên tàu bay sau khi đáp tại sân bay Almaty (ALA) không?",
+   "answer": "<p><strong>C&Oacute;.</strong> Thẻ l&ecirc;n t&agrave;u bay phải được giữ kỹ trong suốt qu&aacute; tr&igrave;nh nối chuyến cho đến khi qu&yacute; kh&aacute;ch ho&agrave;n tất to&agrave;n bộ h&agrave;nh tr&igrave;nh.</p>",
+   "priority": 8
+  },
+  {
+   "id": "1e0cf23c-7d4a-4d97-90cf-41e653238ec9",
+   "question": "Hành lý ký gửi của tôi có được chuyển thẳng đến Hà Nội hoặc Praha hay phải làm thủ tục ký gửi lại tại sân bay Almaty (ALA)?",
+   "answer": "<p>H&agrave;nh l&yacute; k&yacute; gửi sẽ được vận chuyển đến điểm cuối theo h&agrave;nh tr&igrave;nh ghi tr&ecirc;n v&eacute; của qu&yacute; kh&aacute;ch (H&agrave; Nội hoặc Praha). Qu&yacute; kh&aacute;ch kh&ocirc;ng cần nhận lại h&agrave;nh l&yacute; k&yacute; gửi tại s&acirc;n bay Almaty. Sau khi xuống t&agrave;u bay tại Almaty, qu&yacute; kh&aacute;ch chỉ cần mang theo h&agrave;nh l&yacute; x&aacute;ch tay v&agrave; tư trang c&aacute; nh&acirc;n, thực hiện kiểm tra an ninh v&agrave; di chuyển đến cửa khởi h&agrave;nh của chuyến bay tiếp theo theo hướng dẫn của nh&acirc;n vi&ecirc;n s&acirc;n bay.</p>",
+   "priority": 9
+  },
+  {
+   "id": "12ebcc2b-344c-4c28-8fd5-4e75211cea49",
+   "question": "Tôi có phải qua kiểm tra an ninh tại sân bay Almaty (ALA) không?",
+   "answer": "<p><strong>C&Oacute;</strong>. Tất cả h&agrave;nh kh&aacute;ch nối chuyến phải đi qua khu vực kiểm tra an ninh h&agrave;nh l&yacute; x&aacute;ch tay trước khi v&agrave;o cửa khởi h&agrave;nh của chặng bay tiếp theo.</p>",
+   "priority": 10
+  },
+  {
+   "id": "8587c5ba-5707-4d21-8a44-39930c149352",
+   "question": "Nếu tôi mua hàng miễn thuế tại sân bay xuất phát (Nội Bài hoặc Praha), tôi có thể mở túi hàng miễn thuế trong thời gian nối chuyến tại sân bay Almaty không?",
+   "answer": "<p><strong>KH&Ocirc;NG</strong>. H&agrave;ng miễn thuế phải được giữ nguy&ecirc;n ni&ecirc;m phong trong suốt qu&aacute; tr&igrave;nh nối chuyến tại s&acirc;n bay Almaty. Nếu vi phạm, h&agrave;ng h&oacute;a của qu&yacute; kh&aacute;ch c&oacute; thể phải kiểm tra bổ sung hoặc bị xử l&yacute; theo quy định của cơ quan an ninh tại s&acirc;n bay.</p>",
+   "priority": 11
+  },
+  {
+   "id": "43a6b0cb-6981-4ec0-abce-f9bb66b5e162",
+   "question": "Làm sao nhận biết nhân viên hỗ trợ nối chuyến của Vietjet tại sân bay Almaty (ALA)?",
+   "answer": "<p>Nh&acirc;n vi&ecirc;n hỗ trợ sẽ sử dụng bảng hiệu/tem nh&atilde;n hướng dẫn c&oacute; logo thương hiệu Vietjet k&egrave;m th&ocirc;ng tin điểm đến, cửa khởi h&agrave;nh dự kiến tại khu vực nối chuyến ở s&acirc;n bay Almaty để hỗ trợ h&agrave;nh kh&aacute;ch thực hiện nối chuyến su&ocirc;n sẻ cho chặng bay tiếp theo.</p>",
+   "priority": 12
+  },
+  {
+   "id": "82606471-a72d-4bda-b6ef-6a62bf300b0f",
+   "question": "Thời gian nối chuyến tại Almaty có lâu không?",
+   "answer": "<p>Thời gian nối chuyến được bố tr&iacute; hạn chế. Sau khi xuống t&agrave;u bay, qu&yacute; kh&aacute;ch vui l&ograve;ng nhanh ch&oacute;ng đi theo biển chỉ dẫn d&agrave;nh cho h&agrave;nh kh&aacute;ch nối chuyến, ho&agrave;n tất c&aacute;c bước cần thiết v&agrave; đến cửa khởi h&agrave;nh để đảm bảo đủ thời gian l&ecirc;n chuyến bay tiếp theo.</p>",
+   "priority": 13
+  },
+  {
+   "id": "d8517b10-1720-426f-b721-50d078581250",
+   "question": "Tôi có thể ở lại trên tàu bay trong thời gian tàu bay dừng tại Almaty không?",
+   "answer": "<p><strong>KH&Ocirc;NG. </strong>Tất cả h&agrave;nh kh&aacute;ch đều phải xuống t&agrave;u bay tại Almaty v&agrave; mang theo to&agrave;n bộ h&agrave;nh l&yacute; x&aacute;ch tay v&agrave; tư trang c&aacute; nh&acirc;n xuống t&agrave;u bay.</p>",
+   "priority": 14
+  },
+  {
+   "id": "df7521eb-dea5-4d57-9206-528f41a995b2",
+   "question": "Tôi cần làm gì ngay sau khi xuống tàu bay tại Almaty?",
+   "answer": "<p>Qu&yacute; kh&aacute;ch vui l&ograve;ng:&nbsp;</p>\n<ul>\n<li>Mang theo to&agrave;n bộ h&agrave;nh l&yacute; x&aacute;ch tay v&agrave; tư trang c&aacute; nh&acirc;n.</li>\n<li>Đi theo biển chỉ dẫn <strong>Transit/Transfer (Nối chuyến).</strong></li>\n<li>Thực hiện soi chiếu lại h&agrave;nh l&yacute; x&aacute;ch tay.</li>\n<li>Tiếp tục đến cửa khởi h&agrave;nh của chuyến bay <strong>tiếp theo (đi Praha hoặc H&agrave; Nội).</strong></li>\n<li>Do thời gian nối chuyến hạn chế, vui l&ograve;ng di chuyển nhanh ch&oacute;ng để đảm bảo đủ thời gian l&ecirc;n t&agrave;u bay.</li>\n</ul>",
+   "priority": 15
+  }
+ ],
+ "slugs": [
+  {
+   "languageId": "a6ca5a9f-6a9c-4f35-bf1c-c42ea3d62f14",
+   "languageShortName": "vi",
+   "slug": "faqs---duong-bay-chau-au-17929877778650",
+   "name": "FAQs - Đường Bay Châu Âu"
+  },
+  {
+   "languageId": "59d7d08a-922c-42dc-ba80-164e69f46acc",
+   "languageShortName": "cs",
+   "slug": "často-kladene-otazky-lety-do-evropy-17929877778651",
+   "name": "Často kladené otázky – Lety do Evropy"
+  },
+  {
+   "languageId": "4cbaba9a-987f-40d0-93e2-62bb067045dc",
+   "languageShortName": "ru",
+   "slug": "часто-задаваемые-вопросы---рейсы-в-европу-17929877778652",
+   "name": "Часто задаваемые вопросы - Рейсы в Европу"
+  },
+  {
+   "languageId": "f2c04e87-4cd6-4f17-9c73-1bc4b8389b84",
+   "languageShortName": "ja",
+   "slug": "よくあるご質問---ヨーロッパ路線-17929877778653",
+   "name": "よくあるご質問 - ヨーロッパ路線"
+  },
+  {
+   "languageId": "60184bdd-b4d6-412e-b76c-9972c1c64c99",
+   "languageShortName": "zh-TW",
+   "slug": "常見問題---歐洲航線-17929877778654",
+   "name": "常見問題 - 歐洲航線"
+  },
+  {
+   "languageId": "73efcbce-be6c-49da-a2ee-eeedf49a713d",
+   "languageShortName": "zh-CN",
+   "slug": "常见问题---欧洲航线-17929877778655",
+   "name": "常见问题 - 欧洲航线"
+  },
+  {
+   "languageId": "38d73b97-f22b-45b4-bd3f-3b055d44f2dc",
+   "languageShortName": "ko",
+   "slug": "자주-묻는-질문---유럽-노선-17929877778656",
+   "name": "자주 묻는 질문 - 유럽 노선"
+  },
+  {
+   "languageId": "bb3bc94e-9419-49a5-b6e0-3ada940db1ec",
+   "languageShortName": "th",
+   "slug": "คำถามที่พบบ่อย---เส้นทางบินยุโรป-17929877778657",
+   "name": "คำถามที่พบบ่อย - เส้นทางบินยุโรป"
+  },
+  {
+   "languageId": "2f321ebe-16dc-4c72-ac60-08f8a4e1f4f1",
+   "languageShortName": "en",
+   "slug": "faqs---european-routes-17929877778658",
+   "name": "FAQs - European Routes"
+  }
+ ]
+}

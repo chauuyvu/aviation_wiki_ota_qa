@@ -1,0 +1,116 @@
+{
+ "status": true,
+ "message": "Lấy dữ liệu thành công",
+ "faqs": [
+  {
+   "id": "69496cf2-27f2-4788-9a50-d4bdfdda92b1",
+   "question": "Vietjet Air xử lý những dữ liệu cá nhân nào của tôi?",
+   "answer": "<p>Trong qu&aacute; tr&igrave;nh Qu&yacute; kh&aacute;ch sử dụng dịch vụ, Vietjet Air c&oacute; thể xử l&yacute; c&aacute;c dữ liệu c&aacute; nh&acirc;n cơ bản như th&ocirc;ng tin định danh, th&ocirc;ng tin li&ecirc;n lạc, th&ocirc;ng tin đặt v&eacute; v&agrave; h&agrave;nh tr&igrave;nh, th&ocirc;ng tin chương tr&igrave;nh kh&aacute;ch h&agrave;ng th&acirc;n thiết, th&ocirc;ng tin thanh to&aacute;n, th&ocirc;ng tin trao đổi, cũng như dữ liệu ph&aacute;t sinh từ ứng dụng, hoạt động tương t&aacute;c v&agrave; kỹ thuật. Đồng thời, Ch&uacute;ng t&ocirc;i c&oacute; thể xử l&yacute; c&aacute;c dữ liệu c&aacute; nh&acirc;n nhạy cảm của Qu&yacute; kh&aacute;ch trong phạm vi cần thiết v&agrave; ph&ugrave; hợp với quy định ph&aacute;p luật như dữ liệu sinh trắc học, ảnh chụp giấy tờ t&ugrave;y th&acirc;n, th&ocirc;ng tin thanh to&aacute;n chi tiết, th&ocirc;ng tin c&oacute; thể tiết lộ t&iacute;n ngưỡng/t&ocirc;n gi&aacute;o, dữ liệu sức khỏe, v&agrave; dữ liệu vị tr&iacute;.</p>",
+   "priority": 1
+  },
+  {
+   "id": "fe536d06-c537-41e1-9d53-0ba5af6a8c1e",
+   "question": "Vietjet xử lý dữ liệu cá nhân của tôi cho những mục đích nào?",
+   "answer": "<p>Ch&uacute;ng t&ocirc;i xử l&yacute; dữ liệu c&aacute; nh&acirc;n của Qu&yacute; kh&aacute;ch nhằm cung cấp dịch vụ, đảm bảo an to&agrave;n, tu&acirc;n thủ ph&aacute;p luật v&agrave; n&acirc;ng cao trải nghiệm kh&aacute;ch h&agrave;ng tr&ecirc;n cơ sở c&oacute; sự đồng &yacute; của Qu&yacute; kh&aacute;ch. Dưới đ&acirc;y l&agrave; c&aacute;c mục đ&iacute;ch cụ thể:</p>\n<ul>\n<li>Thực hiện Hợp đồng vận chuyển v&agrave; cung cấp dịch vụ cho Qu&yacute; kh&aacute;ch;</li>\n<li>Quản l&yacute; chương tr&igrave;nh hội vi&ecirc;n Vietjet SkyJoy;</li>\n<li>Hỗ trợ Thanh to&aacute;n qua Cổng thanh to&aacute;n Galaxy Pay;</li>\n<li>Chia sẻ Dữ liệu PNR/API với Cơ quan Chức năng;</li>\n<li>Đảm bảo an ninh, an to&agrave;n h&agrave;ng kh&ocirc;ng;</li>\n<li>Thực hiện nghĩa vụ về kế to&aacute;n, t&agrave;i ch&iacute;nh;</li>\n<li>Chăm s&oacute;c kh&aacute;ch h&agrave;ng;</li>\n<li>Tiếp thị trực tiếp (với Sự Đồng &yacute; của Qu&yacute; kh&aacute;ch).</li>\n</ul>",
+   "priority": 2
+  },
+  {
+   "id": "45defdc7-917c-45eb-9b33-d555a31ef2c3",
+   "question": "Vietjet có chia sẻ dữ liệu của tôi với bên thứ ba không?",
+   "answer": "<p>C&oacute;, trong một số trường hợp cần thiết để cung cấp dịch vụ v&agrave; tu&acirc;n thủ ph&aacute;p luật, Ch&uacute;ng t&ocirc;i c&oacute; thể chia sẻ dữ liệu với:</p>\n<ul>\n<li>C&aacute;c đối t&aacute;c, nh&agrave; thầu cung cấp dịch vụ li&ecirc;n quan đến chuyến bay nhằm cung cấp, vận h&agrave;nh v&agrave; n&acirc;ng cao chất lượng dịch vụ;</li>\n<li>C&aacute;c cơ quan Nh&agrave; nước c&oacute; thẩm quyền theo y&ecirc;u cầu nhằm phục vụ thủ tục nhập cảnh bắt buộc hoặc c&ocirc;ng t&aacute;c ph&ograve;ng, chống khủng bố v&agrave; c&aacute;c h&agrave;nh vi phạm tội nghi&ecirc;m trọng kh&aacute;c.</li>\n<li>Chuyển dữ liệu c&aacute; nh&acirc;n ra nước ngo&agrave;i cho c&aacute;c c&ocirc;ng ty li&ecirc;n kết, đối t&aacute;c cung cấp h&agrave;ng h&oacute;a, dịch vụ hoặc cơ quan c&oacute; thẩm quyền nhằm thực hiện c&aacute;c mục đ&iacute;ch đ&atilde; n&ecirc;u tại Ch&iacute;nh s&aacute;ch về quyền ri&ecirc;ng tư.&nbsp;</li>\n</ul>\n<p>Việc chia sẻ dữ liệu lu&ocirc;n được Ch&uacute;ng t&ocirc;i thực hiện tr&ecirc;n cơ sở tu&acirc;n thủ quy định ph&aacute;p luật v&agrave; bảo đảm an to&agrave;n cho dữ liệu c&aacute; nh&acirc;n của Qu&yacute; kh&aacute;ch.</p>",
+   "priority": 3
+  },
+  {
+   "id": "4a1c599d-17e6-43be-b4cf-98bcf8df95c0",
+   "question": "Dữ liệu của tôi có được chuyển ra ngoài Liên minh Châu Âu không?",
+   "answer": "<p>C&oacute; thể. Do Vietjet Air cung cấp dịch vụ vận chuyển h&agrave;ng kh&ocirc;ng quốc tế, dữ liệu c&aacute; nh&acirc;n của Qu&yacute; kh&aacute;ch c&oacute; thể được chuyển ra ngo&agrave;i Li&ecirc;n minh Ch&acirc;u &Acirc;u (EU) hoặc Khu vực Kinh tế Ch&acirc;u &Acirc;u (EEA) nhằm phục vụ việc thực hiện hợp đồng vận chuyển v&agrave; cung cấp dịch vụ. Đối với h&agrave;nh kh&aacute;ch l&agrave; c&ocirc;ng d&acirc;n EU/EEA, việc chuyển dữ liệu được thực hiện ph&ugrave; hợp với GDPR, bao gồm &aacute;p dụng C&aacute;c Điều khoản Hợp đồng Ti&ecirc;u chuẩn (SCC) v&agrave; k&yacute; kết Hợp đồng Xử l&yacute; Dữ liệu (DPA) với c&aacute;c đối t&aacute;c li&ecirc;n quan nhằm bảo đảm mức độ bảo vệ dữ liệu ph&ugrave; hợp.</p>",
+   "priority": 4
+  },
+  {
+   "id": "b37679a5-22be-422b-bb44-eb3ec5314bb1",
+   "question": "Vietjet lưu trữ dữ liệu của tôi trong bao lâu?",
+   "answer": "<p>&nbsp;</p>\n<p>Vietjet Air chỉ lưu trữ dữ liệu c&aacute; nh&acirc;n của Qu&yacute; kh&aacute;ch trong thời gian cần thiết để phục vụ c&aacute;c mục đ&iacute;ch xử l&yacute; dữ liệu được Qu&yacute; kh&aacute;ch đồng &yacute; hoặc theo quy định của ph&aacute;p luật. Thời gian lưu trữ c&oacute; thể kh&aacute;c nhau t&ugrave;y theo từng loại dữ liệu, v&iacute; dụ: th&ocirc;ng tin đặt v&eacute; v&agrave; thanh to&aacute;n thường được lưu trữ trong 05 năm; dữ liệu sinh trắc học v&agrave; dữ liệu sức khỏe được lưu trữ trong thời gian ngắn hơn để phục vụ việc cung cấp dịch vụ (tối đa 30 ng&agrave;y sau ng&agrave;y bay cuối c&ugrave;ng); dữ liệu tiếp thị được lưu trữ cho đến khi Qu&yacute; kh&aacute;ch r&uacute;t lại sự đồng &yacute; cộng th&ecirc;m 30 ng&agrave;y; v&agrave; một số dữ liệu kh&aacute;c c&oacute; thể được lưu trữ theo quy định ph&aacute;p luật.</p>\n<p>&nbsp;</p>",
+   "priority": 5
+  },
+  {
+   "id": "ddd42078-4ea1-4d00-a940-87299c52f869",
+   "question": "Tôi có những quyền gì đối với dữ liệu cá nhân của mình?",
+   "answer": "<p>Qu&yacute; kh&aacute;ch c&oacute; c&aacute;c quyền đối với dữ liệu c&aacute; nh&acirc;n của m&igrave;nh theo quy định ph&aacute;p luật, bao gồm c&aacute;c quyền sau:</p>\n<ul>\n<li>Được biết về hoạt động xử l&yacute; dữ liệu c&aacute; nh&acirc;n của Vietjet Air;</li>\n<li>Đồng &yacute; hoặc kh&ocirc;ng đồng &yacute;, y&ecirc;u cầu r&uacute;t lại sự đồng &yacute; cho ph&eacute;p xử l&yacute; dữ liệu c&aacute; nh&acirc;n;</li>\n<li>Xem, chỉnh sửa hoặc y&ecirc;u cầu chỉnh sửa dữ liệu c&aacute; nh&acirc;n;</li>\n<li>Y&ecirc;u cầu cung cấp, x&oacute;a, hạn chế xử l&yacute; Dữ liệu c&aacute; nh&acirc;n; gửi y&ecirc;u cầu phản đối xử l&yacute; dữ liệu c&aacute; nh&acirc;n;</li>\n<li>Khiếu nại, tố c&aacute;o, khởi kiện, y&ecirc;u cầu bồi thường thiệt hại theo quy định của ph&aacute;p luật;</li>\n<li>Y&ecirc;u cầu Cơ quan c&oacute; thẩm quyền hoặc Cơ quan, tổ chức, c&aacute; nh&acirc;n li&ecirc;n quan đến xử l&yacute; dữ liệu c&aacute; nh&acirc;n thực hiện c&aacute;c biện ph&aacute;p, giải ph&aacute;p bảo vệ dữ liệu c&aacute; nh&acirc;n của m&igrave;nh theo quy định của ph&aacute;p luật.</li>\n</ul>",
+   "priority": 6
+  },
+  {
+   "id": "e8c0bcec-e8a4-478b-9914-d52f3a5090ec",
+   "question": "Làm thế nào để tôi thực hiện các quyền của mình?",
+   "answer": "<p>Để thực hiện c&aacute;c quyền li&ecirc;n quan đến dữ liệu c&aacute; nh&acirc;n của m&igrave;nh trong phạm vi dịch vụ Ch&uacute;ng t&ocirc;i cung cấp, Qu&yacute; kh&aacute;ch c&oacute; thể li&ecirc;n hệ Vietjet Air th&ocirc;ng qua c&aacute;c k&ecirc;nh ch&iacute;nh thức như tổng đ&agrave;i 1900 1886, hoặc Người phụ tr&aacute;ch bảo vệ Dữ liệu c&aacute; nh&acirc;n (DPO) <a href=\"mailto:dpo@vietjetair.com\" target=\"_blank\" rel=\"noopener\">dpo@vietjetair.com</a>. Đối với h&agrave;nh kh&aacute;ch cư tr&uacute; tại Khu vực Kinh tế Ch&acirc;u &Acirc;u (EEA), Qu&yacute; kh&aacute;ch cũng c&oacute; thể li&ecirc;n hệ đại diện của Vietjet Air: Bird &amp; Bird GDPR Representative Services SRL (Avenue Louise 235, 1050 Bruxelles, Belgium), email <a href=\"mailto:EUrepresentative.vietjetair@twobirds.com\" target=\"_blank\" rel=\"noopener\">EUrepresentative.vietjetair@twobirds.com</a>; hoặc cơ quan gi&aacute;m s&aacute;t bảo vệ dữ liệu c&oacute; thẩm quyền tại quốc gia cư tr&uacute;.</p>",
+   "priority": 7
+  },
+  {
+   "id": "b53a027f-9bff-4808-8ae9-884c37e12829",
+   "question": "Vietjet bảo vệ dữ liệu của tôi như thế nào?",
+   "answer": "<p>Vietjet Air bảo vệ dữ liệu c&aacute; nh&acirc;n của Qu&yacute; kh&aacute;ch th&ocirc;ng qua sự kết hợp giữa c&aacute;c biện ph&aacute;p quản l&yacute;, kỹ thuật v&agrave; quy tr&igrave;nh ứng ph&oacute; sự cố nghi&ecirc;m ngặt như n&acirc;ng cao nhận thức nội bộ, x&acirc;y dựng quy tr&igrave;nh xử l&yacute; dữ liệu, m&atilde; h&oacute;a v&agrave; kiểm so&aacute;t truy cập dữ liệu, triển khai c&aacute;c hệ thống bảo mật v&agrave; ph&ograve;ng chống x&acirc;m nhập, thực hiện kiểm thử bảo mật định kỳ v&agrave; ph&acirc;n quyền truy cập theo chức năng, nhiệm vụ.</p>",
+   "priority": 8
+  },
+  {
+   "id": "0fa6b2d8-95b8-41f9-b757-de824e85547f",
+   "question": "Tôi có bắt buộc phải cung cấp dữ liệu cá nhân không?",
+   "answer": "<p>Việc cung cấp dữ liệu c&aacute; nh&acirc;n cho Vietjet Air, về nguy&ecirc;n tắc, được thực hiện tr&ecirc;n cơ sở tự nguyện của Qu&yacute; kh&aacute;ch. Tuy nhi&ecirc;n, trong một số trường hợp, Qu&yacute; kh&aacute;ch cần cung cấp c&aacute;c th&ocirc;ng tin cần thiết để Vietjet Air c&oacute; thể thực hiện Hợp đồng vận chuyển, cung cấp dịch vụ v&agrave; tu&acirc;n thủ quy định ph&aacute;p luật, bao gồm th&ocirc;ng tin định danh, th&ocirc;ng tin li&ecirc;n hệ, dữ liệu PNR/API v&agrave; c&aacute;c th&ocirc;ng tin phục vụ cho việc x&aacute;c minh danh t&iacute;nh, bảo đảm an ninh h&agrave;ng kh&ocirc;ng.</p>",
+   "priority": 9
+  }
+ ],
+ "slugs": [
+  {
+   "languageId": "a6ca5a9f-6a9c-4f35-bf1c-c42ea3d62f14",
+   "languageShortName": "vi",
+   "slug": "quyen-rieng-tu-17800376695140",
+   "name": "Quyền riêng tư"
+  },
+  {
+   "languageId": "2f321ebe-16dc-4c72-ac60-08f8a4e1f4f1",
+   "languageShortName": "en",
+   "slug": "data-protection-17801099666480",
+   "name": "Data protection"
+  },
+  {
+   "languageId": "f2c04e87-4cd6-4f17-9c73-1bc4b8389b84",
+   "languageShortName": "ja",
+   "slug": "データ保護-17801105186570",
+   "name": "データ保護"
+  },
+  {
+   "languageId": "60184bdd-b4d6-412e-b76c-9972c1c64c99",
+   "languageShortName": "zh-TW",
+   "slug": "資料保護-17801105186571",
+   "name": "資料保護"
+  },
+  {
+   "languageId": "bb3bc94e-9419-49a5-b6e0-3ada940db1ec",
+   "languageShortName": "th",
+   "slug": "การคุ้มครองข้อมูล-17801105186572",
+   "name": "การคุ้มครองข้อมูล"
+  },
+  {
+   "languageId": "38d73b97-f22b-45b4-bd3f-3b055d44f2dc",
+   "languageShortName": "ko",
+   "slug": "데이터-보호-17801105186573",
+   "name": "데이터 보호"
+  },
+  {
+   "languageId": "73efcbce-be6c-49da-a2ee-eeedf49a713d",
+   "languageShortName": "zh-CN",
+   "slug": "数据保护-17801105186574",
+   "name": "数据保护"
+  },
+  {
+   "languageId": "4cbaba9a-987f-40d0-93e2-62bb067045dc",
+   "languageShortName": "ru",
+   "slug": "защита-данных-17801105186575",
+   "name": "Защита данных"
+  },
+  {
+   "languageId": "59d7d08a-922c-42dc-ba80-164e69f46acc",
+   "languageShortName": "cs",
+   "slug": "ochrana-osobnich-udajů-17801105186576",
+   "name": "Ochrana osobních údajů"
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "status": true,
+ "message": "Lấy dữ liệu thành công",
+ "faqs": [
+  {
+   "id": "772ec4ac-047a-4783-b4c3-03ca4ac76041",
+   "question": "Tôi có thể đặt món ăn trước chuyến bay không?",
+   "answer": "Tôi có thể đặt tại đâu? Có. Quý khách có thể đặt trực tiếp trên trang mạng www.vietjetair.com, hoặc gọi đến tổng đài 19001886, hoặc tại các phòng vé, đại lý.",
+   "priority": 1
+  },
+  {
+   "id": "0a695c36-82a7-4fd4-ac41-23fd0b6ce40b",
+   "question": "Tôi phải đặt món ăn bao lâu trước giờ bay?",
+   "answer": "Quý khách vui lòng đặt trước 18h so với giờ cất cánh dự kiến.",
+   "priority": 2
+  },
+  {
+   "id": "c7608c4f-2b03-4093-b2d5-787678fd0fe7",
+   "question": "Tôi có thể đặt trước các món nào?",
+   "answer": "Tùy vào tính chất đường bay và thời gian bay chúng tôi sẽ có suất ăn khác nhau. Quý khách sẽ được thông báo cụ thể khi đặt vé.",
+   "priority": 3
+  },
+  {
+   "id": "c145f037-f9e3-4624-b4cb-065e04a1d6be",
+   "question": "Việc mua món ăn trên chuyến bay và trước chuyến bay có gì khác nhau?",
+   "answer": "Tại sao tôi nên đặt món ăn trước chuyến bay? Nếu Quý khách đặt món ăn trước chuyến bay Quý khách sẽ tiết kiệm chi phí, tiếp viên trên chuyến bay sẽ chủ động phục vụ món ăn cho Quý khách, Quý khách sẽ chủ động hơn trong việc chọn món ăn mà Quý khách thích.",
+   "priority": 4
+  },
+  {
+   "id": "30889346-7414-4ea5-9244-b5d80bc8daab",
+   "question": "Tôi đã đặt món ăn tuy nhiên tôi đổi ý muốn hủy món ăn có được không?",
+   "answer": "Dịch vụ đặt món ăn trước là không hoàn, không hủy tuy nhiên Quý khách có thể đổi món ăn bằng cách liên hệ tổng đài 19001886 để được hỗ trợ. Mọi sự thay đổi phải được thực hiện tối thiểu 18h trước giờ khởi hành.",
+   "priority": 5
+  },
+  {
+   "id": "662ebd62-db0a-454d-8416-9509742ba208",
+   "question": "Nếu tôi đặt món ăn nhưng khi thực hiện chuyến bay tôi không được tiếp viên phục vụ thì tôi phải làm như thế nào?",
+   "answer": "Quý khách vui lòng liên hệ và đề nghị tiếp viên kiểm tra lại thông tin món ăn. Sau chuyến bay Quý khách có thể liên hệ tổng đài 19001886 hoặc gửi thông tin đến điạ chỉ email 19001886@vietjetair.com để thông báo sự việc.",
+   "priority": 6
+  },
+  {
+   "id": "1207b80d-412a-42f2-8136-a25664a15cc9",
+   "question": "Tôi có thể mua hành lý ký gửi trước chuyến bay không?",
+   "answer": "Mua tại đâu? Có. Quý khách có thể mua hành lý ký gửi trước chuyến bay trên trang mang www.vietjetair.com , tổng đài 19001886, phòng vé, đại lý.",
+   "priority": 7
+  },
+  {
+   "id": "6a0c7ebc-ac71-4c5c-a35a-3016513c0c6e",
+   "question": "Tôi phải mua hành lý ký gửi trước chuyến bay bao lâu?",
+   "answer": "Quý khách vui lòng mua hành lý ký gửi trước giờ khởi hành tối thiểu 3h để được áp dụng mức giá ưu đãi của hãng với nhiều gói hành lý tiện ích để lựa chọn.",
+   "priority": 8
+  },
+  {
+   "id": "2c3375c1-78ae-48b4-9e86-803140ee45c1",
+   "question": "Nếu tôi chưa mua hành lý ký gửi trước chuyến bay, tôi có thể mua tại sân bay không?",
+   "answer": "Quý khách có thể mua hành lý ký gửi khi đến làm thủ tục tại sân bay. Tại thời điểm 3h trước giờ khởi hành Quý khách chỉ có thể mua 1 gói hành lý 15kg/ 1 hành khách đối với đường bay Quốc Nội hoặc 1 gói hành lý 20kg/ 1 hành khách đối với đường bay quốc tế.\nNếu hành lý của Quý khách vượt quá gói hành lý ký gửi, Hãng sẽ áp dụng mức phí tính trên từng kg.",
+   "priority": 9
+  },
+  {
+   "id": "20b09037-d565-4b57-88ca-092137cd493a",
+   "question": "Mỗi hành khách được mua bao nhiêu gói hành lý trước chuyến bay?",
+   "answer": "Mỗi hành khách chỉ mua được 1 gói hành lý trước chuyến bay.\nTuy nhiên, nếu Quý khách mua trước 3h so với giờ khởi hành Quý khách sẽ có nhiều lựa chọn về trọng lượng gói hành lý.\nNếu Quý khách mua hành lý trong vòng 3h so với giờ khởi hành Quý khách chỉ được mua 1 gói 15kg/ 1 hành khách đối với đường bay Quốc Nội hoặc 1 gói 20kg/ 1 hành khách đối với đường bay quốc tế.\nNếu trọng lượng hành lý của Quý khách vượt quá trọng lượng gói hành lý, Vietjet sẽ áp dụng tính phí quá cước trên mỗi kg hành lý.",
+   "priority": 10
+  },
+  {
+   "id": "5d602cbc-3b9b-45bf-b35b-dc84f48cbad5",
+   "question": "Có bao nhiêu loại gói hành lý ký gửi:",
+   "answer": "Có 6 loại gói hành lý để hành khách chọn lựa:\n. Gói hành lý 15kg\n. Gói hành lý 20kg\n. Gói hành lý 25kg\n. Gói hành lý 30kg\n. Gói hành lý 35kg\n. Gói hành lý 40kg",
+   "priority": 11
+  },
+  {
+   "id": "5cd689eb-780b-4e7e-8654-4be142b4214e",
+   "question": "Tại sao hành lý và suất ăn không bao gồm trong giá vé?",
+   "answer": "Để đáp ứng nhu cầu đi lại bằng đường hàng không cho tất cả hành khách, Vietjet cung cấp dịch vụ vận chuyển cơ bản với mức chi phí hợp lý nhất cho khách hàng. Các dịch vụ cộng thêm, chúng tôi sẽ phục vụ tùy theo nhu cầu của khách hàng.",
+   "priority": 12
+  },
+  {
+   "id": "e8c6125f-728e-4d50-9dac-35e27a0891ef",
+   "question": "Hành khách có thể chọn chỗ ngồi trước chuyến bay tại đâu, có mất phí không?",
+   "answer": "Quý khách có thể mua trước chỗ ngồi bằng cách truy nhập vào trang web www.vietjetair.com với mã đặt chỗ và thông tin hành khách hoặc liên hệ với Tổng đài 19001886, Phòng vé hoặc phòng vé giờ chót sân bay để được mua chỗ ngồi trước chuyến bay.\nPhí áp dụng tùy thuộc vào vị trí chỗ ngồi. Vui lòng xem bảng lệ phí của chúng tôi.",
+   "priority": 13
+  },
+  {
+   "id": "ae38407a-d426-4459-af88-ff16e7f1a4fe",
+   "question": "Nếu tôi đã đặt chỗ trên chuyến bay và đăng ký chỗ ngồi trước nhưng lịch bay của Vietjet thay đổi, chỗ ngồi của tôi sẽ đươc sắp xếp như thế nào?",
+   "answer": "Vietjet sẽ bố trí chỗ ngồi tương đương như chỗ ngồi quý khách đã chọn. Trường hợp không bố trí được chỗ ngồi tương ứng, chúng tôi sẽ hoàn lại phí chọn chỗ ngồi cho quý khách.",
+   "priority": 14
+  },
+  {
+   "id": "f8afb8a7-ab94-4263-8b19-249a290b0fba",
+   "question": "Chỗ ngồi đặc biệt (hot seat) có gì khác biệt với chỗ ngồi thông thường?",
+   "answer": "Chỗ ngồi đặt biệt (hot seat) bao gồm chỗ ngồi phía trước tàu bay, chỗ ngồi ngay cửa thoát hiểm, chỗ ngồi ở các vị trí lối đi, cửa sổ. Các chỗ ngồi này có khoảng không gian rộng rãi hơn hoặc có vị trí thuận tiện hơn, giúp quý khách thoải mái trong suốt thời gian bay.",
+   "priority": 15
+  }
+ ],
+ "slugs": [
+  {
+   "languageId": "a6ca5a9f-6a9c-4f35-bf1c-c42ea3d62f14",
+   "languageShortName": "vi",
+   "slug": "dich-vu-bo-sung-1610095532812",
+   "name": "Dịch vụ bổ sung"
+  },
+  {
+   "languageId": "bb3bc94e-9419-49a5-b6e0-3ada940db1ec",
+   "languageShortName": "th",
+   "slug": "บริการเพิ่มเติม-1619094103051",
+   "name": "บริการเพิ่มเติม"
+  },
+  {
+   "languageId": "60184bdd-b4d6-412e-b76c-9972c1c64c99",
+   "languageShortName": "zh-TW",
+   "slug": "補充服務-1619152430580",
+   "name": "補充服務"
+  },
+  {
+   "languageId": "2f321ebe-16dc-4c72-ac60-08f8a4e1f4f1",
+   "languageShortName": "en",
+   "slug": "add-on-services-1619722456293",
+   "name": "Add-on services"
+  },
+  {
+   "languageId": "73efcbce-be6c-49da-a2ee-eeedf49a713d",
+   "languageShortName": "zh-CN",
+   "slug": "服务-16274081596460",
+   "name": "服务"
+  },
+  {
+   "languageId": "f2c04e87-4cd6-4f17-9c73-1bc4b8389b84",
+   "languageShortName": "ja",
+   "slug": "サービス-16273810068810",
+   "name": "サービス"
+  },
+  {
+   "languageId": "38d73b97-f22b-45b4-bd3f-3b055d44f2dc",
+   "languageShortName": "ko",
+   "slug": "부가-서비스-16274038834640",
+   "name": "부가 서비스"
+  },
+  {
+   "languageId": "59d7d08a-922c-42dc-ba80-164e69f46acc",
+   "languageShortName": "cs",
+   "slug": "doplňkove-služby-17788135408690",
+   "name": "Doplňkové služby"
+  },
+  {
+   "languageId": "4cbaba9a-987f-40d0-93e2-62bb067045dc",
+   "languageShortName": "ru",
+   "slug": "часто-задаваемые-вопросы-по-дополнительным-услугам-17036518514150",
+   "name": "Часто задаваемые вопросы по дополнительным услугам"
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "status": true,
+ "message": "Lấy dữ liệu thành công",
+ "faqs": [
+  {
+   "id": "7c884812-9619-4378-ac26-e30a290d9a7a",
+   "question": "Vé của tôi là hạng Eco, tôi có thể mua thêm phí để sử dụng phòng chờ Skyboss của Vietjet được không?",
+   "answer": "Hiện tại Vietjet chưa bán dịch vụ phòng chờ. Quý khách muốn sử dụng phòng chờ vui lòng mua vé Skyboss của VietJet. Ngoài dịch vụ phòng chờ, khi mua loại vé này của VJ quý khách còn nhận được nhiều dịch vụ cao cấp và ưu tiên khác. Quy khách vui lòng xem thêm thông tin tại trang web http://www.vietjetair.com",
+   "priority": 1
+  },
+  {
+   "id": "536997c6-f81e-45b5-b1a7-400ce125ede7",
+   "question": "Phòng chờ Skyboss của Vietjet có những dịch vụ gì?",
+   "answer": "Mua vé Skyboss của Vietjet quý khách sẽ được sử dụng phòng chờ bao gồm những dịch vụ miễn phí sau:\n- Bạn sẽ được tiếp đón vào một không gian sang trọng để thư giãn, làm việc và giải trí trước chuyến bay.\n- Phục vụ suất ăn, đồ uống.\n- Wifi",
+   "priority": 2
+  },
+  {
+   "id": "84ae2252-6b77-4e86-b7a3-f63d6c990c61",
+   "question": "Vietjet có chương trình thẻ tích điểm cho khách hàng thường xuyên không?",
+   "answer": "<p>SkyJoy l&agrave; Chương tr&igrave;nh li&ecirc;n minh Kh&aacute;ch h&agrave;ng th&acirc;n thiết của Vietjet, mang đến niềm vui cho mỗi Hội vi&ecirc;n th&ocirc;ng qua cơ hội t&iacute;ch lũy v&agrave; đổi điểm thưởng bất tận tại Việt Nam v&agrave; to&agrave;n thế giới. T&igrave;m hiểu th&ecirc;m về SkyJoy tại <a href=\"http://www.skyjoy.vn\">www.skyjoy.vn</a>.</p>",
+   "priority": 3
+  },
+  {
+   "id": "6772eb09-03dd-4f80-8988-30dbbc0190db",
+   "question": "Công việc của tôi rất bận, nếu tôi mua vé Skyboss, tôi có thể có mặt tại quầy thủ tục muộn hơn không?",
+   "answer": "Vietjet có chính sách hỗ trợ cho hành khách Skyboss có thể có mặt tại quầy làm thủ tục muộn hơn 10 phút so với khách phổ thông đối với các chuyến bay nội địa.",
+   "priority": 4
+  },
+  {
+   "id": "83ba8f22-9928-44b0-a7f6-4eb86a3e18fa",
+   "question": "Tôi có thể chọn chỗ ngồi và đặt trước suất ăn khi đặt vé Skyboss không?",
+   "answer": "Khi đặt vé Skyboss, Quý khách sẽ được ưu tiên chọn chỗ ngồi phía trên theo yêu cầu khi làm thủ tục và được phục vụ ăn uống miễn phí trên tàu bay theo thực đơn có sẵn, vì vậy quý khách không cần đặt trước suất ăn hay chọn chỗ ngồi.",
+   "priority": 5
+  },
+  {
+   "id": "394e2abe-5562-40f5-b5a8-a6949d77c94e",
+   "question": "Tôi và bạn đi cùng chuyến bay, tôi mua vé Skyboss, bạn tôi mua vé hạng thường của Vietjet. Tôi có thể cùng bạn vào phòng chờ của Vietjet?",
+   "answer": "Chỉ có khách hàng mua vé hạng Skyboss của Vietjet được sử dụng phòng chờ. Trong trường hợp này Quý khách không thể mời người khác cùng vào phòng chờ.",
+   "priority": 6
+  },
+  {
+   "id": "9a71d245-3386-4f1f-866a-5dc9fc46cefe",
+   "question": "Bữa ăn của hạng Business có gì đặc biệt hơn so với các hạng vé khác?",
+   "answer": "<p>Bữa ăn của Business được phục vụ đặc biệt ri&ecirc;ng:</p>\n<ul>\n<li>Suất ăn n&oacute;ng: thực đơn cho kh&aacute;ch bao gồm 4 m&oacute;n ri&ecirc;ng d&agrave;nh cho kh&aacute;ch Business (phở b&ograve;, x&ocirc;i, miến g&agrave;, b&aacute;nh m&igrave;) v&agrave; 9 m&oacute;n trong thực đơn hiện tại (kh&aacute;ch sẽ chọn một trong c&aacute;c m&oacute;n n&agrave;y)</li>\n<li>1 chai rượu vang trắng/đỏ hoặc 1 ly rượu sake vẩy v&agrave;ng hoặc nước tr&aacute;i c&acirc;y/ dừa tươi (t&ugrave;y v&agrave;o sự lựa chọn của kh&aacute;ch)</li>\n<li>Phục vụ c&agrave; ph&ecirc; pha phin/tr&agrave; thảo mộc khi kh&aacute;ch d&ugrave;ng xong suất ăn n&oacute;ng v&agrave; m&oacute;n ăn nhẹ macca, nho kh&ocirc;</li>\n</ul>",
+   "priority": 7
+  },
+  {
+   "id": "47d9f53a-774a-4b8c-a3d3-b355321f0bbb",
+   "question": "Tôi và bạn đi cùng chuyến bay, tôi mua vé Business, bạn tôi mua vé hạng thường của Vietjet. Tôi có thể cùng bạn vào phòng chờ của Vietjet?",
+   "answer": "<p>Rất tiếc đối với hạng v&eacute; Business, h&agrave;nh kh&aacute;ch chỉ được sử dụng dịch vụ ph&ograve;ng chờ miễn ph&iacute; cho m&igrave;nh.</p>",
+   "priority": 11
+  },
+  {
+   "id": "9c988d92-c48b-4e95-9daf-527c2e9ddb45",
+   "question": "Tôi có thể chọn chỗ ngồi và đặt trước suất ăn khi đặt vé Business không?",
+   "answer": "<p>Khi đặt v&eacute; Business, Qu&yacute; kh&aacute;ch sẽ được ưu ti&ecirc;n chọn chỗ ngồi ph&iacute;a tr&ecirc;n theo y&ecirc;u cầu khi l&agrave;m thủ tục v&agrave; được phục vụ ăn uống miễn ph&iacute; tr&ecirc;n t&agrave;u bay theo thực đơn c&oacute; sẵn, v&igrave; vậy qu&yacute; kh&aacute;ch kh&ocirc;ng cần đặt trước suất ăn hay chọn chỗ ngồi.</p>",
+   "priority": 12
+  }
+ ],
+ "slugs": [
+  {
+   "languageId": "a6ca5a9f-6a9c-4f35-bf1c-c42ea3d62f14",
+   "languageShortName": "vi",
+   "slug": "dich-vu-businessskyboss-17014254338580",
+   "name": "Dịch vụ Business/SkyBoss"
+  },
+  {
+   "languageId": "bb3bc94e-9419-49a5-b6e0-3ada940db1ec",
+   "languageShortName": "th",
+   "slug": "skyboss-1619722197178",
+   "name": "SkyBoss"
+  },
+  {
+   "languageId": "38d73b97-f22b-45b4-bd3f-3b055d44f2dc",
+   "languageShortName": "ko",
+   "slug": "skyboss-서비스-1619722238798",
+   "name": "SkyBoss 서비스"
+  },
+  {
+   "languageId": "2f321ebe-16dc-4c72-ac60-08f8a4e1f4f1",
+   "languageShortName": "en",
+   "slug": "skyboss-1619722224810",
+   "name": "SkyBoss"
+  },
+  {
+   "languageId": "73efcbce-be6c-49da-a2ee-eeedf49a713d",
+   "languageShortName": "zh-CN",
+   "slug": "skyboss-1619722183170",
+   "name": "SkyBoss"
+  },
+  {
+   "languageId": "f2c04e87-4cd6-4f17-9c73-1bc4b8389b84",
+   "languageShortName": "ja",
+   "slug": "skyboss-1619722167146",
+   "name": "SkyBoss"
+  },
+  {
+   "languageId": "60184bdd-b4d6-412e-b76c-9972c1c64c99",
+   "languageShortName": "zh-TW",
+   "slug": "skyboss-1619722174599",
+   "name": "SkyBoss"
+  },
+  {
+   "languageId": "4cbaba9a-987f-40d0-93e2-62bb067045dc",
+   "languageShortName": "ru",
+   "slug": "часто-задаваемые-вопросы-о-скайбосс-бизнес-17031520186810",
+   "name": "Часто задаваемые вопросы о СкайБосс/ бизнес"
+  },
+  {
+   "languageId": "59d7d08a-922c-42dc-ba80-164e69f46acc",
+   "languageShortName": "cs",
+   "slug": "skyboss-17788134430360",
+   "name": "SkyBoss"
+  }
+ ]
+}
