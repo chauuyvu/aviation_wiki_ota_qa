@@ -5,6 +5,7 @@ numpy>=1.24.0
 pandas>=2.0.0
 scikit-learn>=1.3.0
 streamlit>=1.30.0
+psycopg[binary]>=3.2  # scripts/chunk_to_postgres.py (lưu chunk vào PostgreSQL)
 
 # Phase 2 (Paper 2 - Semantic-Aware Hybrid RAG & Evaluation)
 # Install when running dense retrieval, BM25, and LLM/RAGAS evaluation:
