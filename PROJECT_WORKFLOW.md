@@ -3,7 +3,7 @@
 **Đề tài tổng thể:** *An Aviation Wiki-Based Semantic Knowledge Framework for Intelligent Question Answering in Online Travel Agency Systems*  
 **Thành viên thực hiện:** Vũ Châu Uy (`chauuyvu`) & Lưu Gia Huy (`huy1108-h`)  
 **Repository:** https://github.com/chauuyvu/aviation_wiki_ota_qa  
-**Cập nhật lần cuối:** 2026-12-15
+**Cập nhật lần cuối:** 2026-12-17
 
 > **Mục đích file này:** Giúp cả 2 thành viên nhìn vào là biết ngay **dự án đang dừng ở bước nào**, **phần nào đã xong**, **phần nào chưa làm**, **quy chuẩn thu thập dữ liệu thật**, và **lộ trình các việc cần làm tiếp theo để hoàn thiện báo cáo & 3 bài báo**.  
 > **Bản giao diện tương tác (mở trực tiếp trên trình duyệt để tick checkbox, chỉnh sửa mục chưa làm & kiến thức hướng dẫn):** Mở file [**`PROJECT_WORKFLOW.html`**](PROJECT_WORKFLOW.html) sau khi `git pull`.
@@ -15,18 +15,20 @@
 ```text
 [XONG] Bước 1: Đặc tả kiến trúc C1-C4, Schema Pydantic, Khung bài báo IEEE & Đẩy GitHub
    │
-[XONG MỘT PHẦN] Bước 2A-Prototype: Lõi code Semantic Tree (C1) + Wiki Store & KG (C2) + Validator (đang chạy trên 156 trang mẫu 4 hãng)
+[XONG] Bước 2A-Prototype: Lõi code Semantic Tree (C1) + Wiki Store & KG (C2) + Validator (bản thử 156 trang mẫu)
    │
-   ▼  ◄◄◄ HIỆN TẠI ĐANG DỪNG TẠI ĐÂY (CHƯA LÀM)
-[CHƯA LÀM] Bước 2A-Real: TỰ THU THẬP DỮ LIỆU THẬT (Vietjet Air & Sun PhuQuoc Airways: 300 Policies + 100 FAQ + Crawled Info)
+[XONG] Bước 2A-Real: HUY ĐÃ THU THẬP FULL DỮ LIỆU THẬT (146 trang crawl, 332 policy records, 10 CAAV, 100 FAQ, 376 chunks PostgreSQL)
    │
-[CHƯA LÀM] Bước 2B: Ingestion Pipeline + Volume Profiler + Nạp dữ liệu thật vào Wiki KB & Semantic Tree
+[XONG] Giai đoạn A: Đo Volume Crawl (166.970 từ, 376 chunks) + Nạp 342 trang Wiki KB thật (442 nút Tree, 727 cạnh KG, 0 lỗi) + Đánh giá trên 100 FAQ thật
    │
-[CHƯA LÀM] Bước 2C: Xây dựng Semantic-Aware Hybrid RAG (C3) + Chạy thực nghiệm 7 hệ thống & RAGAS (C4)
+[XONG] Giai đoạn B: Xây dựng Semantic-Aware Hybrid RAG (C3: E5-small + BM25Okapi + Hybrid NLU + 1-Hop KG + Grounded LLM) & kiểm thử 6 hệ thống
    │
-[CHƯA LÀM] Bước 2D: Đổ số liệu thật + Biểu đồ vào bài báo IEEE (paper/main.tex) & Hoàn thiện báo cáo
+   ▼  ◄◄◄ HIỆN TẠI ĐANG DỪNG TẠI ĐÂY (BƯỚC TIẾP THEO)
+[ĐANG TỚI] Giai đoạn C: Xây Benchmark 4 Tier + Chạy thực nghiệm 7 hệ thống & RAGAS / Kiểm định thống kê (C4)
    │
-[CHƯA LÀM] Bước 3: Mở rộng OTA AI Agent (Paper 3) & Demo giao diện Streamlit
+[CHƯA LÀM] Giai đoạn D: Đổ số liệu thật + Biểu đồ vào bài báo IEEE (paper/main.tex) & Hoàn thiện báo cáo
+   │
+[CHƯA LÀM] Giai đoạn E: Mở rộng OTA AI Agent (Paper 3) & Demo giao diện Streamlit
 ```
 
 ---
@@ -50,7 +52,7 @@
 
 ---
 
-## 3. PHẦN ĐANG TỚI — KẾ HOẠCH TỰ THU THẬP DỮ LIỆU THẬT (CHƯA LÀM)
+## 3. GIAI ĐOẠN 2A (DỮ LIỆU THẬT) — ĐÃ HOÀN THÀNH (ĐÃ MERGE TỪ `huy/data-2a`)
 
 ### 3.1. Checklist thu thập dữ liệu bắt buộc — **Lưu Gia Huy (`@huy1108-h`) phụ trách FULL** (tick `[x]` khi hoàn thành)
 
@@ -123,18 +125,18 @@ related_record_ids, tier_hint, source_url, captured_date
 
 ## 4. TỔNG HỢP CÁC PHẦN CHƯA LÀM & LỘ TRÌNH HOÀN THIỆN BÁO CÁO
 
-### Giai đoạn A — Chuẩn hóa & Nạp Dữ liệu Thật (ngay sau khi thu thập xong)
-- [ ] **A1.** Viết `src/ingest/volume_profiler.py`: tự động quét `data/raw/crawled/`, thống kê chính xác **volume** (số trang, dung lượng KB/MB, tổng số từ/token, số đoạn/chunk theo từng hãng) để thay thế dòng *"volume to be measured"* trong báo cáo.
-- [ ] **A2.** Viết `src/ingest/build_real_wiki_kb.py`: chuyển hóa `300 policy records` + dữ liệu crawl + CAAV thành bộ **Aviation Wiki KB thật** (chuẩn `WikiPolicyPage` có Infobox, Redirects, Temporal metadata, Typed KG links).
-- [ ] **A3.** Cập nhật `src/schema.py` & `src/build_kb.py` theo đúng hệ hạng vé thật của **Vietjet Air** (`eco, deluxe, skyboss, skyboss_business`) và **Sun PhuQuoc Airways** (`economy_lite, economy_classic, economy_flex, economy_plus, business`).
-- [ ] **A4.** Chạy lại `experiments/run_paper1_kb_eval.py` trên dữ liệu thật → xuất bảng thống kê Paper 1 thật (Tree nodes, KG edges, Consistency Audit = 0 lỗi, Maintenance Locality, Structured Resolution).
+### Giai đoạn A — Chuẩn hóa & Nạp Dữ liệu Thật *(ĐÃ HOÀN THÀNH 2026-12-17)*
+- [x] **A1.** Viết `src/ingest/volume_profiler.py`: đã đo chính xác volume 146 trang crawl (`8.41 MB` raw, `970.9 KB` text, `166.970` từ, `376` chunks `600w/100ov`, `437` chunks `512w/64ov`) — xuất `results/paper1/crawl_volume_profile.json` & `crawl_volume_by_airline.csv`.
+- [x] **A2.** Viết `src/ingest/build_real_wiki_kb.py` + `src/taxonomy.py`: chuyển hóa 332 policy records + 10 CAAV thành **342 trang Wiki thật** (`data/wiki_pages/aviation_wiki_kb_real.json`), đồng thời gộp `policies_332_plus_caav.csv` và `faq_100.csv`.
+- [x] **A3.** Cập nhật `src/schema.py` & `src/semantic_tree.py` theo đúng 13 hạng vé thật, 29 `route_scope`, `TemporalWindow` mở & cắt tỉa chính xác theo ngày (`ref_date`).
+- [x] **A4.** Chạy lại `experiments/run_paper1_kb_eval.py` trên dữ liệu thật → `passed=true` (`0` lỗi, `442` nút Tree, `727` cạnh KG, giảm `52.1x` công sức sửa CAAV; trên 100 FAQ thật C1+C2 giảm Cross-Airline Err từ `41.0% → 0.0%`).
 
-### Giai đoạn B — Xây dựng Hệ thống Semantic-Aware Hybrid RAG (C3)
-- [ ] **B1.** Cài đặt `src/embeddings.py`: tích hợp **Multilingual Dense Embedding thật** (`intfloat/multilingual-e5-small` hoặc `BAAI/bge-m3` / Gemini Embedding) + **BM25** (`rank-bm25`) + VectorStore (FAISS / `pgvector`).
-- [ ] **B2.** Cài đặt `src/nlu.py`: **Hybrid NLU** trích xuất đa hãng (xử lý được câu so sánh chéo giữa Vietjet Air và Sun PhuQuoc Airways), dịch vụ, hạng vé, tuyến bay, mốc thời gian và intent.
-- [ ] **B3.** Cài đặt `src/kg_expander.py`: **Bounded 1-Hop Lightweight KG Expansion** (Eq. 3) có ngưỡng tương đồng $\tau_{\text{kg}}$ và lọc thời gian hiệu lực.
-- [ ] **B4.** Cài đặt `src/retriever.py`: cài đặt đầy đủ **6 hệ thống retrieval** (`BM25 Flat`, `Dense Flat`, `Hybrid Flat`, `Wiki-Enriched Flat C2`, `Tree + Wiki C1+C2`, `Full Proposed C1+C2+C3`).
-- [ ] **B5.** Cài đặt `src/generator.py` & `src/pipeline.py`: **Grounded LLM Generation** (Gemini API / Ollama local) có trích dẫn `[page_id]`, đối chiếu Infobox và cơ chế từ chối suy diễn (*abstention*).
+### Giai đoạn B — Xây dựng Hệ thống Semantic-Aware Hybrid RAG (C3) *(ĐÃ HOÀN THÀNH 2026-12-17)*
+- [x] **B1.** Cài đặt `src/embeddings.py`: `intfloat/multilingual-e5-small` (cache đĩa `.cache/`) + `BM25Okapi` (`rank-bm25`) với chuẩn hóa đồng thang điểm Dense + BM25 (Eq. 2).
+- [x] **B2.** Cài đặt `src/nlu.py`: **Hybrid NLU** xử lý bẫy so sánh chéo hãng, so sánh song song 2 hãng, suy luận hạng vé đời thường và trích xuất ngày/tháng/năm.
+- [x] **B3.** Cài đặt `src/kg_expander.py`: **Bounded 1-Hop Lightweight KG Expansion** (Eq. 3, `m=2`, `tau_kg=0.87`) có khóa phạm vi hãng (chặn rò rỉ hãng đối thủ qua nút CAAV).
+- [x] **B4.** Cài đặt `src/retriever.py`: đủ **6 cấu hình retrieval** (`BM25 Flat`, `Dense Flat`, `Hybrid Flat`, `Wiki-Enriched Flat C2`, `Tree + Wiki C1+C2`, `Full Proposed C1+C2+C3`) + kiểm thử `scripts/verify_stage_b.py`.
+- [x] **B5.** Cài đặt `src/generator.py` & `src/pipeline.py`: **Grounded LLM Generation** hỗ trợ Gemini API / Ollama / Offline Grounded Fallback có trích dẫn `[page_id]` và cơ chế `abstention`.
 
 ### Giai đoạn C — Thực nghiệm Chặt chẽ & Đánh giá C4 (lấy số liệu thật cho báo cáo)
 - [ ] **C1.** Xây bộ **Benchmark đánh giá độc lập** từ **100 FAQ thật** + bổ sung các câu hỏi kiểm thử nâng cao (câu hỏi nhiều điều kiện, bẫy so sánh chéo Vietjet vs Sun PhuQuoc, bẫy thời gian, câu hỏi multi-hop KG).

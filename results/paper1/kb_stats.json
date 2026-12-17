@@ -1,98 +1,110 @@
 {
+  "dataset_scope": "REAL DATA: Vietjet Air (147) + Sun PhuQuoc Airways (185) + CAAV (10) = 342 Wiki pages | 146 crawled pages (376 chunks) | 100 real FAQs",
+  "crawled_volume_summary": {
+    "total_pages": 146,
+    "total_raw_size_mb": 8.413,
+    "total_extracted_txt_kb": 970.9,
+    "total_words": 166970,
+    "total_chunks_600w_100ov": 376,
+    "total_chunks_512w_64ov": 437
+  },
   "semantic_tree": {
-    "total_tree_nodes": 274,
-    "hierarchical_edges": 273,
+    "total_tree_nodes": 442,
+    "hierarchical_edges": 441,
     "depth": 4,
     "nodes_by_level": {
       "L0": 1,
-      "L1": 5,
-      "L2": 26,
-      "L3": 86,
-      "L4": 156
+      "L1": 3,
+      "L2": 16,
+      "L3": 80,
+      "L4": 342
     },
-    "avg_branching_factor": 2.314,
-    "total_leaves": 156,
-    "core_leaves": 120,
-    "auxiliary_leaves": 36,
+    "avg_branching_factor": 4.41,
+    "total_leaves": 342,
+    "core_leaves": 202,
+    "auxiliary_leaves": 140,
     "is_valid_tree": true
   },
   "lightweight_kg": {
-    "kg_nodes": 156,
-    "kg_semantic_edges": 540,
-    "unified_graph_nodes": 274,
-    "unified_graph_total_edges": 813,
+    "kg_nodes": 342,
+    "kg_semantic_edges": 727,
+    "unified_graph_nodes": 442,
+    "unified_graph_total_edges": 1168,
     "edges_by_relation": {
-      "governed_by": 60,
-      "has_exception": 124,
-      "related_fee": 120,
-      "requires": 100,
-      "see_also": 76,
-      "supersedes": 60
+      "governed_by": 152,
+      "has_exception": 192,
+      "related_fee": 182,
+      "requires": 36,
+      "see_also": 125,
+      "supersedes": 40
     },
-    "avg_out_degree": 3.462,
-    "avg_in_degree": 3.462,
-    "simple_graph_density": 0.0223,
-    "weakly_connected_components": 2,
-    "top_auxiliary_hubs": [
+    "avg_out_degree": 2.126,
+    "avg_in_degree": 2.126,
+    "simple_graph_density": 0.0062,
+    "weakly_connected_components": 42,
+    "unified_graph_wcc": 1,
+    "top_hub_pages": [
       {
-        "page_id": "CAAV_DELAY_COMPENSATION_RULE",
-        "dependent_policies": 52,
-        "title": "Quyền lợi hành khách khi chuyến bay bị chậm hoặc hủy chuyến (Thông tư Bộ GTVT / CAAV)"
+        "page_id": "SPA_REFUND_GEN_ALL_001",
+        "dependent_policies": 138,
+        "title": "Quy định no-show và go-show - Sun PhuQuoc Airways"
       },
       {
-        "page_id": "CAAV_LITHIUM_BATTERY_RULE",
-        "dependent_policies": 48,
-        "title": "Quy định mang pin Lithium và sạc dự phòng trên máy bay (CAAV)"
+        "page_id": "CAAV_SPECIAL_GEN_ALL_003",
+        "dependent_policies": 101,
+        "title": "Bồi thường ứng trước không hoàn lại khi chậm kéo dài, hủy chuyến - Quy định chung"
       },
       {
-        "page_id": "CAAV_ID_DOCUMENT_DOMESTIC",
-        "dependent_policies": 28,
-        "title": "Quy định giấy tờ tùy thân khi làm thủ tục chuyến bay nội địa (CAAV)"
+        "page_id": "CAAV_SPECIAL_GEN_ALL_002",
+        "dependent_policies": 99,
+        "title": "Dịch vụ tại sân bay khi chuyến bay bị chậm - Quy định chung"
       },
       {
-        "page_id": "CAAV_BOARDING_GATE_CLOSE",
-        "dependent_policies": 28,
-        "title": "Quy định thời gian đóng cửa khởi hành (Boarding Gate) tại sân bay (CAAV)"
+        "page_id": "CAAV_CHANGE_GEN_ALL_001",
+        "dependent_policies": 90,
+        "title": "Thay đổi số hiệu chuyến bay được xem là hủy chuyến - Quy định chung"
       },
       {
-        "page_id": "CAAV_SPECIAL_BAGGAGE_RULE",
-        "dependent_policies": 28,
-        "title": "Quy định chung về hành lý đặc biệt, dụng cụ thể thao và xe đẩy trẻ em (CAAV)"
+        "page_id": "CAAV_CARRYON_GEN_ALL_001",
+        "dependent_policies": 63,
+        "title": "Pin lithium và sạc dự phòng - Quy định chung"
       },
       {
-        "page_id": "CAAV_LIQUID_RULE",
-        "dependent_policies": 24,
-        "title": "Quy định mang chất lỏng, gel và dung dịch xịt trong hành lý xách tay (CAAV)"
+        "page_id": "CAAV_SPECIAL_GEN_ALL_001",
+        "dependent_policies": 62,
+        "title": "Vật phẩm nguy hiểm cấm mang lên tàu bay - Quy định chung"
       },
       {
-        "page_id": "CAAV_DANGEROUS_GOODS_PROHIBITED",
-        "dependent_policies": 24,
-        "title": "Danh mục vật phẩm nguy hiểm bị cấm mang lên máy bay (CAAV)"
+        "page_id": "CAAV_CARRYON_GEN_INT_001",
+        "dependent_policies": 22,
+        "title": "Chất lỏng trong hành lý xách tay chuyến bay quốc tế - Quy định chung"
       },
       {
-        "page_id": "VNA_NOSHOW_PENALTY",
-        "dependent_policies": 18,
-        "title": "Quy định và mức phí bỏ chuyến (No-show) của Vietnam Airlines"
+        "page_id": "CAAV_CHECKIN_GEN_INT_001",
+        "dependent_policies": 19,
+        "title": "Giấy tờ khi đi chuyến bay quốc tế - Quy định chung"
       },
       {
-        "page_id": "VJ_NOSHOW_PENALTY",
-        "dependent_policies": 18,
-        "title": "Quy định bỏ chuyến (No-show) và trễ giờ đổi vé của Vietjet Air"
+        "page_id": "CAAV_CHECKIN_GEN_DOM_001",
+        "dependent_policies": 12,
+        "title": "Giấy tờ tùy thân khi đi chuyến bay nội địa - Quy định chung"
       },
       {
-        "page_id": "QH_NOSHOW_PENALTY",
-        "dependent_policies": 18,
-        "title": "Quy định phí bỏ chuyến (No-show) của Bamboo Airways"
+        "page_id": "VJ_CHANGE_GEN_DOM_001",
+        "dependent_policies": 9,
+        "title": "Phụ thu thay đổi chuyến bay/ngày bay/chặng bay, đổi tên - Vietjet Air (Quốc nội)"
       }
     ]
   },
   "ota_maintenance_locality": {
     "wiki_atomic_edits_per_rule_change": 1,
-    "avg_flat_docs_impacted_caav_rule": 29.5,
-    "avg_flat_docs_impacted_carrier_aux_rule": 8.71,
-    "avg_flat_docs_impacted_all_aux_rules": 13.33,
-    "edit_reduction_factor_caav": "29.5x",
-    "edit_reduction_factor_all_aux": "13.3x",
-    "max_fanout_single_rule": 52
+    "shared_caav_hubs": 9,
+    "shared_carrier_hubs": 55,
+    "avg_flat_docs_impacted_caav_rule": 52.11,
+    "avg_flat_docs_impacted_carrier_hub": 4.69,
+    "avg_flat_docs_impacted_all_hubs": 11.36,
+    "edit_reduction_factor_caav": "52.1x",
+    "edit_reduction_factor_all_hubs": "11.4x",
+    "max_fanout_single_rule": 138
   }
 }

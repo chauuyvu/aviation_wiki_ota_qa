@@ -16,6 +16,7 @@ from __future__ import annotations
 
 from collections import Counter
 from dataclasses import dataclass, field
+from datetime import date
 from typing import Iterable, Optional
 
 import networkx as nx
@@ -23,6 +24,7 @@ import networkx as nx
 from src.schema import (
     AirlineCode,
     FareClass,
+    PolicyStatus,
     SemanticTreeNode,
     ServiceDomain,
     WikiPolicyPage,
@@ -197,6 +199,8 @@ class AviationSemanticTree:
         ref_year: int,
         include_caav: bool,
         include_auxiliary: bool,
+        ref_date: Optional[date] = None,
+        active_only: bool = False,
     ) -> list[WikiPolicyPage]:
         allowed_airlines = set(airlines)
         if include_caav and allowed_airlines:
@@ -219,8 +223,14 @@ class AviationSemanticTree:
             m = page.metadata
             if not include_auxiliary and page.is_auxiliary:
                 continue
-            if not m.temporal.contains_year(ref_year):
+            if active_only and m.status != PolicyStatus.ACTIVE:
                 continue
+            if ref_date is not None:
+                if not m.temporal.contains_date(ref_date):
+                    continue
+            else:
+                if not m.temporal.contains_year(ref_year):
+                    continue
             if services and m.service not in services:
                 continue
             if allowed_fares and m.fare_class not in allowed_fares:
@@ -235,23 +245,28 @@ class AviationSemanticTree:
         fare_classes: Optional[list[FareClass]] = None,
         ref_year: int = 2026,
         include_caav: bool = False,
-        include_auxiliary: bool = False,
+        include_auxiliary: bool = True,
+        ref_date: Optional[date] = None,
+        active_only: bool = False,
     ) -> PruneResult:
         """
         Execute deterministic Semantic Tree pruning P(T, E(q), t_ref) (Eq. 1).
 
         Controlled Hierarchical Relaxation order if empty:
-          Level 0: Exact (airline, service, fare_class, ref_year)
-          Level 1: Relax fare_class  (keep airline, service, ref_year)
-          Level 2: Relax service     (keep airline, ref_year)
-          Level 3: Temporal-only     (keep ref_year)
+          Level 0: Exact (airline, service, fare_class, temporal)
+          Level 1: Relax fare_class  (keep airline, service, temporal)
+          Level 2: Relax service     (keep airline, temporal)
+          Level 3: Temporal-only     (keep temporal)
         """
         a_list = list(airlines or [])
         s_list = list(services or [])
         f_list = list(fare_classes or [])
+        t_label = ref_date.isoformat() if ref_date else ref_year
 
         # Level 0: Exact tree constraints
-        cands = self._filter_leaves(a_list, s_list, f_list, ref_year, include_caav, include_auxiliary)
+        cands = self._filter_leaves(
+            a_list, s_list, f_list, ref_year, include_caav, include_auxiliary, ref_date, active_only
+        )
         if cands:
             return PruneResult(
                 pages=cands,
@@ -260,13 +275,15 @@ class AviationSemanticTree:
                     "airlines": [a.value for a in a_list],
                     "services": [s.value for s in s_list],
                     "fare_classes": [f.value for f in f_list],
-                    "ref_year": ref_year,
+                    "ref_time": t_label,
                 },
             )
 
         # Level 1: Relax fare_class while strictly preserving airline, service, temporal
         if f_list:
-            cands = self._filter_leaves(a_list, s_list, [], ref_year, include_caav, include_auxiliary)
+            cands = self._filter_leaves(
+                a_list, s_list, [], ref_year, include_caav, include_auxiliary, ref_date, active_only
+            )
             if cands:
                 return PruneResult(
                     pages=cands,
@@ -275,13 +292,15 @@ class AviationSemanticTree:
                         "airlines": [a.value for a in a_list],
                         "services": [s.value for s in s_list],
                         "fare_classes": [],
-                        "ref_year": ref_year,
+                        "ref_time": t_label,
                     },
                 )
 
         # Level 2: Relax service while strictly preserving airline & temporal
         if s_list and a_list:
-            cands = self._filter_leaves(a_list, [], [], ref_year, include_caav, include_auxiliary)
+            cands = self._filter_leaves(
+                a_list, [], [], ref_year, include_caav, include_auxiliary, ref_date, active_only
+            )
             if cands:
                 return PruneResult(
                     pages=cands,
@@ -290,16 +309,19 @@ class AviationSemanticTree:
                         "airlines": [a.value for a in a_list],
                         "services": [],
                         "fare_classes": [],
-                        "ref_year": ref_year,
+                        "ref_time": t_label,
                     },
                 )
 
         # Level 3: Temporal-only fallback (never violates temporal boundary)
-        cands = self._filter_leaves([], [], [], ref_year, include_caav=True, include_auxiliary=include_auxiliary)
+        cands = self._filter_leaves(
+            [], [], [], ref_year, include_caav=True, include_auxiliary=include_auxiliary,
+            ref_date=ref_date, active_only=active_only
+        )
         return PruneResult(
             pages=cands,
             fallback_level=3,
-            applied_constraints={"airlines": [], "services": [], "fare_classes": [], "ref_year": ref_year},
+            applied_constraints={"airlines": [], "services": [], "fare_classes": [], "ref_time": t_label},
         )
 
     # ------------------------------------------------------------------

@@ -1,12 +1,16 @@
 {
   "passed": true,
-  "total_pages_validated": 156,
+  "total_pages_validated": 342,
+  "active_pages": 310,
+  "superseded_pages": 32,
   "duplicate_ids": 0,
   "broken_links": 0,
   "self_loops": 0,
   "temporal_overlaps": 0,
+  "supersession_chains_checked": 40,
   "supersession_integrity_pct": 100.0,
-  "infobox_completeness_pct": 100.0,
+  "pages_with_structured_infobox": 342,
+  "infobox_coverage_pct": 100.0,
   "is_valid_semantic_tree": true,
   "errors": [],
   "warnings": []

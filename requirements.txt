@@ -8,9 +8,9 @@ streamlit>=1.30.0
 psycopg[binary]>=3.2  # scripts/chunk_to_postgres.py (lưu chunk vào PostgreSQL)
 
 # Phase 2 (Paper 2 - Semantic-Aware Hybrid RAG & Evaluation)
-# Install when running dense retrieval, BM25, and LLM/RAGAS evaluation:
-# sentence-transformers>=3.0.0
-# rank-bm25>=0.2.2
+sentence-transformers>=3.0.0
+rank-bm25>=0.2.2
+python-dotenv>=1.0.0
+# Optional LLM / RAGAS evaluation packages:
 # google-genai>=1.0.0
-# python-dotenv>=1.0.0
 # ragas>=0.2.0

@@ -1,0 +1,4 @@
+airline,pages,raw_size_kb,extracted_txt_kb,total_chars,total_words,avg_words_per_page,median_words_per_page,max_words_page,chunks_600w_100ov,chunks_512w_64ov
+sun_phuquoc_airways,98,7355.93,563.94,443368,97704,997.0,588.5,18757,222,263
+vietjet_air,48,1259.26,406.96,323517,69266,1443.0,939.0,13714,154,174
+TOTAL,146,8615.19,970.9,766885,166970,1143.6,658.5,18757,376,437

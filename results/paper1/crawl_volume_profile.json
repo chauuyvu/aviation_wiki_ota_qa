@@ -1,0 +1,61 @@
+{
+  "sources_csv": "data/raw/crawled/sources.csv",
+  "chunking_spec": {
+    "advisor_standard": {
+      "chunk_size_words": 600,
+      "overlap_words": 100
+    },
+    "literature_reference": {
+      "chunk_size_words": 512,
+      "overlap_words": 64
+    }
+  },
+  "total_pages": 146,
+  "total_raw_size_mb": 8.413,
+  "total_extracted_txt_kb": 970.9,
+  "total_chars": 766885,
+  "total_words": 166970,
+  "total_chunks_600w_100ov": 376,
+  "total_chunks_512w_64ov": 437,
+  "by_airline": [
+    {
+      "airline": "sun_phuquoc_airways",
+      "pages": 98,
+      "raw_size_kb": 7355.93,
+      "extracted_txt_kb": 563.94,
+      "total_chars": 443368,
+      "total_words": 97704,
+      "avg_words_per_page": 997.0,
+      "median_words_per_page": 588.5,
+      "max_words_page": 18757,
+      "chunks_600w_100ov": 222,
+      "chunks_512w_64ov": 263
+    },
+    {
+      "airline": "vietjet_air",
+      "pages": 48,
+      "raw_size_kb": 1259.26,
+      "extracted_txt_kb": 406.96,
+      "total_chars": 323517,
+      "total_words": 69266,
+      "avg_words_per_page": 1443.0,
+      "median_words_per_page": 939.0,
+      "max_words_page": 13714,
+      "chunks_600w_100ov": 154,
+      "chunks_512w_64ov": 174
+    },
+    {
+      "airline": "TOTAL",
+      "pages": 146,
+      "raw_size_kb": 8615.19,
+      "extracted_txt_kb": 970.9,
+      "total_chars": 766885,
+      "total_words": 166970,
+      "avg_words_per_page": 1143.6,
+      "median_words_per_page": 658.5,
+      "max_words_page": 18757,
+      "chunks_600w_100ov": 376,
+      "chunks_512w_64ov": 437
+    }
+  ]
+}

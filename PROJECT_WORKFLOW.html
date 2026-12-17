@@ -442,8 +442,8 @@
 
     <div class="checkpoint-banner">
       <div>
-        <strong>CHECKPOINT HIỆN TẠI: Đang dừng trước Bước 2A-Real (Huy phụ trách thu thập FULL dữ liệu thật — CHƯA LÀM)</strong>
-        <small>Kiến trúc C1–C4 &amp; code lõi Paper 1 đã xong bản mẫu. Bước kế tiếp: <strong>Lưu Gia Huy (@huy1108-h)</strong> thu thập đầy đủ dữ liệu thật của cả Vietjet Air &amp; Sun PhuQuoc Airways (+ CAAV) vào <code>data/raw/</code>; song song đó <strong>Vũ Châu Uy (@chauuyvu)</strong> chuẩn bị pipeline nạp &amp; RAG.</small>
+        <strong>CHECKPOINT HIỆN TẠI: ĐÃ XONG Giai đoạn B (Full Semantic-Aware Hybrid RAG: E5-small + BM25 + Hybrid NLU + 1-Hop KG + Grounded LLM) → ĐANG TỚI: Giai đoạn C (Thực nghiệm 4 Tier &amp; RAGAS)</strong>
+        <small>Toàn bộ 5 module C3 (<code>embeddings.py</code>, <code>nlu.py</code>, <code>kg_expander.py</code>, <code>retriever.py</code>, <code>generator.py</code>, <code>pipeline.py</code>) đã kiểm thử chạy mượt (~7.5ms/query, 0% Cross-Airline/Superseded Err trên 100 FAQ thật). Bước kế tiếp: dựng benchmark đủ 4 Tier &amp; chạy thực nghiệm đầy đủ C4.</small>
       </div>
       <button class="btn btn-primary" onclick="toggleAllKnowledge()">Hiện / Ẩn toàn bộ Kiến thức hướng dẫn</button>
     </div>
@@ -545,7 +545,7 @@
   <div class="toast" id="toast">Đã lưu thay đổi!</div>
 
   <script>
-    const STORAGE_KEY = "aviation_wiki_ota_workflow_v2";
+    const STORAGE_KEY = "aviation_wiki_ota_workflow_v5";
 
     const DEFAULT_DATA = [
       {
@@ -614,9 +614,9 @@
       {
         id: "p2_real",
         title: "Giai đoạn 2A (DỮ LIỆU THẬT) — Huy thu thập FULL dữ liệu Vietjet Air & Sun PhuQuoc Airways",
-        subtitle: "ĐANG DỪNG TẠI BƯỚC NÀY (CHƯA LÀM) — Lưu Gia Huy (@huy1108-h) phụ trách thu thập trọn bộ dữ liệu thật vào data/raw/ theo các file template có sẵn.",
-        statusType: "now",
-        badgeText: "ĐANG TỚI · HUY PHỤ TRÁCH",
+        subtitle: "ĐÃ HOÀN THÀNH (2026-12-16) — Đã merge nhánh origin/huy/data-2a vào main (0 conflict): 146 trang crawl, 332 policy records, 10 CAAV, 100 FAQ thật & 376 chunks PostgreSQL.",
+        statusType: "done",
+        badgeText: "ĐÃ XONG (HUY)",
         tasks: [
           {
             id: "t2r_1",
@@ -625,7 +625,7 @@
             title: "Thu thập Crawled Airline Info của Vietjet Air (vietjetair.com)",
             desc: "Tải/lưu các trang chính sách chính thức (Điều kiện vé Eco/Deluxe/SkyBoss/SkyBoss Business, Hành lý, Biểu phí, Check-in, Điều lệ vận chuyển) vào data/raw/crawled/vietjet/ và ghi log vào data/raw/crawled/sources.csv.",
             knowledge: "Kiến thức & cách làm: Dùng Python (requests/BeautifulSoup hoặc Playwright) nếu trang không chặn, hoặc lưu trực tiếp HTML/Markdown/PDF từ trình duyệt (hoàn toàn hợp lệ cho nghiên cứu). Bắt buộc ghi rõ source_url và captured_date vào sources.csv.",
-            note: ""
+            note: "Xong 2026-12-15: 48 tài liệu (HTML/JSON + TXT) — scripts/crawl_airline_pages.py."
           },
           {
             id: "t2r_2",
@@ -634,7 +634,7 @@
             title: "Thu thập Crawled Airline Info của Sun PhuQuoc Airways (sunphuquocairways.com)",
             desc: "Tải/lưu các trang chính sách chính thức (Economy Lite/Classic/Flex/Plus/Business, Hành lý xách tay 7/14kg, Ký gửi 23kg/2x23kg, Trẻ sơ sinh theo tuyến, Phí quá cân/quá khổ, Điều lệ) vào data/raw/crawled/sun_phuquoc/ và ghi sources.csv.",
             knowledge: "Kiến thức & cách làm: Lưu nguyên bản trang chính sách (HTML/MD/PDF) để sau đó chạy volume_profiler.py đo chính xác số trang, số từ/token, số chunk thay cho dòng 'volume to be measured'.",
-            note: ""
+            note: "Xong 2026-12-15: 98 tài liệu (tổng 146 trang crawl, kèm crawled_airline_info.xlsx)."
           },
           {
             id: "t2r_3",
@@ -643,7 +643,7 @@
             title: "Chuẩn hóa ~150 Policy Records thật của Vietjet Air",
             desc: "Tách các điều khoản từ tài liệu chính thức thành file data/raw/policies/policies_vietjet.csv theo đúng cột trong policies_template.csv (4 hạng vé x 2 nhóm chặng <7h & >=7h x đầy đủ nghiệp vụ).",
             knowledge: "Kiến thức & cách làm: Mỗi dòng là 1 chính sách nguyên tử (atomic rule) có đủ các trường Infobox số học (weight_limit_kg, fee_vnd, dimensions_cm, refundable, changeable, deadline_min) và valid_from/valid_to.",
-            note: ""
+            note: "Xong 2026-12-15: 147 records thật — scripts/build_policy_records.py."
           },
           {
             id: "t2r_4",
@@ -652,7 +652,7 @@
             title: "Chuẩn hóa ~150 Policy Records thật của Sun PhuQuoc Airways",
             desc: "Tách các điều khoản từ tài liệu chính thức thành file data/raw/policies/policies_sunphuquoc.csv theo đúng cột trong policies_template.csv (5 hạng vé x nhóm tuyến Nội địa/Đông Nam Á/Quốc tế) để gộp đủ 300 policy records.",
             knowledge: "Kiến thức & cách làm: Dùng đúng file mẫu data/raw/policies/policies_template.csv (lưu UTF-8). Giữ nhất quán ngôn ngữ tiếng Việt kèm thuật ngữ hạng vé chuẩn.",
-            note: ""
+            note: "Xong 2026-12-15: 185 records thật (tổng 2 hãng = 332 records > 300, kèm policies_records.xlsx)."
           },
           {
             id: "t2r_5",
@@ -661,7 +661,7 @@
             title: "Thu thập FULL 100 câu hỏi–đáp FAQ thật (50 Vietjet + 50 Sun PhuQuoc)",
             desc: "Lấy trực tiếp từ mục FAQ trên vietjetair.com (faq_vietjet.csv) và sunphuquocairways.com (faq_sunphuquoc.csv) theo đúng cột trong faq_template.csv, giữ nguyên source_url.",
             knowledge: "Kiến thức & quy tắc chống thiên vị (Anti-Data-Leakage): Tuyệt đối giữ cách hỏi tự nhiên thật của người dùng/FAQ, không sửa câu hỏi theo từ điển đồng nghĩa trong code để kết quả đánh giá RAG khách quan.",
-            note: ""
+            note: "Xong 2026-12-16: 50 FAQ Vietjet + 50 FAQ Sun PhuQuoc nguyên văn từ trang chính thức — scripts/build_faq.py."
           },
           {
             id: "t2r_6",
@@ -670,97 +670,106 @@
             title: "Bổ sung 8–10 quy định chung CAAV làm nút liên kết KG dùng chung",
             desc: "Chuẩn hóa các quy định chung của Cục Hàng không VN (chất lỏng 100ml, pin lithium, CCCD/VNeID mức 2, đóng cửa khởi hành 15 phút, chậm chuyến >5h hoàn vé) vào data/raw/policies/caav_general.csv.",
             knowledge: "Kiến thức nền: Các quy định CAAV tạo ra các liên kết 1-hop KG (has_exception, requires, governed_by) giúp chứng minh lợi ích giảm chi phí bảo trì OTA và trả lời câu hỏi multi-hop.",
-            note: ""
+            note: "Xong 2026-12-16: 10 quy định chung CAAV (cập nhật TT 14/2026/TT-BCA & TT 48/2026/TT-BXD)."
+          },
+          {
+            id: "t2r_7",
+            done: true,
+            owner: "Huy",
+            title: "Cắt 146 trang crawl thành 376 chunks & lưu PostgreSQL",
+            desc: "Viết scripts/chunk_to_postgres.py cắt 146 tài liệu crawl (600 từ, chồng 100 từ) thành 376 chunks lưu vào PostgreSQL + bổ sung .env.example.",
+            knowledge: "Công cụ: psycopg v3, PostgreSQL 18, file .env cục bộ theo mẫu .env.example.",
+            note: "Xong 2026-12-16 (commit b78a7a0)."
           }
         ]
       },
       {
         id: "p_a",
         title: "Giai đoạn A — Ingestion Pipeline, Đo Volume Crawl & Chạy lại Paper 1 trên Dữ liệu Thật",
-        subtitle: "Biến dữ liệu trong data/raw/ thành Aviation Wiki KB chuẩn & đo chính xác toàn bộ thống kê dữ liệu cho báo cáo.",
-        statusType: "todo",
-        badgeText: "CHƯA LÀM",
+        subtitle: "ĐÃ HOÀN THÀNH (2026-12-17) — Đã đo volume 146 trang (166.970 từ, 376 chunks), nạp 342 trang Wiki thật (442 nút Tree, 727 cạnh KG, 0 lỗi) & chạy đánh giá trên 100 FAQ thật.",
+        statusType: "done",
+        badgeText: "ĐÃ XONG",
         tasks: [
           {
             id: "ta_1",
-            done: false,
+            done: true,
             owner: "Cả nhóm",
             title: "Viết src/ingest/volume_profiler.py đo chính xác Volume dữ liệu Crawl",
-            desc: "Tự động đọc HTML/MD/TXT/PDF trong data/raw/crawled/, tính số file, dung lượng, số ký tự, số từ/token và số chunk (chunk_size=512) tách riêng cho Vietjet Air và Sun PhuQuoc Airways.",
-            knowledge: "Kiến thức & thư viện: BeautifulSoup4 / pypdf / tiktoken hoặc đếm từ tiếng Việt. Xuất bảng CSV/JSON để điền trực tiếp vào Section IV-A bài báo.",
-            note: ""
+            desc: "Tự động đọc 146 trang trong data/raw/crawled/, đo dung lượng raw 8.41 MB, 970.9 KB text, 766.885 ký tự, 166.970 từ, 376 chunks (600w/100ov) & 437 chunks (512w/64ov).",
+            knowledge: "Kiến thức & thư viện: Đồng bộ 100% quy tắc chunk 600 từ chồng 100 từ của GVHD; xuất results/paper1/crawl_volume_profile.json & crawl_volume_by_airline.csv.",
+            note: "Xong 2026-12-17: SPA 98 trang (97.704 từ, 222 chunks) + VJ 48 trang (69.266 từ, 154 chunks) = 146 trang, 376 chunks."
           },
           {
             id: "ta_2",
-            done: false,
+            done: true,
             owner: "Cả nhóm",
             title: "Cập nhật Schema hạng vé thật & viết src/ingest/build_real_wiki_kb.py",
-            desc: "Cập nhật FareClass cho đúng Vietjet (eco, deluxe, skyboss, skyboss_business) và Sun PhuQuoc (economy_lite, classic, flex, plus, business), gộp 300 policy records + CAAV thành Wiki KB thật.",
-            knowledge: "Kiến thức nền: Mapping dữ liệu dạng bảng CSV sang đối tượng Pydantic WikiPolicyPage, tự động tạo liên kết KG (related_fee, has_exception, supersedes).",
-            note: ""
+            desc: "Cập nhật đủ 13 hạng vé thật & 29 route_scope trong src/schema.py + src/taxonomy.py; gộp policies_332_plus_caav.csv, faq_100.csv và sinh data/wiki_pages/aviation_wiki_kb_real.json (342 trang).",
+            knowledge: "Kiến thức nền: Hỗ trợ TemporalWindow mở (None), cắt tỉa chính xác theo ngày (ref_date) & status active, tự động sinh 40 chuỗi SUPERSEDES và liên kết CAAV.",
+            note: "Xong 2026-12-17: 342 trang Wiki thật (310 active, 32 superseded), 0 lỗi Pydantic."
           },
           {
             id: "ta_3",
-            done: false,
+            done: true,
             owner: "Cả nhóm",
             title: "Chạy lại experiments/run_paper1_kb_eval.py trên dữ liệu thật 2 hãng",
-            desc: "Kiểm định 0 lỗi nhất quán trên toàn bộ 300+ trang Wiki thật, xuất bảng thống kê Tree/KG/Maintenance Locality/Resolution mới vào results/paper1/.",
-            knowledge: "Mục tiêu kiểm chứng: passed=true, broken_links=0, temporal_overlaps=0, infobox_completeness=100%.",
-            note: ""
+            desc: "Kiểm định 0 lỗi nhất quán trên 342 trang Wiki thật (442 nút Tree, 727 cạnh KG, giảm 52.1x công sức sửa quy định CAAV) & đánh giá trên 100 FAQ nguyên văn.",
+            knowledge: "Kết quả nổi bật trên 100 FAQ thật: C1+C2 giảm Cross-Airline Err từ 41.0% → 0.0%, tăng MRR từ 0.2592 → 0.3278 (và chứng minh cần Dense Embedding ở Giai đoạn B).",
+            note: "Xong 2026-12-17: Kết quả lưu đầy đủ trong results/paper1/."
           }
         ]
       },
       {
         id: "p_b",
         title: "Giai đoạn B — Xây dựng Hệ thống Semantic-Aware Hybrid RAG (Paper 2 — C3)",
-        subtitle: "Nâng cấp từ retrieval mô phỏng lên pipeline RAG hoàn chỉnh có Multilingual Dense Embedding, BM25, 1-Hop KG và LLM thật.",
-        statusType: "todo",
-        badgeText: "CHƯA LÀM",
+        subtitle: "ĐÃ HOÀN THÀNH (2026-12-17) — Đã cài đặt và kiểm thử đủ 6 cấu hình Retrieval + Grounded LLM với intfloat/multilingual-e5-small + BM25Okapi trên 342 trang Wiki thật.",
+        statusType: "done",
+        badgeText: "ĐÃ XONG",
         tasks: [
           {
             id: "tb_1",
-            done: false,
+            done: true,
             owner: "Uy",
             title: "Cài đặt src/embeddings.py (Multilingual Dense Embedding + BM25 + VectorStore)",
-            desc: "Cài sentence-transformers (intfloat/multilingual-e5-small chạy tốt trên CPU) hoặc Gemini Embedding + rank-bm25, hỗ trợ lưu FAISS/NumPy (và tùy chọn PostgreSQL pgvector).",
-            knowledge: "Kiến thức & thư viện: Dense bi-encoder đa ngôn ngữ (prefix 'query:' và 'passage:' cho E5), BM25Okapi, chuẩn hóa min-max điểm lai Score(q,v) = alpha*Dense + (1-alpha)*BM25 (Eq. 2).",
-            note: ""
+            desc: "Đã cài sentence-transformers (intfloat/multilingual-e5-small, cache đĩa .cache/) + rank-bm25 (BM25Okapi) với chuẩn hóa đồng thang điểm Dense + BM25 (Eq. 2).",
+            knowledge: "Kiến thức & thư viện: Dense bi-encoder đa ngôn ngữ (prefix 'query:' và 'passage:' cho E5), BM25Okapi, chuẩn hóa min-max cả 2 vế để BM25 không lấn át dải cosine hẹp của E5.",
+            note: "Xong 2026-12-17: MRR trên 100 FAQ thật tăng mạnh từ 0.272 (BM25) → 0.401 (Hybrid E5+BM25)."
           },
           {
             id: "tb_2",
-            done: false,
+            done: true,
             owner: "Huy",
             title: "Cài đặt src/nlu.py (Hybrid NLU đa hãng, thời gian & câu so sánh)",
-            desc: "Trích xuất cấu trúc E(q): target_airlines (phân biệt hãng cần hỏi với hãng đối thủ nhắc trước), services, fare_classes, route_scope, ref_year, intent.",
-            knowledge: "Kiến thức nền: Kết hợp Wiki Redirect Normalization với LLM Structured JSON Output (hoặc bộ phân loại nhẹ) để xử lý câu nói đời thường ('vé rẻ nhất') và câu so sánh chéo Vietjet vs Sun PhuQuoc.",
-            note: ""
+            desc: "Trích xuất E(q): phân biệt hãng mục tiêu với hãng đối thủ trong câu bẫy ('So với Vietjet, Sun PhuQuoc...'), hỗ trợ so sánh 2 hãng song song, suy luận hạng vé đời thường ('vé rẻ nhất') và ngày/tháng/năm (vd. 'tháng 8/2025').",
+            knowledge: "Kiến thức nền: Wiki Redirect Longest-Match + phân tích mệnh đề tương phản + trích xuất ngày/tháng chính xác cho Tree Pruning.",
+            note: "Xong 2026-12-17: Pass 4/4 smoke test (Comparative Trap, Side-by-Side, Colloquial+KG, Temporal 08/2025)."
           },
           {
             id: "tb_3",
-            done: false,
+            done: true,
             owner: "Uy",
             title: "Cài đặt src/kg_expander.py & src/retriever.py (Bounded 1-Hop KG + 6 cấu hình)",
-            desc: "Cài đặt Eq. (3) mở rộng tối đa m=2 nút láng giềng 1-hop có lọc ngưỡng tau_kg và thời gian; cài đầy đủ 6 hệ thống retrieval (B2 BM25, B3 Dense Flat, B4 Hybrid Flat, A1 Wiki Flat, A2 Tree+Wiki, Proposed).",
-            knowledge: "Kiến thức nền: Ablation design công bằng — tất cả hệ thống phải dùng chung 1 embedding model và cùng bộ dữ liệu.",
-            note: ""
+            desc: "Cài Eq. (3) mở rộng tối đa m=2 nút láng giềng 1-hop có khóa phạm vi hãng (không rò rỉ hãng đối thủ qua nút CAAV) & ngưỡng tau_kg=0.87; cài đủ 6 hệ thống B2, B3, B4, A1, A2, Proposed.",
+            knowledge: "Kiến thức nền: Ablation công bằng dùng chung 1 encoder E5-small và 1 BM25Okapi; kiểm thử qua scripts/verify_stage_b.py.",
+            note: "Xong 2026-12-17: 0.0% Cross-Airline Err, 0.0% Superseded Err, latency ~7.5ms/query."
           },
           {
             id: "tb_4",
-            done: false,
+            done: true,
             owner: "Huy",
             title: "Cài đặt src/generator.py & src/pipeline.py (Grounded LLM + Citation + Abstention)",
-            desc: "Tích hợp LLMClient (Gemini API qua file .env hoặc Ollama Qwen2.5 local), truyền prompt có Infobox + Tree Path + KG Context, bắt buộc trích dẫn [page_id] và từ chối trả lời khi thiếu căn cứ.",
-            knowledge: "Kiến thức nền: Grounded prompting, temperature=0.0 để tái lập kết quả thực nghiệm, kiểm tra citation faithfulness.",
-            note: ""
+            desc: "Hỗ trợ đa backend qua .env (Gemini API, Ollama/OpenAI, và Extractive Grounded Fallback chạy offline); trích dẫn [PAGE_ID], đối chiếu Infobox và cơ chế abstention khi thiếu căn cứ.",
+            knowledge: "Kiến thức nền: Grounded prompting, temperature=0.0, cập nhật sẵn .env.example cho GEMINI_API_KEY & OLLAMA_BASE_URL.",
+            note: "Xong 2026-12-17: Pipeline end-to-end SemanticAwareRAGPipeline sẵn sàng cho Giai đoạn C."
           }
         ]
       },
       {
         id: "p_c",
         title: "Giai đoạn C — Thực nghiệm Nghiêm túc & Đánh giá C4 (Lấy số liệu thật cho Báo cáo)",
-        subtitle: "Đo đủ 3 tầng NLU → Retrieval → End-to-End QA (RAGAS + Fact Accuracy) kèm kiểm định thống kê.",
-        statusType: "todo",
-        badgeText: "CHƯA LÀM",
+        subtitle: "ĐANG TỚI BƯỚC NÀY — Đo đủ 3 tầng NLU → Retrieval → End-to-End QA (RAGAS + Fact Accuracy) trên bộ Benchmark 4 Tier kèm kiểm định thống kê.",
+        statusType: "now",
+        badgeText: "ĐANG TỚI · BƯỚC TIẾP THEO",
         tasks: [
           {
             id: "tc_1",

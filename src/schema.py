@@ -39,8 +39,22 @@ class ServiceDomain(str, Enum):
 
 
 class FareClass(str, Enum):
-    ECONOMY_SAVER = "economy_saver"
+    # Vietjet Air real fare tiers
+    ECO = "eco"
+    DELUXE = "deluxe"
+    SKYBOSS = "skyboss"
+    SKYBOSS_BUSINESS = "skyboss_business"
+    # Sun PhuQuoc Airways real fare tiers
+    ECONOMY_LITE = "economy_lite"
+    ECONOMY_CLASSIC = "economy_classic"
     ECONOMY_FLEX = "economy_flex"
+    ECONOMY_PLUS = "economy_plus"
+    PREMIUM_ECONOMY_FLEX = "premium_economy_flex"
+    PREMIUM_ECONOMY_PLUS = "premium_economy_plus"
+    BUSINESS_PRIME = "business_prime"
+    BUSINESS_ELITE = "business_elite"
+    # Generic / legacy / shared across fare tiers
+    ECONOMY_SAVER = "economy_saver"
     BUSINESS = "business"
     GENERAL = "general"
 
@@ -86,27 +100,37 @@ class QueryTier(str, Enum):
 # C1: AVIATION SEMANTIC TREE MODEL
 # ==============================================================================
 class TemporalWindow(BaseModel):
-    """Policy effective validity window [valid_from, valid_to]."""
+    """Policy effective validity window [valid_from, valid_to] (None = open-ended)."""
 
-    valid_from: date
-    valid_to: date
+    valid_from: Optional[date] = None
+    valid_to: Optional[date] = None
 
     @model_validator(mode="after")
     def _validate_order(self) -> "TemporalWindow":
-        if self.valid_from > self.valid_to:
+        if self.valid_from is not None and self.valid_to is not None and self.valid_from > self.valid_to:
             raise ValueError(
                 f"valid_from ({self.valid_from}) must be <= valid_to ({self.valid_to})"
             )
         return self
 
     def contains_year(self, year: int) -> bool:
-        return self.valid_from.year <= year <= self.valid_to.year
+        lo_ok = self.valid_from is None or self.valid_from.year <= year
+        hi_ok = self.valid_to is None or year <= self.valid_to.year
+        return lo_ok and hi_ok
 
     def contains_date(self, ref_date: date) -> bool:
-        return self.valid_from <= ref_date <= self.valid_to
+        lo_ok = self.valid_from is None or self.valid_from <= ref_date
+        hi_ok = self.valid_to is None or ref_date <= self.valid_to
+        return lo_ok and hi_ok
 
     def format_period(self) -> str:
-        return f"{self.valid_from.year}-{self.valid_to.year}"
+        if self.valid_from and self.valid_to:
+            return f"{self.valid_from.isoformat()}..{self.valid_to.isoformat()}"
+        if self.valid_from:
+            return f"từ {self.valid_from.isoformat()}"
+        if self.valid_to:
+            return f"đến {self.valid_to.isoformat()}"
+        return "hiện hành"
 
 
 class TreeMetadata(BaseModel):
@@ -115,9 +139,18 @@ class TreeMetadata(BaseModel):
     airline: AirlineCode
     service: ServiceDomain
     fare_class: FareClass = FareClass.GENERAL
-    route_scope: RouteScope = RouteScope.DOMESTIC
-    temporal: TemporalWindow
+    route_scope: str = "all"
+    temporal: TemporalWindow = Field(default_factory=TemporalWindow)
     status: PolicyStatus = PolicyStatus.ACTIVE
+
+    @property
+    def route_group(self) -> RouteScope:
+        rs = self.route_scope.lower()
+        if rs.startswith("domestic"):
+            return RouteScope.DOMESTIC
+        if rs.startswith("international"):
+            return RouteScope.INTERNATIONAL
+        return RouteScope.ALL
 
 
 class SemanticTreeNode(BaseModel):
@@ -183,6 +216,7 @@ class WikiPolicyPage(BaseModel):
     summary: str
     body: str
     source_ref: str = "Official Carrier Policy Schedule"
+    captured_date: Optional[str] = None
 
     def to_flat_text(self) -> str:
         """Plain document representation used by flat RAG baselines (B2, B3, B4)."""
@@ -190,24 +224,23 @@ class WikiPolicyPage(BaseModel):
 
     def to_contextual_text(self) -> str:
         """
-        Contextualized node text c_v = Serialize(Path(v), title, Infobox, Synonyms, body)
-        used for Wiki-enriched and Semantic-aware dense + BM25 indexing.
+        Contextualized node text c_v = Serialize(title, summary, body, Infobox, Path)
+        leading with clean natural language for dense encoders while preserving
+        structured Infobox attributes and taxonomic scope.
         """
         infobox_str = ", ".join(
             f"{k}: {v}" for k, v in self.infobox.to_compact_dict().items()
         )
-        syn_str = ", ".join(self.synonyms)
         parts = [
-            f"Đường dẫn: {self.tree_path}",
-            f"Tiêu đề: {self.title}",
-            f"Hiệu lực: {self.metadata.temporal.format_period()} ({self.metadata.status.value})",
+            f"{self.title}.",
+            self.summary,
+            self.body,
+            f"Hiệu lực: {self.metadata.temporal.format_period()} ({self.metadata.status.value}).",
+            f"Phân loại: {self.tree_path}.",
         ]
         if infobox_str:
-            parts.append(f"Thuộc tính: {infobox_str}")
-        if syn_str:
-            parts.append(f"Từ đồng nghĩa: {syn_str}")
-        parts.append(f"Nội dung: {self.body}")
-        return " | ".join(parts)
+            parts.append(f"Thông số: {infobox_str}.")
+        return " ".join(p for p in parts if p)
 
     def to_prompt_block(self, relation_note: Optional[str] = None) -> str:
         """Structured grounding block injected into the LLM context window."""
@@ -219,12 +252,13 @@ class WikiPolicyPage(BaseModel):
         )
         lines = [
             header,
-            f"- Đường dẫn cây: {self.tree_path}",
-            f"- Hiệu lực: {self.metadata.temporal.valid_from} đến {self.metadata.temporal.valid_to} ({self.metadata.status.value})",
+            f"- Đường dẫn cây: {self.tree_path} | Tuyến: {self.metadata.route_scope}",
+            f"- Hiệu lực: {self.metadata.temporal.format_period()} ({self.metadata.status.value})",
         ]
         if infobox_str:
             lines.append(f"- Thông số chuẩn (Infobox): {infobox_str}")
         lines.append(f"- Quy định chi tiết: {self.body}")
+        lines.append(f"- Nguồn: {self.source_ref}")
         return "\n".join(lines)
 
 

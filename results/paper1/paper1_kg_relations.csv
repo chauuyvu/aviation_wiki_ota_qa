@@ -1,7 +1,7 @@
 Relation Type,Edge Count
-governed_by,60
-has_exception,124
-related_fee,120
-requires,100
-see_also,76
-supersedes,60
+governed_by,152
+has_exception,192
+related_fee,182
+requires,36
+see_also,125
+supersedes,40

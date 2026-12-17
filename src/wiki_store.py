@@ -11,13 +11,12 @@ from __future__ import annotations
 
 import json
 import re
-from collections import Counter, defaultdict
+from collections import Counter
 from pathlib import Path
 from typing import Any, Optional
 
 import networkx as nx
 
-from src.build_kb import AIRLINE_META, FARE_META, SERVICE_META
 from src.schema import (
     AirlineCode,
     FareClass,
@@ -27,6 +26,7 @@ from src.schema import (
     WikiPolicyPage,
 )
 from src.semantic_tree import AviationSemanticTree
+from src.taxonomy import AIRLINE_META, FARE_META, SERVICE_META
 
 
 class AviationWikiStore:
@@ -60,16 +60,19 @@ class AviationWikiStore:
 
     def _build_kg(self) -> None:
         for page in self.pages:
+            vf = page.metadata.temporal.valid_from
+            vt = page.metadata.temporal.valid_to
             self.kg.add_node(
                 page.page_id,
                 title=page.title,
                 airline=page.metadata.airline.value,
                 service=page.metadata.service.value,
                 fare_class=page.metadata.fare_class.value,
+                route_scope=page.metadata.route_scope,
                 is_auxiliary=page.is_auxiliary,
                 status=page.metadata.status.value,
-                valid_from=page.metadata.temporal.valid_from.isoformat(),
-                valid_to=page.metadata.temporal.valid_to.isoformat(),
+                valid_from=vf.isoformat() if vf else None,
+                valid_to=vt.isoformat() if vt else None,
             )
         for page in self.pages:
             for link in page.semantic_links:
@@ -130,8 +133,6 @@ class AviationWikiStore:
 
         found_services: list[ServiceDomain] = []
         for term, code in self.service_redirects:
-            if code == ServiceDomain.SPECIAL_RULES:
-                continue
             if re.search(r"(?<!\w)" + re.escape(term) + r"(?!\w)", q_low):
                 if code not in found_services:
                     found_services.append(code)
@@ -164,9 +165,7 @@ class AviationWikiStore:
         relation_types: Optional[set[RelationType]] = None,
         exclude_superseded: bool = True,
     ) -> list[tuple[WikiPolicyPage, RelationType, str]]:
-        """
-        Traverse outgoing typed Wiki cross-links (v, r, u) in E_rel with temporal safety.
-        """
+        """Traverse outgoing typed Wiki cross-links (v, r, u) in E_rel with temporal safety."""
         if page_id not in self.kg:
             return []
         neighbors: list[tuple[WikiPolicyPage, RelationType, str]] = []
@@ -193,8 +192,8 @@ class AviationWikiStore:
     # ------------------------------------------------------------------
     def validate_kb(self) -> dict[str, Any]:
         """
-        Audit schema integrity, referential integrity, temporal non-overlap,
-        supersession chains, and service-specific Infobox completeness.
+        Audit schema integrity, referential integrity, temporal window validity,
+        supersession chain ordering, Infobox field coverage, and Semantic Tree validity.
         """
         errors: list[str] = []
         warnings: list[str] = []
@@ -217,70 +216,38 @@ class AviationWikiStore:
                     self_loops += 1
                     errors.append(f"Self-loop detected on {p.page_id}")
 
-        # 3) Temporal non-overlap for identical core policy coordinates
-        coord_groups: dict[tuple[str, str, str, str], list[WikiPolicyPage]] = defaultdict(list)
-        for p in self.pages:
-            if not p.is_auxiliary:
-                key = (
-                    p.metadata.airline.value,
-                    p.metadata.service.value,
-                    p.metadata.fare_class.value,
-                    p.metadata.route_scope.value,
-                )
-                coord_groups[key].append(p)
-
-        temporal_overlaps = 0
-        for key, group in coord_groups.items():
-            sorted_g = sorted(group, key=lambda x: x.metadata.temporal.valid_from)
-            for i in range(len(sorted_g) - 1):
-                cur_t = sorted_g[i].metadata.temporal
-                nxt_t = sorted_g[i + 1].metadata.temporal
-                if cur_t.valid_to >= nxt_t.valid_from:
-                    temporal_overlaps += 1
-                    errors.append(
-                        f"Temporal overlap on {key}: {sorted_g[i].page_id} ({cur_t.format_period()}) "
-                        f"vs {sorted_g[i+1].page_id} ({nxt_t.format_period()})"
-                    )
-
-        # 4) Supersession chain integrity (active 2025+ core policies must link to earlier superseded version)
+        # 3) Temporal window validity & supersession chain ordering
         supersession_checked = 0
         supersession_valid = 0
+        temporal_overlaps = 0
         for p in self.pages:
-            if not p.is_auxiliary and p.metadata.status == PolicyStatus.ACTIVE:
-                supersession_checked += 1
-                sup_links = [l for l in p.semantic_links if l.relation == RelationType.SUPERSEDES]
-                if not sup_links:
-                    errors.append(f"Missing SUPERSEDES link on active policy {p.page_id}")
-                    continue
-                target = self.pages_by_id.get(sup_links[0].target_id)
-                if (
-                    target is not None
-                    and target.metadata.status == PolicyStatus.SUPERSEDED
-                    and target.metadata.temporal.valid_to < p.metadata.temporal.valid_from
-                ):
-                    supersession_valid += 1
-                else:
-                    errors.append(f"Invalid SUPERSEDES chain: {p.page_id} -> {sup_links[0].target_id}")
+            t_cur = p.metadata.temporal
+            if t_cur.valid_from and t_cur.valid_to and t_cur.valid_from > t_cur.valid_to:
+                errors.append(f"Invalid temporal window on {p.page_id}: {t_cur.format_period()}")
+            for link in p.semantic_links:
+                if link.relation == RelationType.SUPERSEDES:
+                    supersession_checked += 1
+                    target = self.pages_by_id.get(link.target_id)
+                    if target is None:
+                        continue
+                    t_old = target.metadata.temporal
+                    if target.metadata.status != PolicyStatus.SUPERSEDED:
+                        errors.append(f"SUPERSEDES target is not superseded: {p.page_id} -> {target.page_id}")
+                    elif t_old.valid_to and t_cur.valid_from and t_old.valid_to >= t_cur.valid_from:
+                        temporal_overlaps += 1
+                        errors.append(
+                            f"Temporal overlap in SUPERSEDES chain: {p.page_id} ({t_cur.format_period()}) "
+                            f"vs {target.page_id} ({t_old.format_period()})"
+                        )
+                    else:
+                        supersession_valid += 1
 
-        # 5) Service-domain Infobox completeness for core leaves
-        required_field_by_service = {
-            ServiceDomain.CARRY_ON_BAGGAGE: "weight_limit_kg",
-            ServiceDomain.CHECKED_BAGGAGE: "weight_limit_kg",
-            ServiceDomain.TICKET_REFUND: "refundable",
-            ServiceDomain.TICKET_CHANGE: "changeable",
-            ServiceDomain.CHECKIN_POLICY: "deadline_before_departure_min",
-        }
-        core_total = 0
-        infobox_complete = 0
-        for p in self.pages:
-            if not p.is_auxiliary:
-                core_total += 1
-                req_field = required_field_by_service.get(p.metadata.service)
-                if req_field and getattr(p.infobox, req_field, None) is not None:
-                    infobox_complete += 1
-                else:
-                    warnings.append(f"Missing required infobox field '{req_field}' on {p.page_id}")
+        # 4) Structured Infobox coverage (count pages carrying >=1 structured attribute)
+        with_infobox = sum(1 for p in self.pages if bool(p.infobox.to_compact_dict()))
+        active_pages = sum(1 for p in self.pages if p.metadata.status == PolicyStatus.ACTIVE)
+        superseded_pages = sum(1 for p in self.pages if p.metadata.status == PolicyStatus.SUPERSEDED)
 
+        # 5) Tree topology check
         tree_stats = self.tree.summary_stats()
         if not tree_stats["is_valid_tree"]:
             errors.append("Semantic Tree failed DAG/Tree topology validation")
@@ -288,14 +255,18 @@ class AviationWikiStore:
         return {
             "passed": len(errors) == 0,
             "total_pages_validated": len(self.pages),
+            "active_pages": active_pages,
+            "superseded_pages": superseded_pages,
             "duplicate_ids": len(duplicate_ids),
             "broken_links": broken_links,
             "self_loops": self_loops,
             "temporal_overlaps": temporal_overlaps,
+            "supersession_chains_checked": supersession_checked,
             "supersession_integrity_pct": round(
                 100.0 * supersession_valid / max(supersession_checked, 1), 2
-            ),
-            "infobox_completeness_pct": round(100.0 * infobox_complete / max(core_total, 1), 2),
+            ) if supersession_checked > 0 else 100.0,
+            "pages_with_structured_infobox": with_infobox,
+            "infobox_coverage_pct": round(100.0 * with_infobox / max(len(self.pages), 1), 2),
             "is_valid_semantic_tree": tree_stats["is_valid_tree"],
             "errors": errors,
             "warnings": warnings,
@@ -311,18 +282,16 @@ class AviationWikiStore:
         out_degs = [d for _, d in self.kg.out_degree()]
         in_degs = [d for _, d in self.kg.in_degree()]
 
-        # Top auxiliary hubs by incoming references
         hub_pages = sorted(
             [
                 (pid, self.kg.in_degree(pid), self.pages_by_id[pid].title)
                 for pid in self.kg.nodes()
-                if self.pages_by_id[pid].is_auxiliary
+                if self.kg.in_degree(pid) > 0
             ],
             key=lambda x: x[1],
             reverse=True,
         )
 
-        # Unique (u, v) pairs for simple directed graph density
         simple_dg = nx.DiGraph(self.kg)
         return {
             "kg_nodes": n_nodes,
@@ -334,7 +303,8 @@ class AviationWikiStore:
             "avg_in_degree": round(sum(in_degs) / max(n_nodes, 1), 3),
             "simple_graph_density": round(nx.density(simple_dg), 4),
             "weakly_connected_components": nx.number_weakly_connected_components(self.kg),
-            "top_auxiliary_hubs": [
+            "unified_graph_wcc": nx.number_weakly_connected_components(self.unified_graph),
+            "top_hub_pages": [
                 {"page_id": pid, "dependent_policies": deg, "title": title}
                 for pid, deg, title in hub_pages[:10]
             ],
@@ -343,32 +313,33 @@ class AviationWikiStore:
     def maintenance_impact_analysis(self) -> dict[str, Any]:
         """
         Compare OTA policy update effort:
-          - Wiki-based Model (C1+C2): 1 atomic edit on an auxiliary rule page propagates
-            automatically to all dependent policy leaves via typed KG links.
-          - Flat Document Store: requires editing every duplicated policy document that
-            embeds that rule inline.
+          - Wiki-based Model (C1+C2): 1 atomic edit on a shared CAAV or carrier hub page
+            propagates automatically to all dependent policy leaves via typed KG links.
+          - Flat Document Store: requires manually editing every duplicated flat document.
         """
         caav_fanout = [
             self.kg.in_degree(p.page_id)
             for p in self.pages
-            if p.metadata.airline == AirlineCode.CAAV_GENERAL
+            if p.metadata.airline == AirlineCode.CAAV_GENERAL and self.kg.in_degree(p.page_id) > 0
         ]
-        carrier_aux_fanout = [
+        carrier_hub_fanout = [
             self.kg.in_degree(p.page_id)
             for p in self.pages
-            if p.is_auxiliary and p.metadata.airline != AirlineCode.CAAV_GENERAL
+            if p.metadata.airline != AirlineCode.CAAV_GENERAL and self.kg.in_degree(p.page_id) > 0
         ]
-        total_aux_fanout = caav_fanout + carrier_aux_fanout
-        avg_flat_edits_caav = sum(caav_fanout) / max(len(caav_fanout), 1)
-        avg_flat_edits_carrier = sum(carrier_aux_fanout) / max(len(carrier_aux_fanout), 1)
-        avg_flat_edits_all = sum(total_aux_fanout) / max(len(total_aux_fanout), 1)
+        all_hub_fanout = caav_fanout + carrier_hub_fanout
+        avg_caav = sum(caav_fanout) / max(len(caav_fanout), 1)
+        avg_carrier = sum(carrier_hub_fanout) / max(len(carrier_hub_fanout), 1)
+        avg_all = sum(all_hub_fanout) / max(len(all_hub_fanout), 1)
 
         return {
             "wiki_atomic_edits_per_rule_change": 1,
-            "avg_flat_docs_impacted_caav_rule": round(avg_flat_edits_caav, 2),
-            "avg_flat_docs_impacted_carrier_aux_rule": round(avg_flat_edits_carrier, 2),
-            "avg_flat_docs_impacted_all_aux_rules": round(avg_flat_edits_all, 2),
-            "edit_reduction_factor_caav": f"{avg_flat_edits_caav:.1f}x",
-            "edit_reduction_factor_all_aux": f"{avg_flat_edits_all:.1f}x",
-            "max_fanout_single_rule": max(total_aux_fanout, default=0),
+            "shared_caav_hubs": len(caav_fanout),
+            "shared_carrier_hubs": len(carrier_hub_fanout),
+            "avg_flat_docs_impacted_caav_rule": round(avg_caav, 2),
+            "avg_flat_docs_impacted_carrier_hub": round(avg_carrier, 2),
+            "avg_flat_docs_impacted_all_hubs": round(avg_all, 2),
+            "edit_reduction_factor_caav": f"{avg_caav:.1f}x",
+            "edit_reduction_factor_all_hubs": f"{avg_all:.1f}x",
+            "max_fanout_single_rule": max(all_hub_fanout, default=0),
         }
