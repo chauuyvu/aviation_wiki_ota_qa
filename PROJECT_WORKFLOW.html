@@ -442,8 +442,8 @@
 
     <div class="checkpoint-banner">
       <div>
-        <strong>CHECKPOINT HIỆN TẠI: ĐÃ XONG Giai đoạn C (Thực nghiệm 4 Tier &amp; RAGAS) → ĐANG TỚI: Giai đoạn D (Đổ số liệu thật vào bài báo)</strong>
-        <small>Toàn bộ 5 module C3 (<code>embeddings.py</code>, <code>nlu.py</code>, <code>kg_expander.py</code>, <code>retriever.py</code>, <code>generator.py</code>, <code>pipeline.py</code>) đã kiểm thử chạy mượt (~7.5ms/query, 0% Cross-Airline/Superseded Err trên 100 FAQ thật). Bước kế tiếp: dựng benchmark đủ 4 Tier &amp; chạy thực nghiệm đầy đủ C4.</small>
+        <strong>CHECKPOINT HIỆN TẠI: ĐÃ HOÀN THÀNH D1–D3 (Bài báo IEEE LaTeX + Bản Word .docx đầy đủ số liệu thật &amp; 3 biểu đồ 300 DPI + Tách Paper 1 &amp; Paper 2) → Còn D4 (biên dịch PDF trên Overleaf) &amp; Giai đoạn E (Paper 3 OTA Agent)</strong>
+        <small>Đã hoàn thiện <code>paper/main.tex</code>, tách riêng <code>paper/paper1_wiki_knowledge_model/main.tex</code> &amp; <code>paper/paper2_semantic_aware_rag/main.tex</code>, xuất bản Word <code>paper/Aviation_Wiki_Semantic_Knowledge_Framework_IEEE_Complete.docx</code> (đính kèm 3 hình 300 DPI + 3 bảng số liệu thật + Case Studies) và dọn file mẫu cũ vào <code>archive/</code>.</small>
       </div>
       <button class="btn btn-primary" onclick="toggleAllKnowledge()">Hiện / Ẩn toàn bộ Kiến thức hướng dẫn</button>
     </div>
@@ -545,7 +545,7 @@
   <div class="toast" id="toast">Đã lưu thay đổi!</div>
 
   <script>
-    const STORAGE_KEY = "aviation_wiki_ota_workflow_v5";
+    const STORAGE_KEY = "aviation_wiki_ota_workflow_v6";
 
     const DEFAULT_DATA = [
       {
@@ -812,36 +812,36 @@
       {
         id: "p_d",
         title: "Giai đoạn D — Hoàn thiện Báo cáo & Bản thảo Bài báo (Paper 1 & Paper 2)",
-        subtitle: "Cập nhật toàn bộ số liệu đo thật vào LaTeX, phân tích lỗi và biên dịch PDF chuẩn IEEE.",
+        subtitle: "ĐÃ XONG D1–D3 (2026-12-18) — Còn bước cuối D4 (tải lên Overleaf biên dịch PDF & rà soát cuối của 2 tác giả).",
         statusType: "now",
-        badgeText: "ĐANG TỚI · BƯỚC TIẾP THEO",
+        badgeText: "2/3 XONG · CHỜ OVERLEAF",
         tasks: [
           {
             id: "td_1",
-            done: false,
+            done: true,
             owner: "Cả nhóm",
-            title: "Điền số liệu đo thật & Volume dữ liệu crawl vào paper/main.tex",
-            desc: "Cập nhật Section IV-A theo đúng 2 hãng Vietjet Air & Sun PhuQuoc Airways (300 policies, 100 FAQ, crawled volume thật) và thay thế toàn bộ '--' ở Table I & Table II.",
-            knowledge: "Lưu ý học thuật: Ghi rõ tên model Embedding, LLM backbone, temperature, top-k, alpha, tau_kg và cấu hình phần cứng để đảm bảo Reproducibility.",
-            note: ""
+            title: "Điền số liệu đo thật & Volume dữ liệu crawl vào paper/main.tex và xuất bản Word (.docx)",
+            desc: "Đã cập nhật 100% số liệu thật (146 trang crawl/376 chunks, 342 trang Wiki, 442 nút Tree, 727 cạnh KG, Table I–III, 3 hình 300 DPI) vào paper/main.tex và xuất file Word paper/Aviation_Wiki_Semantic_Knowledge_Framework_IEEE_Complete.docx.",
+            knowledge: "Script sinh Word tái lập tự động: scripts/build_docx_report.py (python-docx).",
+            note: "Xong 2026-12-18: Đã xóa sạch toàn bộ '--', công thức Eq. 1–3 sạch lỗi font, kèm Judge Calibration 0.81 vs 0.09."
           },
           {
             id: "td_2",
-            done: false,
+            done: true,
             owner: "Cả nhóm",
-            title: "Viết phân tích lỗi định tính (Case Studies) & tách riêng bản thảo Paper 1 / Paper 2",
-            desc: "Trình bày 2–3 ví dụ thực tế nơi Flat RAG bị nhầm giữa Vietjet Air và Sun PhuQuoc Airways nhưng Proposed Framework trả lời đúng có trích dẫn; dọn file thử nghiệm cũ vào archive/.",
-            knowledge: "Kiến thức viết bài báo IEEE: Error Analysis giúp bài báo thuyết phục hơn rất nhiều so với chỉ đưa bảng số.",
-            note: ""
+            title: "Viết phân tích lỗi định tính (Case Studies) & tách riêng bản thảo Paper 1 / Paper 2 + dọn archive/",
+            desc: "Đã trích 4 case study thực tế từ e2e_answers.jsonl (BQ_T3_002, BQ_T3_013, BQ_T4_008, BQ_FAQ_VJ_027) & phân tích lỗi NLU BQ_T3_008–012; tách paper/paper1_wiki_knowledge_model/main.tex & paper/paper2_semantic_aware_rag/main.tex; dọn file cũ vào archive/.",
+            knowledge: "Kiến thức viết bài báo IEEE: Error Analysis & Limitations trung thực giúp tăng mạnh độ tin cậy trước hội đồng phản biện.",
+            note: "Xong 2026-12-18: Đã dọn run_aviation_experiment.py & experiment_*.csv vào archive/."
           },
           {
             id: "td_3",
             done: false,
             owner: "Cả nhóm",
-            title: "Biên dịch PDF cuối cùng trên Overleaf & rà soát tài liệu tham khảo",
-            desc: "Kiểm tra bố cục 2 cột IEEE (không để trang cuối trống), độ nét biểu đồ, công thức Eq. 1–3 và tính chính xác của toàn bộ 10+ tài liệu tham khảo.",
-            knowledge: "Công cụ: Overleaf (pdfLaTeX compiler).",
-            note: ""
+            title: "Biên dịch PDF cuối cùng trên Overleaf & rà soát bản Word/LaTeX trước khi nộp",
+            desc: "Tải paper/main.tex + thư mục results/paper2/figures/ lên Overleaf (pdfLaTeX) kiểm tra bố cục 2 cột IEEE và rà soát file Word .docx.",
+            knowledge: "Công cụ: Overleaf (pdfLaTeX compiler) hoặc Microsoft Word mở trực tiếp paper/Aviation_Wiki_Semantic_Knowledge_Framework_IEEE_Complete.docx.",
+            note: "Sẵn sàng để 2 tác giả rà soát & nộp."
           }
         ]
       },

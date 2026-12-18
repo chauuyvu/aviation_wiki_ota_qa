@@ -155,11 +155,11 @@ related_record_ids, tier_hint, source_url, captured_date
   - ✅ `results/paper2/tables/{retrieval,qa}.tex` (cùng nhãn `tab:retrieval_results`, `tab:qa_results` với `paper/main.tex`), `results/paper2/figures/{tier,ablation,sensitivity}.png` (300 DPI), `results/paper2/sensitivity.csv`.
   - ⚠️ $\tau_{\text{kg}} \le 0.86$ cho Multi-Hop Coverage 95% thay vì 85% ở giá trị đang dùng 0.87. Không đổi tham số theo biểu đồ này, vì đó là chỉnh hệ thống trên chính tập kiểm tra; muốn đổi thì cần tập câu hỏi riêng để chọn.
 
-### Giai đoạn D — Hoàn thiện Báo cáo & Bản thảo Bài báo (Paper 1 & Paper 2)
-- [ ] **D1.** Cập nhật toàn bộ số liệu đo thật (dữ liệu thật + volume crawl thật + Table I, Table II, Table III) vào `paper/main.tex` (xóa hoàn toàn ký hiệu `--`).
-- [ ] **D2.** Tách bản thảo riêng cho **Paper 1** (*Wiki-based Semantic Knowledge Model*) và **Paper 2** (*Semantic-aware RAG*) để nộp độc lập không trùng lặp đóng góp.
-- [ ] **D3.** Dọn file thử nghiệm cũ (`run_aviation_experiment.py`, `experiment_*.csv`) vào `archive/` sau khi hoàn tất thực nghiệm thật.
-- [ ] **D4.** Biên dịch PDF hoàn chỉnh trên Overleaf, rà soát hình vẽ, phân tích lỗi định tính (Case Studies) và kiểm tra toàn bộ tài liệu tham khảo.
+### Giai đoạn D — Hoàn thiện Báo cáo & Bản thảo Bài báo (Paper 1 & Paper 2) *(ĐÃ XONG D1–D3 ngày 2026-12-18)*
+- [x] **D1.** Cập nhật 100% số liệu đo thật (volume 146 trang crawl/376 chunks, 342 trang Wiki, 442 nút Tree, 727 cạnh KG, Table I–III, 3 hình 300 DPI) vào `paper/main.tex`, `paper/manuscript_preview.md`, và xuất bản Word hoàn chỉnh `paper/Aviation_Wiki_Semantic_Knowledge_Framework_IEEE_Complete.docx` (`scripts/build_docx_report.py`).
+- [x] **D2.** Viết phân tích lỗi định tính & Case Studies thực tế (`BQ_T3_002`, `BQ_T3_013`, `BQ_T4_008`, `BQ_FAQ_VJ_027`, lỗi NLU `BQ_T3_008–012`) + tách riêng bản thảo `paper/paper1_wiki_knowledge_model/main.tex` và `paper/paper2_semantic_aware_rag/main.tex`.
+- [x] **D3.** Dọn các file thử nghiệm cũ (`run_aviation_experiment.py`, `experiment_overall_results.csv`, `experiment_tier_results.csv`) vào `archive/`.
+- [ ] **D4.** Biên dịch PDF cuối cùng trên Overleaf (`paper/main.tex` + `results/paper2/figures/*.png`) & 2 tác giả rà soát lần cuối trước khi nộp.
 
 ### Giai đoạn E — Mở rộng tương lai cho Paper 3 (OTA AI Agent)
 - [ ] **E1.** Xây `src/agent/` gồm: `dialogue_state.py` (hội thoại nhiều lượt & hỏi lại slot thiếu), `ota_tools.py` (tra cứu PNR giả lập, tính phí đổi/hoàn vé, tính phí mua thêm hành lý), `guardrails.py` (kiểm chứng luật Infobox trước khi thực thi), `planner.py`.

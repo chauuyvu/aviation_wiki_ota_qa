@@ -1,0 +1,117 @@
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{url}
+
+\begin{document}
+
+\title{A Wiki-Based Semantic Knowledge Model for Aviation Domain Regulations in Online Travel Agency Systems}
+
+\author{
+\IEEEauthorblockN{Chau Uy Vu}
+\IEEEauthorblockA{\textit{Faculty of Information Technology}\\
+\textit{Saigon University}\\
+Ho Chi Minh City, Vietnam\\
+vu.cu@sgu.edu.vn}
+\and
+\IEEEauthorblockN{Luu Gia Huy}
+\IEEEauthorblockA{\textit{Faculty of Information Technology}\\
+\textit{Saigon University}\\
+Ho Chi Minh City, Vietnam\\
+huy.lg@sgu.edu.vn}
+}
+
+\maketitle
+
+\begin{abstract}
+Online Travel Agency (OTA) platforms aggregate flight fare policies, baggage allowances, check-in deadlines, and civil aviation directives across multiple airlines. Maintaining unstructured tariff web pages leads to duplicated regulatory text, frequent temporal conflicts between active and superseded rules, and high cross-airline confusion during knowledge lookup. This paper proposes a \textbf{Wiki-Based Semantic Knowledge Model} tailored for aviation regulations in OTA systems. First, we formalize a five-level \textbf{Aviation Semantic Tree} ($T = (V, E_{\text{hier}}, M)$) supporting carrier, service, fare-class, route-scope, and day-level temporal scoping. Second, we design a human-maintainable \textbf{Wiki-Style Knowledge Representation} ($W$) incorporating typed infoboxes, bilingual redirects, and six typed cross-link relations that automatically induce a lightweight Knowledge Graph ($G$) without heavy OWL/RDF ontology engineering. Third, we introduce an automated consistency validator auditing referential integrity, temporal non-overlap, and supersession chains. Instantiated on real official policy data from \textit{Vietjet Air}, \textit{Sun PhuQuoc Airways}, and the \textit{Civil Aviation Authority of Vietnam (CAAV)} (146 crawled pages / 166,970 words / 376 chunks structured into 342 Wiki pages, 442 tree nodes, and 727 KG links), our model passes all integrity audits with zero errors, reduces shared-rule OTA maintenance edits by $52.1\times$, and eliminates lexical cross-airline lookup errors from 41.0\% down to 0.0\% on 100 verbatim customer FAQs while enabling 70.0\% 1-hop exception reachability.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Aviation Semantic Tree, Wiki-Based Knowledge Representation, Lightweight Knowledge Graph, Knowledge Modeling, Online Travel Agency (OTA).
+\end{IEEEkeywords}
+
+\section{Introduction}
+Commercial aviation regulations managed by Online Travel Agency (OTA) platforms are inherently multi-dimensional: a single passenger inquiry depends simultaneously on carrier, fare tier, route scope, service domain, and effective ticket-issue date. Storing airline bulletins as flat web pages or unstructured text chunks creates three operational failures: (i) \textit{maintenance duplication}, where updating one civil aviation circular requires editing dozens of carrier pages; (ii) \textit{temporal ambiguity}, where superseded seasonal surcharges coexist with active tariffs; and (iii) \textit{cross-airline lookup interference}, where lexically similar fare rules from competing carriers collide.
+
+This paper (Paper~1 of our three-stage OTA research track) focuses exclusively on \textbf{knowledge modeling, structured Wiki representation, automated consistency verification, and maintenance locality}:
+\begin{enumerate}
+    \item \textbf{Aviation Semantic Tree Model (C1):} A five-level directed rooted taxonomy $T = (V, E_{\text{hier}}, M)$ supporting deterministic carrier/temporal scoping and parent--child inheritance.
+    \item \textbf{Wiki-Style Representation \& Lightweight KG (C2):} Structured Wiki pages with typed infoboxes, bilingual redirects, and typed cross-links inducing $G = (V, E_{\text{hier}} \cup E_{\text{rel}})$ without full OWL/RDF ontology overhead.
+    \item \textbf{Automated KB Consistency Audit \& Real Aviation Wiki KB:} A verified public schema and real Vietnamese aviation knowledge base spanning \textit{Vietjet Air}, \textit{Sun PhuQuoc Airways}, and \textit{CAAV}, evaluated on structural metrics, OTA maintenance locality, and 100 verbatim FAQs.
+\end{enumerate}
+
+\section{Formal Knowledge Model}
+
+\subsection{Five-Level Aviation Semantic Tree ($T$)}
+We model the regulatory repository as $T = (V, E_{\text{hier}}, M)$ partitioned into Level~0 (Root \texttt{aviation}), Level~1 (Carrier / Authority), Level~2 (6 service domains), Level~3 (13 real carrier fare tiers plus \texttt{general}), and Level~4 (atomic versioned policy leaves $V_{\text{leaf}}$). Each leaf attaches metadata $M(v) = \langle \text{airline}, \text{service}, \text{fare}, \text{route}, t_{\text{start}}, t_{\text{end}}, \text{status} \rangle$ with optional open-ended bounds and $\text{status} \in \{\texttt{active}, \texttt{superseded}\}$. Deterministic subtree pruning isolates admissible leaves via:
+\begin{equation}
+    V_{\text{cand}} = P(T, E, t_{\text{ref}}) = \Big\{ v \in V_{\text{leaf}} \;\Big|\; \text{Match}_{\text{tree}}(v, E) \;\land\; t_{\text{start}}(v) \le t_{\text{ref}} \le t_{\text{end}}(v) \Big\}
+\end{equation}
+
+\subsection{Wiki Page Representation \& Induced Lightweight KG ($G$)}
+Every policy leaf is authored as $W(v) = \langle \text{id}_v, \text{title}_v, \mathcal{C}_v, \mathcal{A}_v, \mathcal{S}_v, \mathcal{L}_v, \text{body}_v \rangle$ with typed infobox $\mathcal{A}_v$, bilingual synonyms $\mathcal{S}_v$, and typed links $\mathcal{L}_v \subseteq \{v\} \times \mathcal{R} \times V$ over $\mathcal{R} = \{\texttt{requires}, \texttt{related\_fee}, \texttt{has\_exception}, \texttt{supersedes}, \texttt{governed\_by}, \texttt{see\_also}\}$, automatically inducing $G = (V, E_{\text{hier}} \cup E_{\text{rel}})$.
+
+\subsection{Automated Consistency Validator}
+Before publication to OTA systems, the validator enforces five invariants: (1) unique \texttt{page\_id}, (2) zero broken target references and zero self-loops, (3) valid temporal intervals ($t_{\text{start}} \le t_{\text{end}}$), (4) strict temporal precedence on every \texttt{SUPERSEDES} edge ($t_{\text{end}}(u) < t_{\text{start}}(v)$), and (5) DAG/tree topology verification.
+
+\section{Real-Data Instantiation and Evaluation}
+
+\subsection{Crawled Corpus Volume and Structured Wiki KB}
+Table~\ref{tab:p1_volume} reports exact measured volume across 146 official policy pages crawled from \textit{Vietjet Air} and \textit{Sun PhuQuoc Airways}, chunked at 600 words with 100-word overlap. From these sources and CAAV circulars (14/2026/TT-BCA and 48/2026/TT-BXD), we structured \textbf{342 Wiki policy pages} (147 Vietjet, 185 Sun PhuQuoc, 10 CAAV; 310 active, 32 superseded).
+
+\begin{table}[t]
+\centering
+\caption{Measured Crawled Corpus Volume (Real Official Carrier Pages)}
+\label{tab:p1_volume}
+\resizebox{\columnwidth}{!}{
+\begin{tabular}{lrrrrr}
+\toprule
+\textbf{Airline} & \textbf{Pages} & \textbf{Raw (KB)} & \textbf{Text (KB)} & \textbf{Words} & \textbf{Chunks (600w)} \\
+\midrule
+Sun PhuQuoc Airways & 98 & 7,355.9 & 563.9 & 97,704 & 222 \\
+Vietjet Air & 48 & 1,259.3 & 407.0 & 69,266 & 154 \\
+\textbf{Total} & \textbf{146} & \textbf{8,615.2} & \textbf{970.9} & \textbf{166,970} & \textbf{376} \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\subsection{Structural Audit and OTA Maintenance Locality}
+The consistency audit passes with \textbf{0 errors and 0 warnings}: 342 validated pages, 0 duplicate IDs, 0 broken links, 0 temporal overlaps, and 40/40 valid \texttt{SUPERSEDES} chains (100\%). The Semantic Tree comprises \textbf{442 nodes} (L0: 1, L1: 3, L2: 16, L3: 80, L4: 342; 441 edges; average branching factor 4.41) and the induced KG holds \textbf{727 typed semantic edges} (\texttt{has\_exception}: 192, \texttt{related\_fee}: 182, \texttt{governed\_by}: 152, \texttt{see\_also}: 125, \texttt{supersedes}: 40, \texttt{requires}: 36), yielding a unified single-component graph of 1,168 edges. Modifying 1 shared CAAV Wiki page propagates to an average of \textbf{52.11 dependent airline policies} (maximum 138; average 11.36 across all 64 hub pages), reducing OTA regulatory edit effort by \textbf{52.1$\times$}.
+
+\subsection{Structured Lookup on 100 Verbatim Customer FAQs}
+Table~\ref{tab:p1_resolution} evaluates pure lexical lookup across 100 real verbatim FAQs (50 Vietjet, 50 Sun PhuQuoc). Without Semantic Tree scoping, flat policy storage suffers 41.0\% cross-airline top-1 errors; adding Wiki enrichment alone reduces this only to 36.0\%. Combining C1+C2 eliminates cross-airline errors to \textbf{0.0\%}, improves MRR by +26.5\% relative (0.259 $\rightarrow$ 0.328), and provides \textbf{70.0\% 1-hop KG exception reachability}. The modest lexical Hit@1 (0.29) on colloquial customer phrasing empirically motivates combining this knowledge model with multilingual dense embeddings and LLM grounding in Paper~2.
+
+\begin{table}[t]
+\centering
+\caption{Lexical Knowledge Resolution on 100 Real Verbatim FAQs}
+\label{tab:p1_resolution}
+\resizebox{\columnwidth}{!}{
+\begin{tabular}{lccccc}
+\toprule
+\textbf{Knowledge Model} & \textbf{Hit@1} & \textbf{Hit@5} & \textbf{MRR} & \textbf{Cross-Air (\%)} & \textbf{1-Hop KG (\%)} \\
+\midrule
+Flat Crawled Chunks (376) & -- & -- & -- & 5.0 & 0.0 \\
+Flat Policy Store (342) & 0.21 & 0.32 & 0.259 & 41.0 & 0.0 \\
+Wiki-Enriched Flat (C2) & 0.21 & 0.34 & 0.269 & 36.0 & 0.0 \\
+\textbf{Tree + Wiki (C1+C2)} & \textbf{0.29} & \textbf{0.38} & \textbf{0.328} & \textbf{0.0} & \textbf{70.0} \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\section{Conclusion}
+We formalized and empirically validated a Wiki-Based Semantic Knowledge Model for OTA aviation regulations, achieving zero consistency errors across 342 real policy pages, $52.1\times$ maintenance locality gains, and 0.0\% cross-airline lookup error. This verified knowledge model serves directly as the foundation for Paper~2 (Semantic-Aware Hybrid RAG) and Paper~3 (Domain-Knowledge-Grounded OTA AI Agent).
+
+\begin{thebibliography}{5}
+\bibitem{edge2024graphrag} D.~Edge \textit{et al.}, ``From local to global: A Graph RAG approach to query-focused summarization,'' \textit{arXiv:2404.16130}, 2024.
+\bibitem{sarthi2024raptor} P.~Sarthi \textit{et al.}, ``RAPTOR: Recursive abstractive processing for tree-organized retrieval,'' in \textit{Proc. ICLR}, 2024.
+\bibitem{lewis2020rag} P.~Lewis \textit{et al.}, ``Retrieval-augmented generation for knowledge-intensive NLP tasks,'' in \textit{Proc. NeurIPS}, vol.~33, 2020, pp.~9459--9474.
+\end{thebibliography}
+
+\end{document}

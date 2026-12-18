@@ -1,0 +1,94 @@
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{url}
+
+\begin{document}
+
+\title{Semantic-Aware Retrieval-Augmented Generation for Aviation Question Answering Using Wiki-Based Knowledge}
+
+\author{
+\IEEEauthorblockN{Chau Uy Vu}
+\IEEEauthorblockA{\textit{Faculty of Information Technology}\\
+\textit{Saigon University}\\
+Ho Chi Minh City, Vietnam\\
+vu.cu@sgu.edu.vn}
+\and
+\IEEEauthorblockN{Luu Gia Huy}
+\IEEEauthorblockA{\textit{Faculty of Information Technology}\\
+\textit{Saigon University}\\
+Ho Chi Minh City, Vietnam\\
+huy.lg@sgu.edu.vn}
+}
+
+\maketitle
+
+\begin{abstract}
+Building upon our Aviation Wiki-Based Semantic Knowledge Model (Paper~1), this paper proposes a five-stage \textbf{Semantic-Aware Hybrid RAG} pipeline for Online Travel Agency (OTA) question answering. Standard flat RAG pipelines frequently retrieve outdated seasonal tariffs, miss cross-linked regulatory exceptions, or hallucinate answers for out-of-knowledge-base queries. Our pipeline combines Hybrid NLU (multi-carrier, temporal, and colloquial fare resolution), deterministic Semantic Tree pruning with hierarchical relaxation, equal-scale constrained hybrid scoring (\texttt{intfloat/multilingual-e5-small} + BM25Okapi), bounded 1-hop carrier-safe KG expansion under a fixed 5-page budget, and grounded LLM generation (\texttt{Qwen2.5-7B-Instruct}) with explicit source citations and abstention. Evaluated on a 140-query four-tier benchmark built from real \textit{Vietjet Air}, \textit{Sun PhuQuoc Airways}, and \textit{CAAV} policies (96 in-KB queries + 44 out-of-KB abstention queries), the proposed system attains 0.0\% temporal error, 85.0\% multi-hop coverage (vs.\ 60.0\%--70.0\% for flat baselines), 0.778 NDCG@5, 0.326 Context Precision ($p < 0.01$ over Dense and Hybrid Flat RAG), 65.8\% numeric key-fact accuracy (74.1\% on temporal/cross-airline traps vs.\ 46.3\%--51.9\% for flat baselines and 19.4\% overall for Zero-Shot LLM, $p < 0.01$), and 70.5\% correct out-of-KB abstention.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Semantic-Aware RAG, Hybrid Retrieval, Lightweight Knowledge Graph Expansion, Aviation Question Answering, RAGAS, Hallucination Mitigation.
+\end{IEEEkeywords}
+
+\section{Introduction}
+While our companion work (Paper~1) formalized the five-level Aviation Semantic Tree ($T$) and Wiki-Induced Lightweight Knowledge Graph ($G$) over 342 real policy pages of \textit{Vietjet Air}, \textit{Sun PhuQuoc Airways}, and \textit{CAAV}, purely lexical lookup achieves only 0.29 Hit@1 on colloquial passenger FAQs. This paper (Paper~2) addresses the retrieval and generation gap by designing and rigorously evaluating a \textbf{Semantic-Aware Hybrid RAG} pipeline:
+\begin{enumerate}
+    \item \textbf{Hybrid NLU \& Deterministic Tree Pruning:} Extracts target carriers, fare tiers, route scopes, and exact reference dates to isolate temporally valid policy subtrees prior to scoring.
+    \item \textbf{Equal-Scale Hybrid Scoring \& Bounded 1-Hop Carrier-Safe KG Expansion:} Normalizes both multilingual E5 cosine similarity and BM25 within the pruned subspace ($\alpha = 0.80$) and expands top-$k$ leaves by up to $m=2$ carrier-safe 1-hop KG neighbors ($\tau_{\text{kg}} = 0.87$) under a strict 5-page context budget.
+    \item \textbf{Leakage-Free Multi-Tier Evaluation:} Benchmarks seven architectures across retrieval, RAGAS, numeric key-fact verification, out-of-KB abstention, hyperparameter sensitivity, and qualitative error analysis.
+\end{enumerate}
+
+\section{Semantic-Aware Hybrid RAG Methodology}
+Given query $q$, Hybrid NLU produces $E(q) = \langle \mathcal{A}_q, \mathcal{S}_q, \mathcal{F}_q, r_q, t_{\text{ref}}, I(q) \rangle$. Deterministic tree pruning isolates $V_{\text{cand}} = P(T, E(q), t_{\text{ref}})$ (with controlled hierarchical relaxation preserving carrier and temporal constraints). Candidates are scored via equal-scale convex fusion:
+\begin{equation}
+    \text{Score}(q, v) = \alpha\,\widetilde{\cos}(\mathbf{e}_q, \mathbf{e}_v) + (1-\alpha)\,\widetilde{\text{BM25}}(q, c_v) + \delta_{\text{tax}}(v, E(q))
+\end{equation}
+Top-$k$ primary leaves ($k=3$) are then expanded via bounded, carrier-safe 1-hop KG traversal ($m \le 2$, $\tau_{\text{kg}} = 0.87$, matching carrier/CAAV scope and temporal validity) to form a strict $\le 5$-page context $V_{\text{ctx}}$, serialized with Infobox fields and \texttt{[PAGE\_ID]} tags for grounded generation with explicit abstention.
+
+\section{Experimental Setup and Results}
+We evaluate on 140 Vietnamese queries over the 342-page Wiki KB: 96 in-KB queries (44 Tier~1, 12 Tier~2, 20 Tier~3 temporal/cross-airline traps, 20 Tier~4 multi-hop KG) plus 44 out-of-KB verbatim FAQs testing abstention. All neural retrievers share \texttt{intfloat/multilingual-e5-small} and \texttt{BM25Okapi}; generation and RAGAS judging~\cite{es2024ragas} use \texttt{Qwen2.5-7B-Instruct} (Q4, \texttt{temperature = 0.0}), calibrated on 36 controlled pairs (0.81 faithful vs.\ 0.09 numerically perturbed). Hyperparameters ($\alpha=0.80, \tau_{\text{kg}}=0.87$) were frozen prior to test runs.
+
+\input{../../results/paper2/tables/retrieval.tex}
+\input{../../results/paper2/tables/qa.tex}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.90\textwidth]{../../results/paper2/figures/tier.png}
+\caption{Per-tier NDCG@5 and numeric key-fact accuracy across baselines and Proposed Semantic-Aware RAG (95\% bootstrap CI).}
+\label{fig:p2_tier}
+\end{figure*}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.90\textwidth]{../../results/paper2/figures/ablation.png}
+\caption{Ablation study quantifying progressive contributions of Wiki representation (C2), Semantic Tree pruning (C1+C2), and 1-hop KG expansion (C3).}
+\label{fig:p2_ablation}
+\end{figure*}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.90\textwidth]{../../results/paper2/figures/sensitivity.png}
+\caption{Sensitivity of NDCG@5 and Tier-4 multi-hop coverage to fusion weight $\alpha$ and KG threshold $\tau_{\text{kg}}$.}
+\label{fig:p2_sens}
+\end{figure*}
+
+\textbf{Key Findings:} (1) Proposed achieves 0.0\% temporal error, 85.0\% multi-hop coverage, 0.778 NDCG@5, and 0.326 Context Precision ($p < 0.01$ over Dense and Hybrid Flat RAG); (2) End-to-end numeric Key-Fact Accuracy reaches 65.8\% overall (74.1\% on Tier~3 traps) vs.\ 53.6\%--54.8\% for flat baselines ($p < 0.05$) and 19.4\% for Zero-Shot LLM ($p < 0.01$); (3) Proposed safely abstains on 70.5\% of out-of-KB queries (vs.\ 54.5\% Hybrid, 0.0\% Zero-Shot). Error analysis reveals that all 5 Cross-Airline Errors (5.2\%) stem from five Tier-3b contrastive questions using implicit Vietnamese transitions (``so / what about''), identifying trained contrastive NLU as the top priority before integrating this pipeline into our Paper~3 OTA AI Agent.
+
+\begin{thebibliography}{8}
+\bibitem{huang2025survey} L.~Huang \textit{et al.}, ``A survey on hallucination in large language models,'' \textit{ACM TOIS}, vol.~43, no.~2, Art.~42, Mar.~2025.
+\bibitem{lewis2020rag} P.~Lewis \textit{et al.}, ``Retrieval-augmented generation for knowledge-intensive NLP tasks,'' \textit{NeurIPS}, vol.~33, 2020.
+\bibitem{gao2024rag} Y.~Gao \textit{et al.}, ``Retrieval-augmented generation for large language models: A survey,'' \textit{arXiv:2312.10997}, 2024.
+\bibitem{liu2024lost} N.~F.~Liu \textit{et al.}, ``Lost in the middle: How language models use long contexts,'' \textit{TACL}, vol.~12, pp.~157--173, 2024.
+\bibitem{es2024ragas} S.~Es \textit{et al.}, ``RAGAS: Automated evaluation of retrieval augmented generation,'' \textit{EACL System Demonstrations}, 2024.
+\bibitem{robertson2009bm25} S.~Robertson and H.~Zaragoza, ``The probabilistic relevance framework: BM25 and beyond,'' \textit{FnTIR}, vol.~3, no.~4, 2009.
+\bibitem{wang2024me5} L.~Wang \textit{et al.}, ``Multilingual E5 text embeddings,'' \textit{arXiv:2402.05672}, 2024.
+\end{thebibliography}
+
+\end{document}
