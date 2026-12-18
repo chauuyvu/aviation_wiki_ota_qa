@@ -1,0 +1,144 @@
+{"qid": "BQ_T3_001", "kind": "đúng", "judge": "qwen2.5:3b", "faithfulness": 0.0}
+{"qid": "BQ_T3_001", "kind": "sai số", "judge": "qwen2.5:3b", "faithfulness": 0.0}
+{"qid": "BQ_T3_002", "kind": "đúng", "judge": "qwen2.5:3b", "faithfulness": 1.0}
+{"qid": "BQ_T3_002", "kind": "sai số", "judge": "qwen2.5:3b", "faithfulness": 0.5}
+{"qid": "BQ_T3_003", "kind": "đúng", "judge": "qwen2.5:3b", "faithfulness": 1.0}
+{"qid": "BQ_T3_003", "kind": "sai số", "judge": "qwen2.5:3b", "faithfulness": 0.0}
+{"qid": "BQ_T3_004", "kind": "đúng", "judge": "qwen2.5:3b", "faithfulness": 0.6666666666666666}
+{"qid": "BQ_T3_004", "kind": "sai số", "judge": "qwen2.5:3b", "faithfulness": 0.0}
+{"qid": "BQ_T3_005", "kind": "đúng", "judge": "qwen2.5:3b", "faithfulness": 0.0}
+{"qid": "BQ_T3_005", "kind": "sai số", "judge": "qwen2.5:3b", "faithfulness": 0.0}
+{"qid": "BQ_T3_006", "kind": "đúng", "judge": "qwen2.5:3b", "faithfulness": 0.0}
+{"qid": "BQ_T3_006", "kind": "sai số", "judge": "qwen2.5:3b", "faithfulness": 0.0}
+{"qid": "BQ_T3_007", "kind": "đúng", "judge": "qwen2.5:3b", "faithfulness": 0.5}
+{"qid": "BQ_T3_007", "kind": "sai số", "judge": "qwen2.5:3b", "faithfulness": 0.0}
+{"qid": "BQ_T3_008", "kind": "đúng", "judge": "qwen2.5:3b", "faithfulness": 0.5}
+{"qid": "BQ_T3_008", "kind": "sai số", "judge": "qwen2.5:3b", "faithfulness": 0.0}
+{"qid": "BQ_T3_009", "kind": "đúng", "judge": "qwen2.5:3b", "faithfulness": 0.0}
+{"qid": "BQ_T3_009", "kind": "sai số", "judge": "qwen2.5:3b", "faithfulness": 0.3333333333333333}
+{"qid": "BQ_T3_010", "kind": "đúng", "judge": "qwen2.5:3b", "faithfulness": 1.0}
+{"qid": "BQ_T3_010", "kind": "sai số", "judge": "qwen2.5:3b", "faithfulness": 0.0}
+{"qid": "BQ_T3_011", "kind": "đúng", "judge": "qwen2.5:3b", "faithfulness": 1.0}
+{"qid": "BQ_T3_011", "kind": "sai số", "judge": "qwen2.5:3b", "faithfulness": 0.0}
+{"qid": "BQ_T3_012", "kind": "đúng", "judge": "qwen2.5:3b", "faithfulness": 1.0}
+{"qid": "BQ_T3_012", "kind": "sai số", "judge": "qwen2.5:3b", "faithfulness": 0.0}
+{"qid": "BQ_T3_013", "kind": "đúng", "judge": "qwen2.5:3b", "faithfulness": 0.5}
+{"qid": "BQ_T3_013", "kind": "sai số", "judge": "qwen2.5:3b", "faithfulness": 0.0}
+{"qid": "BQ_T3_014", "kind": "đúng", "judge": "qwen2.5:3b", "faithfulness": 0.5}
+{"qid": "BQ_T3_014", "kind": "sai số", "judge": "qwen2.5:3b", "faithfulness": 0.0}
+{"qid": "BQ_T3_015", "kind": "đúng", "judge": "qwen2.5:3b", "faithfulness": 0.5}
+{"qid": "BQ_T3_015", "kind": "sai số", "judge": "qwen2.5:3b", "faithfulness": 0.0}
+{"qid": "BQ_T3_016", "kind": "đúng", "judge": "qwen2.5:3b", "faithfulness": 0.3333333333333333}
+{"qid": "BQ_T3_016", "kind": "sai số", "judge": "qwen2.5:3b", "faithfulness": 0.0}
+{"qid": "BQ_T3_017", "kind": "đúng", "judge": "qwen2.5:3b", "faithfulness": 0.0}
+{"qid": "BQ_T3_017", "kind": "sai số", "judge": "qwen2.5:3b", "faithfulness": 0.0}
+{"qid": "BQ_T3_018", "kind": "đúng", "judge": "qwen2.5:3b", "faithfulness": 0.5}
+{"qid": "BQ_T3_018", "kind": "sai số", "judge": "qwen2.5:3b", "faithfulness": 0.0}
+{"qid": "BQ_T3_019", "kind": "đúng", "judge": "qwen2.5:3b", "faithfulness": 0.0}
+{"qid": "BQ_T3_019", "kind": "sai số", "judge": "qwen2.5:3b", "faithfulness": 0.0}
+{"qid": "BQ_T4_001", "kind": "đúng", "judge": "qwen2.5:3b", "faithfulness": 0.5}
+{"qid": "BQ_T4_001", "kind": "sai số", "judge": "qwen2.5:3b", "faithfulness": 0.0}
+{"qid": "BQ_T4_002", "kind": "đúng", "judge": "qwen2.5:3b", "faithfulness": 1.0}
+{"qid": "BQ_T4_002", "kind": "sai số", "judge": "qwen2.5:3b", "faithfulness": 0.6666666666666666}
+{"qid": "BQ_T4_003", "kind": "đúng", "judge": "qwen2.5:3b", "faithfulness": 0.0}
+{"qid": "BQ_T4_003", "kind": "sai số", "judge": "qwen2.5:3b", "faithfulness": 0.0}
+{"qid": "BQ_T4_004", "kind": "đúng", "judge": "qwen2.5:3b", "faithfulness": 0.0}
+{"qid": "BQ_T4_004", "kind": "sai số", "judge": "qwen2.5:3b", "faithfulness": 0.0}
+{"qid": "BQ_T4_005", "kind": "đúng", "judge": "qwen2.5:3b", "faithfulness": 0.0}
+{"qid": "BQ_T4_005", "kind": "sai số", "judge": "qwen2.5:3b", "faithfulness": 0.0}
+{"qid": "BQ_T4_006", "kind": "đúng", "judge": "qwen2.5:3b", "faithfulness": 0.0}
+{"qid": "BQ_T4_006", "kind": "sai số", "judge": "qwen2.5:3b", "faithfulness": 0.0}
+{"qid": "BQ_T4_007", "kind": "đúng", "judge": "qwen2.5:3b", "faithfulness": 0.0}
+{"qid": "BQ_T4_007", "kind": "sai số", "judge": "qwen2.5:3b", "faithfulness": 0.0}
+{"qid": "BQ_T4_010", "kind": "đúng", "judge": "qwen2.5:3b", "faithfulness": 0.0}
+{"qid": "BQ_T4_010", "kind": "sai số", "judge": "qwen2.5:3b", "faithfulness": 0.0}
+{"qid": "BQ_T4_011", "kind": "đúng", "judge": "qwen2.5:3b", "faithfulness": 0.0}
+{"qid": "BQ_T4_011", "kind": "sai số", "judge": "qwen2.5:3b", "faithfulness": 0.0}
+{"qid": "BQ_T4_012", "kind": "đúng", "judge": "qwen2.5:3b", "faithfulness": 0.0}
+{"qid": "BQ_T4_012", "kind": "sai số", "judge": "qwen2.5:3b", "faithfulness": 0.0}
+{"qid": "BQ_T4_014", "kind": "đúng", "judge": "qwen2.5:3b", "faithfulness": 0.3333333333333333}
+{"qid": "BQ_T4_014", "kind": "sai số", "judge": "qwen2.5:3b", "faithfulness": 0.0}
+{"qid": "BQ_T4_015", "kind": "đúng", "judge": "qwen2.5:3b", "faithfulness": 0.5}
+{"qid": "BQ_T4_015", "kind": "sai số", "judge": "qwen2.5:3b", "faithfulness": 0.0}
+{"qid": "BQ_T4_016", "kind": "đúng", "judge": "qwen2.5:3b", "faithfulness": 0.0}
+{"qid": "BQ_T4_016", "kind": "sai số", "judge": "qwen2.5:3b", "faithfulness": 0.0}
+{"qid": "BQ_T4_017", "kind": "đúng", "judge": "qwen2.5:3b", "faithfulness": 0.0}
+{"qid": "BQ_T4_017", "kind": "sai số", "judge": "qwen2.5:3b", "faithfulness": 0.0}
+{"qid": "BQ_T4_018", "kind": "đúng", "judge": "qwen2.5:3b", "faithfulness": 0.3333333333333333}
+{"qid": "BQ_T4_018", "kind": "sai số", "judge": "qwen2.5:3b", "faithfulness": 0.0}
+{"qid": "BQ_T4_019", "kind": "đúng", "judge": "qwen2.5:3b", "faithfulness": 0.0}
+{"qid": "BQ_T4_019", "kind": "sai số", "judge": "qwen2.5:3b", "faithfulness": 0.0}
+{"qid": "BQ_T4_020", "kind": "đúng", "judge": "qwen2.5:3b", "faithfulness": 0.6666666666666666}
+{"qid": "BQ_T4_020", "kind": "sai số", "judge": "qwen2.5:3b", "faithfulness": 0.3333333333333333}
+{"qid": "BQ_T3_001", "kind": "đúng", "judge": "qwen2.5-7b-g20", "faithfulness": 0.5}
+{"qid": "BQ_T3_001", "kind": "sai số", "judge": "qwen2.5-7b-g20", "faithfulness": 0.0}
+{"qid": "BQ_T3_002", "kind": "đúng", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0}
+{"qid": "BQ_T3_002", "kind": "sai số", "judge": "qwen2.5-7b-g20", "faithfulness": 0.5}
+{"qid": "BQ_T3_003", "kind": "đúng", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0}
+{"qid": "BQ_T3_003", "kind": "sai số", "judge": "qwen2.5-7b-g20", "faithfulness": 0.0}
+{"qid": "BQ_T3_004", "kind": "đúng", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0}
+{"qid": "BQ_T3_004", "kind": "sai số", "judge": "qwen2.5-7b-g20", "faithfulness": 0.0}
+{"qid": "BQ_T3_005", "kind": "đúng", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0}
+{"qid": "BQ_T3_005", "kind": "sai số", "judge": "qwen2.5-7b-g20", "faithfulness": 0.0}
+{"qid": "BQ_T3_006", "kind": "đúng", "judge": "qwen2.5-7b-g20", "faithfulness": 0.6666666666666666}
+{"qid": "BQ_T3_006", "kind": "sai số", "judge": "qwen2.5-7b-g20", "faithfulness": 0.0}
+{"qid": "BQ_T3_007", "kind": "đúng", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0}
+{"qid": "BQ_T3_007", "kind": "sai số", "judge": "qwen2.5-7b-g20", "faithfulness": 0.0}
+{"qid": "BQ_T3_008", "kind": "đúng", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0}
+{"qid": "BQ_T3_008", "kind": "sai số", "judge": "qwen2.5-7b-g20", "faithfulness": 0.0}
+{"qid": "BQ_T3_009", "kind": "đúng", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0}
+{"qid": "BQ_T3_009", "kind": "sai số", "judge": "qwen2.5-7b-g20", "faithfulness": 0.6666666666666666}
+{"qid": "BQ_T3_010", "kind": "đúng", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0}
+{"qid": "BQ_T3_010", "kind": "sai số", "judge": "qwen2.5-7b-g20", "faithfulness": 0.0}
+{"qid": "BQ_T3_011", "kind": "đúng", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0}
+{"qid": "BQ_T3_011", "kind": "sai số", "judge": "qwen2.5-7b-g20", "faithfulness": 0.0}
+{"qid": "BQ_T3_012", "kind": "đúng", "judge": "qwen2.5-7b-g20", "faithfulness": 0.5}
+{"qid": "BQ_T3_012", "kind": "sai số", "judge": "qwen2.5-7b-g20", "faithfulness": 0.0}
+{"qid": "BQ_T3_013", "kind": "đúng", "judge": "qwen2.5-7b-g20", "faithfulness": 0.5}
+{"qid": "BQ_T3_013", "kind": "sai số", "judge": "qwen2.5-7b-g20", "faithfulness": 0.0}
+{"qid": "BQ_T3_014", "kind": "đúng", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0}
+{"qid": "BQ_T3_014", "kind": "sai số", "judge": "qwen2.5-7b-g20", "faithfulness": 0.0}
+{"qid": "BQ_T3_015", "kind": "đúng", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0}
+{"qid": "BQ_T3_015", "kind": "sai số", "judge": "qwen2.5-7b-g20", "faithfulness": 0.0}
+{"qid": "BQ_T3_016", "kind": "đúng", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0}
+{"qid": "BQ_T3_016", "kind": "sai số", "judge": "qwen2.5-7b-g20", "faithfulness": 0.0}
+{"qid": "BQ_T3_017", "kind": "đúng", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0}
+{"qid": "BQ_T3_017", "kind": "sai số", "judge": "qwen2.5-7b-g20", "faithfulness": 0.0}
+{"qid": "BQ_T3_018", "kind": "đúng", "judge": "qwen2.5-7b-g20", "faithfulness": 0.5}
+{"qid": "BQ_T3_018", "kind": "sai số", "judge": "qwen2.5-7b-g20", "faithfulness": 0.0}
+{"qid": "BQ_T3_019", "kind": "đúng", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0}
+{"qid": "BQ_T3_019", "kind": "sai số", "judge": "qwen2.5-7b-g20", "faithfulness": 0.0}
+{"qid": "BQ_T4_001", "kind": "đúng", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0}
+{"qid": "BQ_T4_001", "kind": "sai số", "judge": "qwen2.5-7b-g20", "faithfulness": 0.0}
+{"qid": "BQ_T4_002", "kind": "đúng", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0}
+{"qid": "BQ_T4_002", "kind": "sai số", "judge": "qwen2.5-7b-g20", "faithfulness": 0.3333333333333333}
+{"qid": "BQ_T4_003", "kind": "đúng", "judge": "qwen2.5-7b-g20", "faithfulness": 0.3333333333333333}
+{"qid": "BQ_T4_003", "kind": "sai số", "judge": "qwen2.5-7b-g20", "faithfulness": 0.3333333333333333}
+{"qid": "BQ_T4_004", "kind": "đúng", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0}
+{"qid": "BQ_T4_004", "kind": "sai số", "judge": "qwen2.5-7b-g20", "faithfulness": 0.0}
+{"qid": "BQ_T4_005", "kind": "đúng", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0}
+{"qid": "BQ_T4_005", "kind": "sai số", "judge": "qwen2.5-7b-g20", "faithfulness": 0.0}
+{"qid": "BQ_T4_006", "kind": "đúng", "judge": "qwen2.5-7b-g20", "faithfulness": 0.5}
+{"qid": "BQ_T4_006", "kind": "sai số", "judge": "qwen2.5-7b-g20", "faithfulness": 0.25}
+{"qid": "BQ_T4_007", "kind": "đúng", "judge": "qwen2.5-7b-g20", "faithfulness": 0.75}
+{"qid": "BQ_T4_007", "kind": "sai số", "judge": "qwen2.5-7b-g20", "faithfulness": 0.0}
+{"qid": "BQ_T4_010", "kind": "đúng", "judge": "qwen2.5-7b-g20", "faithfulness": 0.5}
+{"qid": "BQ_T4_010", "kind": "sai số", "judge": "qwen2.5-7b-g20", "faithfulness": 0.0}
+{"qid": "BQ_T4_011", "kind": "đúng", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0}
+{"qid": "BQ_T4_011", "kind": "sai số", "judge": "qwen2.5-7b-g20", "faithfulness": 0.3333333333333333}
+{"qid": "BQ_T4_012", "kind": "đúng", "judge": "qwen2.5-7b-g20", "faithfulness": 0.0}
+{"qid": "BQ_T4_012", "kind": "sai số", "judge": "qwen2.5-7b-g20", "faithfulness": 0.0}
+{"qid": "BQ_T4_014", "kind": "đúng", "judge": "qwen2.5-7b-g20", "faithfulness": 0.75}
+{"qid": "BQ_T4_014", "kind": "sai số", "judge": "qwen2.5-7b-g20", "faithfulness": 0.25}
+{"qid": "BQ_T4_015", "kind": "đúng", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0}
+{"qid": "BQ_T4_015", "kind": "sai số", "judge": "qwen2.5-7b-g20", "faithfulness": 0.0}
+{"qid": "BQ_T4_016", "kind": "đúng", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0}
+{"qid": "BQ_T4_016", "kind": "sai số", "judge": "qwen2.5-7b-g20", "faithfulness": 0.0}
+{"qid": "BQ_T4_017", "kind": "đúng", "judge": "qwen2.5-7b-g20", "faithfulness": 0.5}
+{"qid": "BQ_T4_017", "kind": "sai số", "judge": "qwen2.5-7b-g20", "faithfulness": 0.0}
+{"qid": "BQ_T4_018", "kind": "đúng", "judge": "qwen2.5-7b-g20", "faithfulness": 0.5}
+{"qid": "BQ_T4_018", "kind": "sai số", "judge": "qwen2.5-7b-g20", "faithfulness": 0.0}
+{"qid": "BQ_T4_019", "kind": "đúng", "judge": "qwen2.5-7b-g20", "faithfulness": 0.6}
+{"qid": "BQ_T4_019", "kind": "sai số", "judge": "qwen2.5-7b-g20", "faithfulness": 0.0}
+{"qid": "BQ_T4_020", "kind": "đúng", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0}
+{"qid": "BQ_T4_020", "kind": "sai số", "judge": "qwen2.5-7b-g20", "faithfulness": 0.5}

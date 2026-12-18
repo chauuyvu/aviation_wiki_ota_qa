@@ -1,0 +1,22 @@
+﻿metric,proposed_vs,n,mean_diff,ci95_low,ci95_high,p_bootstrap,p_wilcoxon,n_better,n_worse,significant_p01
+context_precision,Dense Flat RAG (B3),96,0.101389,0.076042,0.126042,0.000200,0.000000,72,7,True
+context_precision,Hybrid Flat RAG (B4),96,0.088889,0.064757,0.112331,0.000200,0.000000,68,8,True
+context_recall,Dense Flat RAG (B3),96,0.065972,0.003472,0.131944,0.046195,0.054701,16,7,False
+context_recall,Hybrid Flat RAG (B4),96,0.019097,-0.032986,0.069444,0.499550,0.532083,12,8,False
+faithfulness,Dense Flat RAG (B3),63,0.020386,-0.067641,0.109507,0.645135,0.637504,23,17,False
+faithfulness,Hybrid Flat RAG (B4),64,0.021934,-0.078032,0.121806,0.686931,0.780121,22,19,False
+answer_relevancy,Zero-Shot LLM (B1),96,0.185661,0.062479,0.304914,0.003800,0.024209,43,35,False
+answer_relevancy,Dense Flat RAG (B3),96,0.002573,-0.097491,0.101629,0.947905,0.601131,40,35,False
+answer_relevancy,Hybrid Flat RAG (B4),96,0.019378,-0.077314,0.117774,0.664334,0.771832,34,35,False
+key_fact_accuracy,Zero-Shot LLM (B1),55,0.463636,0.327273,0.596970,0.000200,0.000004,34,2,True
+key_fact_accuracy,Dense Flat RAG (B3),55,0.121212,0.024242,0.221212,0.013399,0.029868,13,3,False
+key_fact_accuracy,Hybrid Flat RAG (B4),55,0.109091,0.015152,0.209091,0.026597,0.042153,11,3,False
+hallucination,Zero-Shot LLM (B1),96,-0.354167,-0.447917,-0.250000,0.000200,0.000000,1,35,True
+hallucination,Dense Flat RAG (B3),96,0.010417,0.000000,0.031250,0.741526,0.317311,1,0,False
+hallucination,Hybrid Flat RAG (B4),96,0.010417,0.000000,0.031250,0.735726,0.317311,1,0,False
+abstained,Zero-Shot LLM (B1),96,0.187500,0.114583,0.270833,0.000200,0.000022,18,0,True
+abstained,Dense Flat RAG (B3),96,-0.052083,-0.145833,0.041667,0.348765,0.297147,9,14,False
+abstained,Hybrid Flat RAG (B4),96,-0.062500,-0.156250,0.031250,0.214379,0.179712,7,13,False
+abstained_out_of_kb,Zero-Shot LLM (B1),44,0.704545,0.568182,0.840909,0.000200,0.000000,31,0,True
+abstained_out_of_kb,Dense Flat RAG (B3),44,0.113636,-0.045455,0.272727,0.205979,0.165518,9,4,False
+abstained_out_of_kb,Hybrid Flat RAG (B4),44,0.159091,0.045455,0.295455,0.013599,0.019631,8,1,False

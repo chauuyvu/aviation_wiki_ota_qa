@@ -1,0 +1,20 @@
+\begin{table*}[t]
+\centering
+\caption{Retrieval and Error-Rate Comparison Across Baselines and Ablations ($N = 96$ queries answerable from the KB; budget of 5 pages per query; multi-hop coverage on the 20 Tier-4 queries). Bold: best value. $^\dagger$: differs from the proposed system (paired bootstrap and Wilcoxon, both $p<0.01$).}
+\label{tab:retrieval_results}
+\resizebox{\textwidth}{!}{
+\begin{tabular}{lccccccccc}
+\toprule
+\textbf{Method} & \textbf{P@1} & \textbf{R@3} & \textbf{R@5} & \textbf{MRR} & \textbf{NDCG@5} & \textbf{Cross-Air.\ Err (\%)} & \textbf{Temp.\ Err (\%)} & \textbf{Multi-Hop Cov.\ (\%)} & \textbf{Lat.\ (ms)} \\
+\midrule
+BM25 Flat RAG (B2) & 0.344$^\dagger$ & 0.599$^\dagger$ & 0.705 & 0.500$^\dagger$ & 0.587$^\dagger$ & 19.8$^\dagger$ & 4.2 & 60.0 & 1.3 \\
+Dense Flat RAG (B3) & \textbf{0.656} & 0.722 & 0.785 & 0.728 & 0.732 & \textbf{3.1} & 1.0 & 60.0 & \textbf{0.1} \\
+Hybrid Flat RAG (B4) & 0.625 & 0.748 & 0.826 & 0.725 & 0.749 & \textbf{3.1} & 2.1 & 70.0 & 1.4 \\
+\midrule
+Wiki-Enriched Flat RAG (C2) & 0.635 & 0.764 & 0.800 & 0.731 & 0.744 & \textbf{3.1} & 1.0 & 75.0 & 1.5 \\
+Semantic Tree + Wiki RAG (C1+C2) & 0.635 & \textbf{0.790} & 0.826 & 0.734 & 0.769 & 5.2 & \textbf{0.0} & 80.0 & 7.7 \\
+Proposed Semantic-Aware RAG (C1+C2+C3) & 0.635 & \textbf{0.790} & \textbf{0.856} & \textbf{0.738} & \textbf{0.778} & 5.2 & \textbf{0.0} & \textbf{85.0} & 7.8 \\
+\bottomrule
+\end{tabular}
+}
+\end{table*}

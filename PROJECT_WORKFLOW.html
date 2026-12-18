@@ -442,7 +442,7 @@
 
     <div class="checkpoint-banner">
       <div>
-        <strong>CHECKPOINT HIỆN TẠI: ĐÃ XONG Giai đoạn B (Full Semantic-Aware Hybrid RAG: E5-small + BM25 + Hybrid NLU + 1-Hop KG + Grounded LLM) → ĐANG TỚI: Giai đoạn C (Thực nghiệm 4 Tier &amp; RAGAS)</strong>
+        <strong>CHECKPOINT HIỆN TẠI: ĐÃ XONG Giai đoạn C (Thực nghiệm 4 Tier &amp; RAGAS) → ĐANG TỚI: Giai đoạn D (Đổ số liệu thật vào bài báo)</strong>
         <small>Toàn bộ 5 module C3 (<code>embeddings.py</code>, <code>nlu.py</code>, <code>kg_expander.py</code>, <code>retriever.py</code>, <code>generator.py</code>, <code>pipeline.py</code>) đã kiểm thử chạy mượt (~7.5ms/query, 0% Cross-Airline/Superseded Err trên 100 FAQ thật). Bước kế tiếp: dựng benchmark đủ 4 Tier &amp; chạy thực nghiệm đầy đủ C4.</small>
       </div>
       <button class="btn btn-primary" onclick="toggleAllKnowledge()">Hiện / Ẩn toàn bộ Kiến thức hướng dẫn</button>
@@ -767,13 +767,13 @@
       {
         id: "p_c",
         title: "Giai đoạn C — Thực nghiệm Nghiêm túc & Đánh giá C4 (Lấy số liệu thật cho Báo cáo)",
-        subtitle: "ĐANG TỚI BƯỚC NÀY — Đo đủ 3 tầng NLU → Retrieval → End-to-End QA (RAGAS + Fact Accuracy) trên bộ Benchmark 4 Tier kèm kiểm định thống kê.",
-        statusType: "now",
-        badgeText: "ĐANG TỚI · BƯỚC TIẾP THEO",
+        subtitle: "ĐÃ HOÀN THÀNH (2026-12-18) — Đo đủ 3 tầng NLU → Retrieval → End-to-End QA (RAGAS + Fact Accuracy) trên bộ Benchmark 4 Tier kèm kiểm định thống kê.",
+        statusType: "done",
+        badgeText: "ĐÃ XONG",
         tasks: [
           {
             id: "tc_1",
-            done: false,
+            done: true,
             owner: "Cả nhóm",
             title: "Xây bộ Benchmark 4 Tier từ 100 FAQ thật + câu hỏi thử thách bổ sung",
             desc: "Phân tầng 100 FAQ thật + mở rộng thêm các câu bẫy so sánh chéo Vietjet vs Sun PhuQuoc, bẫy thời gian và câu hỏi multi-hop KG (gán đủ gt_primary_ids, gt_kg_ids, gt_key_facts).",
@@ -782,30 +782,30 @@
           },
           {
             id: "tc_2",
-            done: false,
+            done: true,
             owner: "Uy",
             title: "Chạy thực nghiệm NLU & Retrieval + Kiểm định thống kê (p < 0.01)",
             desc: "Viết experiments/run_paper2_retrieval_eval.py đo Airline/Service/Fare F1, P@1, R@3, MRR, NDCG@5, Cross-Airline Err, Temporal Err, Multi-Hop Coverage, Latency + Wilcoxon / Paired Bootstrap test.",
             knowledge: "Kiến thức nền: IR Evaluation Metrics (MRR, NDCG@k), Paired Bootstrap Resampling (10,000 lần) trong scipy/numpy.",
-            note: ""
+            note: "Xong 2026-12-18 (96 câu có đáp án trong KB, results/paper2/): Proposed MRR 0.738, NDCG@5 0.778, Temporal Err 0%, Multi-Hop 85%. Chỉ hơn BM25 có ý nghĩa (p<0.01); Cross-Airline Err Tier 3 = 25% do NLU chưa xử lý câu bẫy chéo hãng."
           },
           {
             id: "tc_3",
-            done: false,
+            done: true,
             owner: "Huy",
             title: "Chạy đánh giá End-to-End QA (RAGAS + Numeric Fact Accuracy + Hallucination)",
             desc: "Viết experiments/run_paper2_e2e_rag_eval.py so sánh Zero-Shot LLM, Dense Flat RAG, Hybrid Flat RAG và Proposed trên Context Precision, Context Recall, Faithfulness, Answer Relevancy, Fact Accuracy và Hallucination Rate.",
             knowledge: "Kiến thức & thư viện: Framework RAGAS (Es et al., EACL 2024), kiểm tra tự động con số chính xác (kg, VND, phút/giờ) dựa trên Infobox.",
-            note: ""
+            note: "Xong 2026-12-18 (qwen2.5:7b, results/paper2/e2e_*): Key-Fact Accuracy Proposed 65.8% / Hybrid 54.8% / Dense 53.6% / Zero-Shot 19.4%. Chỉ hơn Zero-Shot có ý nghĩa (p<0.01). Hallucination là cận dưới, Answer Relevancy chỉ để tham khảo."
           },
           {
             id: "tc_4",
-            done: false,
+            done: true,
             owner: "Cả nhóm",
             title: "Sinh bảng LaTeX & biểu đồ chuẩn IEEE 300 DPI",
             desc: "Viết experiments/generate_paper_artifacts.py vẽ biểu đồ cột theo Tier, Ablation Study, khảo sát độ nhạy tham số alpha & tau_kg bằng matplotlib.",
             knowledge: "Công cụ: matplotlib/seaborn xuất PNG 300 DPI hoặc PDF vector để nhúng trực tiếp vào LaTeX.",
-            note: ""
+            note: "Xong 2026-12-18: results/paper2/tables (2 bảng LaTeX) và results/paper2/figures (3 biểu đồ 300 DPI). Không chỉnh alpha, tau_kg theo biểu đồ độ nhạy."
           }
         ]
       },
@@ -813,8 +813,8 @@
         id: "p_d",
         title: "Giai đoạn D — Hoàn thiện Báo cáo & Bản thảo Bài báo (Paper 1 & Paper 2)",
         subtitle: "Cập nhật toàn bộ số liệu đo thật vào LaTeX, phân tích lỗi và biên dịch PDF chuẩn IEEE.",
-        statusType: "todo",
-        badgeText: "CHƯA LÀM",
+        statusType: "now",
+        badgeText: "ĐANG TỚI · BƯỚC TIẾP THEO",
         tasks: [
           {
             id: "td_1",

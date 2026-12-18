@@ -1,0 +1,384 @@
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_VJ_002", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_VJ_003", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.8725683773577114}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_VJ_004", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.9027617042422627}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_VJ_006", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.8281379119912249}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_VJ_007", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.849555297896535}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_VJ_008", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_VJ_011", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.900508627722458}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_VJ_012", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_VJ_013", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_VJ_014", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_VJ_015", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.8656637710286524}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_VJ_016", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.8974324395978655}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_VJ_017", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_VJ_018", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.8629465707943913}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_VJ_019", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.8607011057060866}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_VJ_020", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_VJ_022", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_VJ_023", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_VJ_024", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_VJ_025", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_VJ_026", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.8823278792838392}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_VJ_028", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.9483273506096963}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_VJ_029", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.8553033715777427}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_VJ_030", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_VJ_031", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_VJ_032", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_VJ_033", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.8395825206260363}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_VJ_034", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.8658350256778657}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_VJ_035", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_VJ_039", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.8724436520571023}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_VJ_041", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_VJ_043", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.8668575210653263}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_VJ_046", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_VJ_047", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.8729914263196306}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_VJ_048", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.8876361953413764}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_VJ_049", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_SPA_005", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.8668718251275854}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_SPA_012", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_SPA_015", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.8962806933532531}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_SPA_021", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.887315653645183}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_SPA_024", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_SPA_027", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_SPA_029", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.8911687241158565}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_SPA_031", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_SPA_032", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_SPA_035", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.848159546221175}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_SPA_038", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.8237160853329814}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_SPA_042", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_SPA_043", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.8828070913724482}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_SPA_044", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_SPA_045", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.9126467160578798}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_SPA_046", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_SPA_047", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.8845286614468159}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_SPA_048", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_SPA_049", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_FAQ_SPA_050", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.897614007862131}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_T3_001", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.9245974978348149}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_T3_002", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_T3_003", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.8830280553242968}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_T3_004", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.902023264031292}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_T3_005", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_T3_006", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_T3_007", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.8852555410631011}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_T3_008", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.8629707662378655}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_T3_009", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_T3_010", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_T3_011", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_T3_012", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.8693512190780186}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_T3_013", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_T3_014", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_T3_015", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.8431071401012685}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_T3_016", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_T3_017", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_T3_018", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_T3_019", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_T3_020", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_T4_001", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.8484941217345741}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_T4_002", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.857574254442773}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_T4_003", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_T4_004", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_T4_005", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_T4_006", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_T4_007", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.8166606089494591}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_T4_008", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_T4_009", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_T4_010", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.8768157003218912}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_T4_011", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_T4_012", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.9043300653047686}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_T4_013", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_T4_014", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_T4_015", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_T4_016", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.8745350355839796}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_T4_017", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_T4_018", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_T4_019", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Zero-Shot LLM (B1)", "qid": "BQ_T4_020", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.8729138772447274}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_VJ_002", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.6666666666666666, "answer_relevancy": 0.8630410889434506}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_VJ_003", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.8, "answer_relevancy": 0.8276634877843031}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_VJ_004", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.7777777777777778, "answer_relevancy": 0.8862307222779353}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_VJ_006", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.3333333333333333, "answer_relevancy": 0.8977942005284678}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_VJ_007", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8263886046389787}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_VJ_008", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_VJ_011", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.5, "answer_relevancy": 0.8792552293234139}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_VJ_012", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_VJ_013", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8194435910043462}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_VJ_014", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.875, "answer_relevancy": 0.8036377641641524}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_VJ_015", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8881077868767684}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_VJ_016", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8965841030508818}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_VJ_017", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.6666666666666666, "answer_relevancy": 0.0}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_VJ_018", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_VJ_019", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.8, "answer_relevancy": 0.0}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_VJ_020", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.75, "answer_relevancy": 0.9612565301397817}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_VJ_022", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.6666666666666666, "answer_relevancy": 0.8304121166128852}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_VJ_023", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.0}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_VJ_024", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_VJ_025", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.5, "answer_relevancy": 0.8388364952055407}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_VJ_026", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_VJ_028", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.0, "answer_relevancy": 0.8232384642188795}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_VJ_029", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_VJ_030", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.6666666666666666, "answer_relevancy": 0.8624647418411715}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_VJ_031", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.0}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_VJ_032", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.0, "answer_relevancy": 0.8863842508165648}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_VJ_033", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_VJ_034", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_VJ_035", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8775206768063889}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_VJ_039", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8629503725145098}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_VJ_041", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.5, "answer_relevancy": 0.8531915532027774}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_VJ_043", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.3333333333333333, "answer_relevancy": 0.0}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_VJ_046", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_VJ_047", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8406505671897291}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_VJ_048", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8628136600106892}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_VJ_049", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.895046892858967}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_SPA_005", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8571815378846072}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_SPA_012", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8113051321045057}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_SPA_015", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_SPA_021", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.5, "answer_relevancy": 0.8510485137413295}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_SPA_024", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_SPA_027", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8440166260235674}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_SPA_029", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.75, "answer_relevancy": 0.8316877666317399}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_SPA_031", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_SPA_032", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8735327701502552}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_SPA_035", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.375, "answer_relevancy": 0.8424585335890047}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_SPA_038", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_SPA_042", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_SPA_043", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.2, "answer_relevancy": 0.875053550070211}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_SPA_044", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.6666666666666666, "answer_relevancy": 0.7786488175803481}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_SPA_045", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.855779724959908}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_SPA_046", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.8, "answer_relevancy": 0.0}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_SPA_047", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.875, "answer_relevancy": 0.8588008002289588}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_SPA_048", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.5, "answer_relevancy": 0.8614412505052127}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_SPA_049", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.5, "answer_relevancy": 0.0}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_FAQ_SPA_050", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8905257416051439}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_T3_001", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.75, "answer_relevancy": 0.0}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_T3_002", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_T3_003", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.5, "answer_relevancy": 0.899878365651182}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_T3_004", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.6666666666666666, "answer_relevancy": 0.0}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_T3_005", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_T3_006", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.5, "answer_relevancy": 0.8874623822093428}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_T3_007", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.0, "answer_relevancy": 0.8946784366633133}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_T3_008", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_T3_009", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8728113474190664}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_T3_010", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8647013471367446}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_T3_011", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.25, "answer_relevancy": 0.8914420612598765}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_T3_012", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.5, "answer_relevancy": 0.8900739360498622}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_T3_013", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_T3_014", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.9675891569217823}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_T3_015", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_T3_016", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_T3_017", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_T3_018", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.75, "answer_relevancy": 0.8813127428923943}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_T3_019", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.9006307160972649}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_T3_020", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_T4_001", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.5, "answer_relevancy": 0.8376164610706318}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_T4_002", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8695577851814146}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_T4_003", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.5, "answer_relevancy": 0.8912449216496077}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_T4_004", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.5, "answer_relevancy": 0.8265766687469994}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_T4_005", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8553142081303164}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_T4_006", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.5, "answer_relevancy": 0.8422781465382856}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_T4_007", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8553331573652174}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_T4_008", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.8, "answer_relevancy": 0.8414557823672411}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_T4_009", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8351220359071957}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_T4_010", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.8333333333333334, "answer_relevancy": 0.8651111246874651}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_T4_011", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.8, "answer_relevancy": 0.8400123618710439}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_T4_012", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.863566457518491}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_T4_013", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.25, "answer_relevancy": 0.8131965554664171}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_T4_014", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_T4_015", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8712100861373527}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_T4_016", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.0, "answer_relevancy": 0.8799562473796201}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_T4_017", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.5, "answer_relevancy": 0.8600970326573882}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_T4_018", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.25, "answer_relevancy": 0.0}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_T4_019", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.2, "answer_relevancy": 0.8467921446038723}
+{"system": "Dense Flat RAG (B3)", "qid": "BQ_T4_020", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8613977179740689}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_VJ_002", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_VJ_003", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.0}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_VJ_004", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.1, "answer_relevancy": 0.9074224782080588}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_VJ_006", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.3333333333333333, "answer_relevancy": 0.907882056308148}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_VJ_007", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8263886046389787}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_VJ_008", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_VJ_011", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.6666666666666666, "answer_relevancy": 0.8985257207987917}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_VJ_012", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_VJ_013", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8227198866546231}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_VJ_014", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.875, "answer_relevancy": 0.8544348393630609}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_VJ_015", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.8333333333333334, "answer_relevancy": 0.8881077868767684}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_VJ_016", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.8, "answer_relevancy": 0.8965841030508818}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_VJ_017", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.0}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_VJ_018", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.6666666666666666, "answer_relevancy": 0.8390206171344929}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_VJ_019", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_VJ_020", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8811634540847436}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_VJ_022", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.5, "answer_relevancy": 0.8471864885912054}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_VJ_023", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.0}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_VJ_024", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_VJ_025", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.5, "answer_relevancy": 0.8388364952055407}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_VJ_026", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_VJ_028", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.0, "answer_relevancy": 0.8264696319491903}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_VJ_029", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_VJ_030", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.0, "answer_relevancy": 0.0}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_VJ_031", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.0, "answer_relevancy": 0.0}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_VJ_032", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.0, "answer_relevancy": 0.886876205991332}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_VJ_033", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.75, "answer_relevancy": 0.8368696415443941}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_VJ_034", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_VJ_035", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.0, "answer_relevancy": 0.873441025712788}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_VJ_039", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.75, "answer_relevancy": 0.8590589720625981}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_VJ_041", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.5, "answer_relevancy": 0.8531915532027774}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_VJ_043", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.3333333333333333, "answer_relevancy": 0.0}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_VJ_046", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_VJ_047", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8406505671897291}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_VJ_048", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.75, "answer_relevancy": 0.8522141815677846}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_VJ_049", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8749145060438867}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_SPA_005", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.7984606288416477}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_SPA_012", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8157222494234571}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_SPA_015", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_SPA_021", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.75, "answer_relevancy": 0.891419536907351}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_SPA_024", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_SPA_027", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.75, "answer_relevancy": 0.8557348448205228}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_SPA_029", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.8, "answer_relevancy": 0.8454271203578929}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_SPA_031", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_SPA_032", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8817502649150969}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_SPA_035", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.375, "answer_relevancy": 0.8424585335890047}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_SPA_038", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_SPA_042", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_SPA_043", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.0, "answer_relevancy": 0.8716078468445193}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_SPA_044", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.8, "answer_relevancy": 0.7875338266726093}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_SPA_045", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.855779724959908}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_SPA_046", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.25, "answer_relevancy": 0.888951415671531}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_SPA_047", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.75, "answer_relevancy": 0.8588008002289588}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_SPA_048", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.5, "answer_relevancy": 0.8614412505052127}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_SPA_049", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.5, "answer_relevancy": 0.0}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_FAQ_SPA_050", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8747365937528276}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_T3_001", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.75, "answer_relevancy": 0.0}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_T3_002", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_T3_003", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.899878365651182}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_T3_004", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_T3_005", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_T3_006", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.5, "answer_relevancy": 0.8874623822093428}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_T3_007", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.9016065072385837}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_T3_008", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_T3_009", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8728113474190664}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_T3_010", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.0}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_T3_011", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.9044366726884007}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_T3_012", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.5, "answer_relevancy": 0.8900739360498622}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_T3_013", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_T3_014", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.9675891569217823}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_T3_015", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_T3_016", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_T3_017", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_T3_018", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.5, "answer_relevancy": 0.8876149121469534}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_T3_019", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.9021650753199426}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_T3_020", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_T4_001", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8376164610706318}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_T4_002", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8269400873771221}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_T4_003", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8690038293172802}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_T4_004", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.8, "answer_relevancy": 0.0}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_T4_005", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8553142081303164}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_T4_006", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.5, "answer_relevancy": 0.8422781465382856}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_T4_007", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8375458103256483}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_T4_008", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.6666666666666666, "answer_relevancy": 0.8718044508511227}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_T4_009", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.6666666666666666, "answer_relevancy": 0.8351220359071957}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_T4_010", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8556092349563283}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_T4_011", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8925968046845151}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_T4_012", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.75, "answer_relevancy": 0.9044799313855734}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_T4_013", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.6666666666666666, "answer_relevancy": 0.8131965554664171}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_T4_014", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_T4_015", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.5, "answer_relevancy": 0.862794637406497}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_T4_016", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.867661230416232}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_T4_017", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.5, "answer_relevancy": 0.8815620363644017}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_T4_018", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.25, "answer_relevancy": 0.0}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_T4_019", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.6666666666666666, "answer_relevancy": 0.8589844011463307}
+{"system": "Hybrid Flat RAG (B4)", "qid": "BQ_T4_020", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8395865245975094}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_VJ_002", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.75, "answer_relevancy": 0.0}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_VJ_003", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.42857142857142855, "answer_relevancy": 0.0}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_VJ_004", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.9074224782080588}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_VJ_006", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_VJ_007", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.0}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_VJ_008", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_VJ_011", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.5454545454545454, "answer_relevancy": 0.8994131016599324}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_VJ_012", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.8, "answer_relevancy": 0.0}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_VJ_013", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8405086811572382}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_VJ_014", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.8, "answer_relevancy": 0.8308203730405809}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_VJ_015", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.0}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_VJ_016", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8947480854665121}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_VJ_017", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.0}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_VJ_018", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.75, "answer_relevancy": 0.8219932244468187}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_VJ_019", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_VJ_020", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.6666666666666666, "answer_relevancy": 0.879959870834761}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_VJ_022", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.25, "answer_relevancy": 0.8654125806047537}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_VJ_023", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.6666666666666666, "answer_relevancy": 0.9181784510541532}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_VJ_024", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_VJ_025", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_VJ_026", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_VJ_028", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.0}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_VJ_029", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_VJ_030", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.5, "answer_relevancy": 0.8603328351972944}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_VJ_031", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_VJ_032", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.8571428571428571, "answer_relevancy": 0.0}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_VJ_033", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.5, "answer_relevancy": 0.8402943168116176}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_VJ_034", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.5, "answer_relevancy": 0.862634602995371}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_VJ_035", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8848692991784257}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_VJ_039", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8537486960224108}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_VJ_041", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.5, "answer_relevancy": 0.8531915532027774}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_VJ_043", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.3333333333333333, "answer_relevancy": 0.8697975196279042}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_VJ_046", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.0, "answer_relevancy": 0.855587249950017}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_VJ_047", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.5, "answer_relevancy": 0.8637816006746588}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_VJ_048", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8417810614650455}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_VJ_049", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.895046892858967}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_SPA_005", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.7982236626646054}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_SPA_012", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8147166498094874}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_SPA_015", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_SPA_021", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.75, "answer_relevancy": 0.891419536907351}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_SPA_024", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_SPA_027", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8644913285078011}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_SPA_029", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8331481222534506}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_SPA_031", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8869951653353777}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_SPA_032", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8643704626816456}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_SPA_035", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_SPA_038", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_SPA_042", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_SPA_043", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.4, "answer_relevancy": 0.8787981963399524}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_SPA_044", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.3333333333333333, "answer_relevancy": 0.0}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_SPA_045", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.8, "answer_relevancy": 0.858251869064178}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_SPA_046", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.0}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_SPA_047", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8618161309450318}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_SPA_048", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.8, "answer_relevancy": 0.8748369298921198}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_SPA_049", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.0}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_FAQ_SPA_050", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8905257416051439}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_T3_001", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.8333333333333334, "answer_relevancy": 0.8897976738613264}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_T3_002", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8878023802047321}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_T3_003", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.5, "answer_relevancy": 0.899878365651182}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_T3_004", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_T3_005", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.75, "answer_relevancy": 0.8810474482149284}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_T3_006", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.9211117028422285}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_T3_007", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_T3_008", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.0, "answer_relevancy": 0.8403527942802335}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_T3_009", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.9043168388059951}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_T3_010", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.0}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_T3_011", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.9044366726884007}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_T3_012", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.874001108080325}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_T3_013", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.75, "answer_relevancy": 0.0}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_T3_014", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8788363089736099}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_T3_015", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8661049360470808}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_T3_016", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.5, "answer_relevancy": 0.8838987136822674}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_T3_017", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_T3_018", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.0, "answer_relevancy": 0.8960587376077799}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_T3_019", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.0, "answer_relevancy": 0.8926998817810358}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_T3_020", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.6666666666666666, "answer_relevancy": 0.8729095471638175}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_T4_001", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8288974556102812}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_T4_002", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8269400873771221}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_T4_003", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.0, "answer_relevancy": 0.840142051513465}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_T4_004", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.7142857142857143, "answer_relevancy": 0.8218740204711965}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_T4_005", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.3333333333333333, "answer_relevancy": 0.8544484574219272}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_T4_006", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.25, "answer_relevancy": 0.0}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_T4_007", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.0}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_T4_008", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.6666666666666666, "answer_relevancy": 0.857835592235102}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_T4_009", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.3333333333333333, "answer_relevancy": 0.8051010188157186}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_T4_010", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_T4_011", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8663514756142482}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_T4_012", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.75, "answer_relevancy": 0.8888611052005825}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_T4_013", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": null, "answer_relevancy": 0.0}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_T4_014", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8887230571602931}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_T4_015", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.5, "answer_relevancy": 0.862794637406497}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_T4_016", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.5, "answer_relevancy": 0.870486392396812}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_T4_017", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.6666666666666666, "answer_relevancy": 0.8822568073952726}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_T4_018", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.75, "answer_relevancy": 0.8251284384359666}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_T4_019", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 0.2, "answer_relevancy": 0.8580185090781107}
+{"system": "Proposed Semantic-Aware RAG (C1+C2+C3)", "qid": "BQ_T4_020", "model": "qwen2.5-7b-g20", "judge": "qwen2.5-7b-g20", "faithfulness": 1.0, "answer_relevancy": 0.8395865245975094}

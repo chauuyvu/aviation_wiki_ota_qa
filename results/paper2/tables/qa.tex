@@ -1,0 +1,15 @@
+\begin{table*}[t]
+\centering
+\caption{End-to-End QA Evaluation via RAGAS and Factual Verification ($N = 96$ queries answerable from the KB; key-fact accuracy on the 55 queries with numeric facts; abstention on the 44 queries whose answer is not in the KB). Generator and RAGAS judge: Qwen2.5-7B-Instruct (Q4). Answer relevancy is indicative only: the judge scores some direct answers as noncommittal (0). Halluc.\ counts answers with a number found in no source page, a lower bound. Bold: best value. $^\dagger$: differs from the proposed system (paired bootstrap and Wilcoxon, both $p<0.01$).}
+\label{tab:qa_results}
+\begin{tabular}{lcccccccc}
+\toprule
+\textbf{Method} & \textbf{Ctx.\ P} & \textbf{Ctx.\ R} & \textbf{Faith.} & \textbf{Ans.\ Rel.} & \textbf{Fact Acc.} & \textbf{Halluc.\ (\%)} & \textbf{Abstain (\%)} & \textbf{Lat.\ (s)} \\
+\midrule
+Zero-Shot LLM (B1) & N/A & N/A & N/A & 0.383 & 0.194$^\dagger$ & 36.5$^\dagger$ & 0.0$^\dagger$ & 7.8 \\
+Dense Flat RAG (B3) & 0.225$^\dagger$ & 0.785 & 0.702 & 0.566 & 0.536 & \textbf{0.0} & 59.1 & 7.4 \\
+Hybrid Flat RAG (B4) & 0.237$^\dagger$ & 0.832 & 0.705 & 0.549 & 0.548 & \textbf{0.0} & 54.5 & \textbf{7.0} \\
+Proposed Semantic-Aware RAG (C1+C2+C3) & \textbf{0.326} & \textbf{0.851} & \textbf{0.732} & \textbf{0.568} & \textbf{0.658} & 1.0 & \textbf{70.5} & 7.8 \\
+\bottomrule
+\end{tabular}
+\end{table*}

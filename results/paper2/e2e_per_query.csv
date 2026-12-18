@@ -1,0 +1,561 @@
+﻿system,qid,tier,model,in_kb,group,abstained,latency_s,context_precision,context_recall,faithfulness,answer_relevancy,key_fact_accuracy,hallucination
+Zero-Shot LLM (B1),BQ_FAQ_VJ_001,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,False,FAQ,0.000000,6.354000,,,,,,
+Zero-Shot LLM (B1),BQ_FAQ_VJ_002,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,True,FAQ,0.000000,11.417000,,,,0.000000,,0.000000
+Zero-Shot LLM (B1),BQ_FAQ_VJ_003,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,True,FAQ,0.000000,10.643000,,,,0.872568,,0.000000
+Zero-Shot LLM (B1),BQ_FAQ_VJ_004,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,10.276000,,,,0.902762,,1.000000
+Zero-Shot LLM (B1),BQ_FAQ_VJ_005,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,4.066000,,,,,,
+Zero-Shot LLM (B1),BQ_FAQ_VJ_006,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,4.031000,,,,0.828138,0.000000,0.000000
+Zero-Shot LLM (B1),BQ_FAQ_VJ_007,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,14.192000,,,,0.849555,0.000000,1.000000
+Zero-Shot LLM (B1),BQ_FAQ_VJ_008,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,6.341000,,,,0.000000,,0.000000
+Zero-Shot LLM (B1),BQ_FAQ_VJ_009,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,2.070000,,,,,,
+Zero-Shot LLM (B1),BQ_FAQ_VJ_010,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,14.332000,,,,,,
+Zero-Shot LLM (B1),BQ_FAQ_VJ_011,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,12.433000,,,,0.900509,,0.000000
+Zero-Shot LLM (B1),BQ_FAQ_VJ_012,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,12.071000,,,,0.000000,,1.000000
+Zero-Shot LLM (B1),BQ_FAQ_VJ_013,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,12.247000,,,,0.000000,0.000000,0.000000
+Zero-Shot LLM (B1),BQ_FAQ_VJ_014,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,9.723000,,,,0.000000,0.333333,1.000000
+Zero-Shot LLM (B1),BQ_FAQ_VJ_015,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,9.513000,,,,0.865664,0.000000,0.000000
+Zero-Shot LLM (B1),BQ_FAQ_VJ_016,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,11.993000,,,,0.897432,1.000000,0.000000
+Zero-Shot LLM (B1),BQ_FAQ_VJ_017,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,11.536000,,,,0.000000,0.000000,0.000000
+Zero-Shot LLM (B1),BQ_FAQ_VJ_018,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,12.384000,,,,0.862947,,0.000000
+Zero-Shot LLM (B1),BQ_FAQ_VJ_019,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,10.424000,,,,0.860701,0.000000,0.000000
+Zero-Shot LLM (B1),BQ_FAQ_VJ_020,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,4.879000,,,,0.000000,1.000000,0.000000
+Zero-Shot LLM (B1),BQ_FAQ_VJ_021,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,7.592000,,,,,,
+Zero-Shot LLM (B1),BQ_FAQ_VJ_022,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,True,FAQ,0.000000,5.229000,,,,0.000000,0.000000,1.000000
+Zero-Shot LLM (B1),BQ_FAQ_VJ_023,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,8.189000,,,,0.000000,,0.000000
+Zero-Shot LLM (B1),BQ_FAQ_VJ_024,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,True,FAQ,0.000000,4.696000,,,,0.000000,,0.000000
+Zero-Shot LLM (B1),BQ_FAQ_VJ_025,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,6.733000,,,,0.000000,,0.000000
+Zero-Shot LLM (B1),BQ_FAQ_VJ_026,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,5.219000,,,,0.882328,,0.000000
+Zero-Shot LLM (B1),BQ_FAQ_VJ_027,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,5.798000,,,,,,
+Zero-Shot LLM (B1),BQ_FAQ_VJ_028,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,4.227000,,,,0.948327,,0.000000
+Zero-Shot LLM (B1),BQ_FAQ_VJ_029,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,True,FAQ,0.000000,4.827000,,,,0.855303,,0.000000
+Zero-Shot LLM (B1),BQ_FAQ_VJ_030,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,7.889000,,,,0.000000,0.000000,1.000000
+Zero-Shot LLM (B1),BQ_FAQ_VJ_031,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,5.843000,,,,0.000000,,0.000000
+Zero-Shot LLM (B1),BQ_FAQ_VJ_032,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,True,FAQ,0.000000,7.139000,,,,0.000000,0.000000,0.000000
+Zero-Shot LLM (B1),BQ_FAQ_VJ_033,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,11.545000,,,,0.839583,,0.000000
+Zero-Shot LLM (B1),BQ_FAQ_VJ_034,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,True,FAQ,0.000000,9.846000,,,,0.865835,,1.000000
+Zero-Shot LLM (B1),BQ_FAQ_VJ_035,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,5.504000,,,,0.000000,0.000000,0.000000
+Zero-Shot LLM (B1),BQ_FAQ_VJ_036,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,5.506000,,,,,,
+Zero-Shot LLM (B1),BQ_FAQ_VJ_037,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,7.110000,,,,,,
+Zero-Shot LLM (B1),BQ_FAQ_VJ_038,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,4.794000,,,,,,
+Zero-Shot LLM (B1),BQ_FAQ_VJ_039,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,12.194000,,,,0.872444,1.000000,0.000000
+Zero-Shot LLM (B1),BQ_FAQ_VJ_040,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,13.854000,,,,,,
+Zero-Shot LLM (B1),BQ_FAQ_VJ_041,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,True,FAQ,0.000000,10.915000,,,,0.000000,,1.000000
+Zero-Shot LLM (B1),BQ_FAQ_VJ_042,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,5.296000,,,,,,
+Zero-Shot LLM (B1),BQ_FAQ_VJ_043,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,12.596000,,,,0.866858,,0.000000
+Zero-Shot LLM (B1),BQ_FAQ_VJ_044,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,8.581000,,,,,,
+Zero-Shot LLM (B1),BQ_FAQ_VJ_045,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,4.293000,,,,,,
+Zero-Shot LLM (B1),BQ_FAQ_VJ_046,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,5.558000,,,,0.000000,,0.000000
+Zero-Shot LLM (B1),BQ_FAQ_VJ_047,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,True,FAQ,0.000000,5.681000,,,,0.872991,0.000000,0.000000
+Zero-Shot LLM (B1),BQ_FAQ_VJ_048,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,7.532000,,,,0.887636,,0.000000
+Zero-Shot LLM (B1),BQ_FAQ_VJ_049,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,4.134000,,,,0.000000,0.000000,1.000000
+Zero-Shot LLM (B1),BQ_FAQ_VJ_050,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,False,FAQ,0.000000,5.721000,,,,,,
+Zero-Shot LLM (B1),BQ_FAQ_SPA_001,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,8.488000,,,,,,
+Zero-Shot LLM (B1),BQ_FAQ_SPA_002,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,5.167000,,,,,,
+Zero-Shot LLM (B1),BQ_FAQ_SPA_003,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,6.817000,,,,,,
+Zero-Shot LLM (B1),BQ_FAQ_SPA_004,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,False,FAQ,0.000000,10.455000,,,,,,
+Zero-Shot LLM (B1),BQ_FAQ_SPA_005,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,13.424000,,,,0.866872,,1.000000
+Zero-Shot LLM (B1),BQ_FAQ_SPA_006,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,12.280000,,,,,,
+Zero-Shot LLM (B1),BQ_FAQ_SPA_007,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,False,FAQ,0.000000,5.845000,,,,,,
+Zero-Shot LLM (B1),BQ_FAQ_SPA_008,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,False,FAQ,0.000000,5.847000,,,,,,
+Zero-Shot LLM (B1),BQ_FAQ_SPA_009,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,6.086000,,,,,,
+Zero-Shot LLM (B1),BQ_FAQ_SPA_010,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,12.240000,,,,,,
+Zero-Shot LLM (B1),BQ_FAQ_SPA_011,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,10.253000,,,,,,
+Zero-Shot LLM (B1),BQ_FAQ_SPA_012,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,True,FAQ,0.000000,6.735000,,,,0.000000,0.000000,0.000000
+Zero-Shot LLM (B1),BQ_FAQ_SPA_013,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,9.783000,,,,,,
+Zero-Shot LLM (B1),BQ_FAQ_SPA_014,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,3.060000,,,,,,
+Zero-Shot LLM (B1),BQ_FAQ_SPA_015,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,True,FAQ,0.000000,10.862000,,,,0.896281,0.000000,0.000000
+Zero-Shot LLM (B1),BQ_FAQ_SPA_016,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,7.921000,,,,,,
+Zero-Shot LLM (B1),BQ_FAQ_SPA_017,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,False,FAQ,0.000000,7.574000,,,,,,
+Zero-Shot LLM (B1),BQ_FAQ_SPA_018,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,7.716000,,,,,,
+Zero-Shot LLM (B1),BQ_FAQ_SPA_019,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,9.841000,,,,,,
+Zero-Shot LLM (B1),BQ_FAQ_SPA_020,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,11.748000,,,,,,
+Zero-Shot LLM (B1),BQ_FAQ_SPA_021,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,3.258000,,,,0.887316,,0.000000
+Zero-Shot LLM (B1),BQ_FAQ_SPA_022,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,12.681000,,,,,,
+Zero-Shot LLM (B1),BQ_FAQ_SPA_023,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,False,FAQ,0.000000,12.315000,,,,,,
+Zero-Shot LLM (B1),BQ_FAQ_SPA_024,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,4.397000,,,,0.000000,,0.000000
+Zero-Shot LLM (B1),BQ_FAQ_SPA_025,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,False,FAQ,0.000000,9.383000,,,,,,
+Zero-Shot LLM (B1),BQ_FAQ_SPA_026,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,14.473000,,,,,,
+Zero-Shot LLM (B1),BQ_FAQ_SPA_027,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,7.037000,,,,0.000000,0.000000,1.000000
+Zero-Shot LLM (B1),BQ_FAQ_SPA_028,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,13.456000,,,,,,
+Zero-Shot LLM (B1),BQ_FAQ_SPA_029,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,10.842000,,,,0.891169,,0.000000
+Zero-Shot LLM (B1),BQ_FAQ_SPA_030,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,False,FAQ,0.000000,5.211000,,,,,,
+Zero-Shot LLM (B1),BQ_FAQ_SPA_031,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,6.604000,,,,0.000000,,0.000000
+Zero-Shot LLM (B1),BQ_FAQ_SPA_032,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,7.961000,,,,0.000000,,0.000000
+Zero-Shot LLM (B1),BQ_FAQ_SPA_033,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,5.767000,,,,,,
+Zero-Shot LLM (B1),BQ_FAQ_SPA_034,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,8.830000,,,,,,
+Zero-Shot LLM (B1),BQ_FAQ_SPA_035,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,True,FAQ,0.000000,14.222000,,,,0.848160,,0.000000
+Zero-Shot LLM (B1),BQ_FAQ_SPA_036,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,5.501000,,,,,,
+Zero-Shot LLM (B1),BQ_FAQ_SPA_037,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,7.395000,,,,,,
+Zero-Shot LLM (B1),BQ_FAQ_SPA_038,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,4.982000,,,,0.823716,,0.000000
+Zero-Shot LLM (B1),BQ_FAQ_SPA_039,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,10.552000,,,,,,
+Zero-Shot LLM (B1),BQ_FAQ_SPA_040,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,False,FAQ,0.000000,6.286000,,,,,,
+Zero-Shot LLM (B1),BQ_FAQ_SPA_041,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,4.750000,,,,,,
+Zero-Shot LLM (B1),BQ_FAQ_SPA_042,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,6.421000,,,,0.000000,,0.000000
+Zero-Shot LLM (B1),BQ_FAQ_SPA_043,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,11.033000,,,,0.882807,,0.000000
+Zero-Shot LLM (B1),BQ_FAQ_SPA_044,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,6.917000,,,,0.000000,,0.000000
+Zero-Shot LLM (B1),BQ_FAQ_SPA_045,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,6.260000,,,,0.912647,,0.000000
+Zero-Shot LLM (B1),BQ_FAQ_SPA_046,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,5.420000,,,,0.000000,,0.000000
+Zero-Shot LLM (B1),BQ_FAQ_SPA_047,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,8.989000,,,,0.884529,,1.000000
+Zero-Shot LLM (B1),BQ_FAQ_SPA_048,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,3.426000,,,,0.000000,,0.000000
+Zero-Shot LLM (B1),BQ_FAQ_SPA_049,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,5.688000,,,,0.000000,0.000000,1.000000
+Zero-Shot LLM (B1),BQ_FAQ_SPA_050,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,16.547000,,,,0.897614,,0.000000
+Zero-Shot LLM (B1),BQ_T3_001,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,9.795000,,,,0.924597,0.500000,1.000000
+Zero-Shot LLM (B1),BQ_T3_002,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,4.268000,,,,0.000000,0.000000,0.000000
+Zero-Shot LLM (B1),BQ_T3_003,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,3.826000,,,,0.883028,0.000000,1.000000
+Zero-Shot LLM (B1),BQ_T3_004,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,7.931000,,,,0.902023,0.000000,1.000000
+Zero-Shot LLM (B1),BQ_T3_005,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,6.248000,,,,0.000000,0.000000,1.000000
+Zero-Shot LLM (B1),BQ_T3_006,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,7.993000,,,,0.000000,0.000000,1.000000
+Zero-Shot LLM (B1),BQ_T3_007,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,7.668000,,,,0.885256,0.000000,1.000000
+Zero-Shot LLM (B1),BQ_T3_008,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,1.849000,,,,0.862971,0.000000,0.000000
+Zero-Shot LLM (B1),BQ_T3_009,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,3.921000,,,,0.000000,,0.000000
+Zero-Shot LLM (B1),BQ_T3_010,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,5.128000,,,,0.000000,0.000000,1.000000
+Zero-Shot LLM (B1),BQ_T3_011,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,12.801000,,,,0.000000,0.000000,1.000000
+Zero-Shot LLM (B1),BQ_T3_012,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,2.234000,,,,0.869351,0.000000,1.000000
+Zero-Shot LLM (B1),BQ_T3_013,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,6.167000,,,,0.000000,0.000000,1.000000
+Zero-Shot LLM (B1),BQ_T3_014,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,5.643000,,,,0.000000,0.000000,0.000000
+Zero-Shot LLM (B1),BQ_T3_015,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,5.707000,,,,0.843107,0.000000,0.000000
+Zero-Shot LLM (B1),BQ_T3_016,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,4.919000,,,,0.000000,0.000000,0.000000
+Zero-Shot LLM (B1),BQ_T3_017,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,2.846000,,,,0.000000,0.000000,0.000000
+Zero-Shot LLM (B1),BQ_T3_018,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,7.572000,,,,0.000000,0.000000,1.000000
+Zero-Shot LLM (B1),BQ_T3_019,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,10.019000,,,,0.000000,1.000000,0.000000
+Zero-Shot LLM (B1),BQ_T3_020,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,6.953000,,,,0.000000,,0.000000
+Zero-Shot LLM (B1),BQ_T4_001,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,4.905000,,,,0.848494,1.000000,0.000000
+Zero-Shot LLM (B1),BQ_T4_002,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,6.705000,,,,0.857574,1.000000,0.000000
+Zero-Shot LLM (B1),BQ_T4_003,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,5.333000,,,,0.000000,0.000000,1.000000
+Zero-Shot LLM (B1),BQ_T4_004,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,8.750000,,,,0.000000,0.500000,1.000000
+Zero-Shot LLM (B1),BQ_T4_005,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,6.538000,,,,0.000000,0.000000,1.000000
+Zero-Shot LLM (B1),BQ_T4_006,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,11.588000,,,,0.000000,0.000000,0.000000
+Zero-Shot LLM (B1),BQ_T4_007,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,8.148000,,,,0.816661,0.000000,1.000000
+Zero-Shot LLM (B1),BQ_T4_008,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,5.971000,,,,0.000000,,1.000000
+Zero-Shot LLM (B1),BQ_T4_009,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,4.331000,,,,0.000000,,0.000000
+Zero-Shot LLM (B1),BQ_T4_010,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,12.687000,,,,0.876816,1.000000,0.000000
+Zero-Shot LLM (B1),BQ_T4_011,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,9.157000,,,,0.000000,1.000000,1.000000
+Zero-Shot LLM (B1),BQ_T4_012,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,16.503000,,,,0.904330,0.000000,0.000000
+Zero-Shot LLM (B1),BQ_T4_013,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,3.443000,,,,0.000000,,0.000000
+Zero-Shot LLM (B1),BQ_T4_014,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,7.528000,,,,0.000000,0.000000,1.000000
+Zero-Shot LLM (B1),BQ_T4_015,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,5.203000,,,,0.000000,0.000000,1.000000
+Zero-Shot LLM (B1),BQ_T4_016,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,6.749000,,,,0.874535,0.000000,1.000000
+Zero-Shot LLM (B1),BQ_T4_017,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,8.803000,,,,0.000000,0.000000,1.000000
+Zero-Shot LLM (B1),BQ_T4_018,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,6.066000,,,,0.000000,0.000000,0.000000
+Zero-Shot LLM (B1),BQ_T4_019,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,10.184000,,,,0.000000,0.333333,1.000000
+Zero-Shot LLM (B1),BQ_T4_020,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,3.742000,,,,0.872914,1.000000,0.000000
+Dense Flat RAG (B3),BQ_FAQ_VJ_001,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,False,FAQ,1.000000,15.433000,,,,,,
+Dense Flat RAG (B3),BQ_FAQ_VJ_002,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,True,FAQ,0.000000,11.189000,0.200000,0.500000,0.666667,0.863041,,0.000000
+Dense Flat RAG (B3),BQ_FAQ_VJ_003,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,True,FAQ,0.000000,12.355000,0.200000,0.500000,0.800000,0.827663,,0.000000
+Dense Flat RAG (B3),BQ_FAQ_VJ_004,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,16.460000,0.200000,1.000000,0.777778,0.886231,,0.000000
+Dense Flat RAG (B3),BQ_FAQ_VJ_005,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,5.393000,,,,,,
+Dense Flat RAG (B3),BQ_FAQ_VJ_006,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,6.797000,0.200000,0.500000,0.333333,0.897794,0.000000,0.000000
+Dense Flat RAG (B3),BQ_FAQ_VJ_007,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,3.401000,0.200000,0.500000,1.000000,0.826389,0.000000,0.000000
+Dense Flat RAG (B3),BQ_FAQ_VJ_008,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,1.000000,3.010000,0.000000,0.000000,,0.000000,,0.000000
+Dense Flat RAG (B3),BQ_FAQ_VJ_009,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,3.577000,,,,,,
+Dense Flat RAG (B3),BQ_FAQ_VJ_010,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,16.389000,,,,,,
+Dense Flat RAG (B3),BQ_FAQ_VJ_011,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,25.637000,0.000000,0.000000,0.500000,0.879255,,0.000000
+Dense Flat RAG (B3),BQ_FAQ_VJ_012,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,1.000000,4.616000,0.000000,0.000000,,0.000000,,0.000000
+Dense Flat RAG (B3),BQ_FAQ_VJ_013,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,9.171000,0.400000,1.000000,1.000000,0.819444,0.000000,0.000000
+Dense Flat RAG (B3),BQ_FAQ_VJ_014,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,10.869000,0.000000,0.000000,0.875000,0.803638,0.666667,0.000000
+Dense Flat RAG (B3),BQ_FAQ_VJ_015,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,8.085000,0.200000,1.000000,1.000000,0.888108,1.000000,0.000000
+Dense Flat RAG (B3),BQ_FAQ_VJ_016,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,12.228000,0.200000,1.000000,1.000000,0.896584,1.000000,0.000000
+Dense Flat RAG (B3),BQ_FAQ_VJ_017,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,5.844000,0.200000,1.000000,0.666667,0.000000,1.000000,0.000000
+Dense Flat RAG (B3),BQ_FAQ_VJ_018,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,1.000000,2.800000,0.000000,0.000000,,0.000000,,0.000000
+Dense Flat RAG (B3),BQ_FAQ_VJ_019,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,4.714000,0.200000,1.000000,0.800000,0.000000,0.000000,0.000000
+Dense Flat RAG (B3),BQ_FAQ_VJ_020,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,10.018000,0.200000,1.000000,0.750000,0.961257,1.000000,0.000000
+Dense Flat RAG (B3),BQ_FAQ_VJ_021,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,3.162000,,,,,,
+Dense Flat RAG (B3),BQ_FAQ_VJ_022,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,True,FAQ,0.000000,6.471000,0.200000,1.000000,0.666667,0.830412,0.000000,0.000000
+Dense Flat RAG (B3),BQ_FAQ_VJ_023,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,5.391000,0.200000,1.000000,1.000000,0.000000,,0.000000
+Dense Flat RAG (B3),BQ_FAQ_VJ_024,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,True,FAQ,1.000000,2.683000,0.200000,1.000000,,0.000000,,0.000000
+Dense Flat RAG (B3),BQ_FAQ_VJ_025,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,5.932000,0.400000,1.000000,0.500000,0.838836,,0.000000
+Dense Flat RAG (B3),BQ_FAQ_VJ_026,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,1.000000,2.568000,0.200000,0.500000,,0.000000,,0.000000
+Dense Flat RAG (B3),BQ_FAQ_VJ_027,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,2.887000,,,,,,
+Dense Flat RAG (B3),BQ_FAQ_VJ_028,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,5.312000,0.200000,1.000000,0.000000,0.823238,,0.000000
+Dense Flat RAG (B3),BQ_FAQ_VJ_029,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,True,FAQ,1.000000,2.593000,0.200000,1.000000,,0.000000,,0.000000
+Dense Flat RAG (B3),BQ_FAQ_VJ_030,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,8.294000,0.200000,1.000000,0.666667,0.862465,1.000000,0.000000
+Dense Flat RAG (B3),BQ_FAQ_VJ_031,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,6.282000,0.200000,1.000000,1.000000,0.000000,,0.000000
+Dense Flat RAG (B3),BQ_FAQ_VJ_032,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,True,FAQ,0.000000,4.890000,0.200000,1.000000,0.000000,0.886384,0.000000,0.000000
+Dense Flat RAG (B3),BQ_FAQ_VJ_033,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,1.000000,2.914000,0.000000,0.000000,,0.000000,,0.000000
+Dense Flat RAG (B3),BQ_FAQ_VJ_034,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,True,FAQ,1.000000,3.258000,0.000000,0.000000,,0.000000,,0.000000
+Dense Flat RAG (B3),BQ_FAQ_VJ_035,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,4.846000,0.400000,1.000000,1.000000,0.877521,0.333333,0.000000
+Dense Flat RAG (B3),BQ_FAQ_VJ_036,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,6.884000,,,,,,
+Dense Flat RAG (B3),BQ_FAQ_VJ_037,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,7.787000,,,,,,
+Dense Flat RAG (B3),BQ_FAQ_VJ_038,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,5.739000,,,,,,
+Dense Flat RAG (B3),BQ_FAQ_VJ_039,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,13.219000,0.400000,1.000000,1.000000,0.862950,1.000000,0.000000
+Dense Flat RAG (B3),BQ_FAQ_VJ_040,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,16.114000,,,,,,
+Dense Flat RAG (B3),BQ_FAQ_VJ_041,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,True,FAQ,0.000000,6.102000,0.200000,1.000000,0.500000,0.853192,,0.000000
+Dense Flat RAG (B3),BQ_FAQ_VJ_042,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,5.270000,,,,,,
+Dense Flat RAG (B3),BQ_FAQ_VJ_043,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,8.757000,0.200000,1.000000,0.333333,0.000000,,0.000000
+Dense Flat RAG (B3),BQ_FAQ_VJ_044,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,10.758000,,,,,,
+Dense Flat RAG (B3),BQ_FAQ_VJ_045,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,3.303000,,,,,,
+Dense Flat RAG (B3),BQ_FAQ_VJ_046,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,1.000000,7.283000,0.200000,1.000000,,0.000000,,0.000000
+Dense Flat RAG (B3),BQ_FAQ_VJ_047,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,True,FAQ,0.000000,9.205000,0.200000,1.000000,1.000000,0.840651,0.500000,0.000000
+Dense Flat RAG (B3),BQ_FAQ_VJ_048,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,18.716000,0.000000,0.000000,1.000000,0.862814,,0.000000
+Dense Flat RAG (B3),BQ_FAQ_VJ_049,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,5.600000,0.200000,1.000000,1.000000,0.895047,1.000000,0.000000
+Dense Flat RAG (B3),BQ_FAQ_VJ_050,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,False,FAQ,1.000000,4.064000,,,,,,
+Dense Flat RAG (B3),BQ_FAQ_SPA_001,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,8.627000,,,,,,
+Dense Flat RAG (B3),BQ_FAQ_SPA_002,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,4.599000,,,,,,
+Dense Flat RAG (B3),BQ_FAQ_SPA_003,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,9.879000,,,,,,
+Dense Flat RAG (B3),BQ_FAQ_SPA_004,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,False,FAQ,0.000000,6.449000,,,,,,
+Dense Flat RAG (B3),BQ_FAQ_SPA_005,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,9.201000,0.200000,0.333333,1.000000,0.857182,,0.000000
+Dense Flat RAG (B3),BQ_FAQ_SPA_006,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,8.774000,,,,,,
+Dense Flat RAG (B3),BQ_FAQ_SPA_007,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,False,FAQ,1.000000,2.896000,,,,,,
+Dense Flat RAG (B3),BQ_FAQ_SPA_008,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,False,FAQ,0.000000,16.883000,,,,,,
+Dense Flat RAG (B3),BQ_FAQ_SPA_009,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,2.591000,,,,,,
+Dense Flat RAG (B3),BQ_FAQ_SPA_010,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,2.870000,,,,,,
+Dense Flat RAG (B3),BQ_FAQ_SPA_011,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,2.848000,,,,,,
+Dense Flat RAG (B3),BQ_FAQ_SPA_012,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,True,FAQ,0.000000,5.570000,0.600000,1.000000,1.000000,0.811305,0.000000,0.000000
+Dense Flat RAG (B3),BQ_FAQ_SPA_013,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,2.517000,,,,,,
+Dense Flat RAG (B3),BQ_FAQ_SPA_014,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,2.840000,,,,,,
+Dense Flat RAG (B3),BQ_FAQ_SPA_015,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,True,FAQ,1.000000,2.749000,0.200000,0.500000,,0.000000,0.000000,0.000000
+Dense Flat RAG (B3),BQ_FAQ_SPA_016,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,2.454000,,,,,,
+Dense Flat RAG (B3),BQ_FAQ_SPA_017,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,False,FAQ,0.000000,9.002000,,,,,,
+Dense Flat RAG (B3),BQ_FAQ_SPA_018,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,3.043000,,,,,,
+Dense Flat RAG (B3),BQ_FAQ_SPA_019,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,3.255000,,,,,,
+Dense Flat RAG (B3),BQ_FAQ_SPA_020,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,2.801000,,,,,,
+Dense Flat RAG (B3),BQ_FAQ_SPA_021,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,9.597000,0.200000,1.000000,0.500000,0.851049,,0.000000
+Dense Flat RAG (B3),BQ_FAQ_SPA_022,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,18.925000,,,,,,
+Dense Flat RAG (B3),BQ_FAQ_SPA_023,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,False,FAQ,1.000000,2.563000,,,,,,
+Dense Flat RAG (B3),BQ_FAQ_SPA_024,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,1.000000,2.580000,0.400000,1.000000,,0.000000,,0.000000
+Dense Flat RAG (B3),BQ_FAQ_SPA_025,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,False,FAQ,0.000000,12.975000,,,,,,
+Dense Flat RAG (B3),BQ_FAQ_SPA_026,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,9.191000,,,,,,
+Dense Flat RAG (B3),BQ_FAQ_SPA_027,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,4.955000,0.400000,1.000000,1.000000,0.844017,0.500000,0.000000
+Dense Flat RAG (B3),BQ_FAQ_SPA_028,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,2.415000,,,,,,
+Dense Flat RAG (B3),BQ_FAQ_SPA_029,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,8.447000,0.400000,1.000000,0.750000,0.831688,,0.000000
+Dense Flat RAG (B3),BQ_FAQ_SPA_030,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,False,FAQ,1.000000,2.500000,,,,,,
+Dense Flat RAG (B3),BQ_FAQ_SPA_031,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,1.000000,4.814000,0.200000,1.000000,,0.000000,,0.000000
+Dense Flat RAG (B3),BQ_FAQ_SPA_032,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,12.252000,0.200000,1.000000,1.000000,0.873533,,0.000000
+Dense Flat RAG (B3),BQ_FAQ_SPA_033,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,2.531000,,,,,,
+Dense Flat RAG (B3),BQ_FAQ_SPA_034,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,15.358000,,,,,,
+Dense Flat RAG (B3),BQ_FAQ_SPA_035,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,True,FAQ,0.000000,11.919000,0.200000,1.000000,0.375000,0.842459,,0.000000
+Dense Flat RAG (B3),BQ_FAQ_SPA_036,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,4.629000,,,,,,
+Dense Flat RAG (B3),BQ_FAQ_SPA_037,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,2.567000,,,,,,
+Dense Flat RAG (B3),BQ_FAQ_SPA_038,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,1.000000,3.990000,0.200000,1.000000,,0.000000,,0.000000
+Dense Flat RAG (B3),BQ_FAQ_SPA_039,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,9.439000,,,,,,
+Dense Flat RAG (B3),BQ_FAQ_SPA_040,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,False,FAQ,1.000000,2.688000,,,,,,
+Dense Flat RAG (B3),BQ_FAQ_SPA_041,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,7.872000,,,,,,
+Dense Flat RAG (B3),BQ_FAQ_SPA_042,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,1.000000,2.493000,0.200000,1.000000,,0.000000,,0.000000
+Dense Flat RAG (B3),BQ_FAQ_SPA_043,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,8.770000,0.200000,1.000000,0.200000,0.875054,,0.000000
+Dense Flat RAG (B3),BQ_FAQ_SPA_044,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,6.168000,0.200000,1.000000,0.666667,0.778649,,0.000000
+Dense Flat RAG (B3),BQ_FAQ_SPA_045,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,6.354000,0.200000,1.000000,,0.855780,,0.000000
+Dense Flat RAG (B3),BQ_FAQ_SPA_046,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,9.387000,0.200000,1.000000,0.800000,0.000000,,0.000000
+Dense Flat RAG (B3),BQ_FAQ_SPA_047,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,15.824000,0.200000,1.000000,0.875000,0.858801,,0.000000
+Dense Flat RAG (B3),BQ_FAQ_SPA_048,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,6.818000,0.200000,1.000000,0.500000,0.861441,,0.000000
+Dense Flat RAG (B3),BQ_FAQ_SPA_049,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,4.656000,0.200000,1.000000,0.500000,0.000000,1.000000,0.000000
+Dense Flat RAG (B3),BQ_FAQ_SPA_050,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,15.875000,0.200000,1.000000,1.000000,0.890526,,0.000000
+Dense Flat RAG (B3),BQ_T3_001,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,10.289000,0.200000,0.500000,0.750000,0.000000,1.000000,0.000000
+Dense Flat RAG (B3),BQ_T3_002,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,1.000000,6.110000,0.200000,0.500000,,0.000000,0.000000,0.000000
+Dense Flat RAG (B3),BQ_T3_003,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,6.152000,0.400000,1.000000,0.500000,0.899878,1.000000,0.000000
+Dense Flat RAG (B3),BQ_T3_004,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,6.938000,0.400000,1.000000,0.666667,0.000000,0.500000,0.000000
+Dense Flat RAG (B3),BQ_T3_005,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,1.000000,2.451000,0.200000,0.500000,,0.000000,0.000000,0.000000
+Dense Flat RAG (B3),BQ_T3_006,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,5.235000,0.200000,0.500000,0.500000,0.887462,0.333333,0.000000
+Dense Flat RAG (B3),BQ_T3_007,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,7.429000,0.400000,1.000000,0.000000,0.894678,0.500000,0.000000
+Dense Flat RAG (B3),BQ_T3_008,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,1.000000,3.567000,0.000000,0.000000,,0.000000,0.000000,0.000000
+Dense Flat RAG (B3),BQ_T3_009,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,6.687000,0.200000,1.000000,1.000000,0.872811,,0.000000
+Dense Flat RAG (B3),BQ_T3_010,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,5.946000,0.200000,1.000000,1.000000,0.864701,1.000000,0.000000
+Dense Flat RAG (B3),BQ_T3_011,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,8.026000,0.000000,0.000000,0.250000,0.891442,0.000000,0.000000
+Dense Flat RAG (B3),BQ_T3_012,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,7.661000,0.200000,1.000000,0.500000,0.890074,1.000000,0.000000
+Dense Flat RAG (B3),BQ_T3_013,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,1.000000,2.850000,0.200000,1.000000,,0.000000,0.000000,0.000000
+Dense Flat RAG (B3),BQ_T3_014,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,5.397000,0.200000,1.000000,1.000000,0.967589,1.000000,0.000000
+Dense Flat RAG (B3),BQ_T3_015,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,1.000000,2.852000,0.200000,1.000000,,0.000000,0.000000,0.000000
+Dense Flat RAG (B3),BQ_T3_016,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,1.000000,5.291000,0.200000,1.000000,,0.000000,0.000000,0.000000
+Dense Flat RAG (B3),BQ_T3_017,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,1.000000,2.610000,0.200000,1.000000,,0.000000,0.000000,0.000000
+Dense Flat RAG (B3),BQ_T3_018,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,8.442000,0.200000,1.000000,0.750000,0.881313,1.000000,0.000000
+Dense Flat RAG (B3),BQ_T3_019,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,6.340000,0.200000,1.000000,1.000000,0.900631,1.000000,0.000000
+Dense Flat RAG (B3),BQ_T3_020,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,1.000000,6.983000,0.200000,1.000000,,0.000000,,0.000000
+Dense Flat RAG (B3),BQ_T4_001,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,8.580000,0.400000,1.000000,0.500000,0.837616,1.000000,0.000000
+Dense Flat RAG (B3),BQ_T4_002,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,5.063000,0.400000,1.000000,1.000000,0.869558,0.000000,0.000000
+Dense Flat RAG (B3),BQ_T4_003,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,7.003000,0.400000,1.000000,0.500000,0.891245,1.000000,0.000000
+Dense Flat RAG (B3),BQ_T4_004,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,5.258000,0.400000,1.000000,0.500000,0.826577,1.000000,0.000000
+Dense Flat RAG (B3),BQ_T4_005,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,5.572000,0.400000,1.000000,1.000000,0.855314,1.000000,0.000000
+Dense Flat RAG (B3),BQ_T4_006,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,7.585000,0.400000,1.000000,0.500000,0.842278,0.000000,0.000000
+Dense Flat RAG (B3),BQ_T4_007,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,8.167000,0.400000,1.000000,1.000000,0.855333,1.000000,0.000000
+Dense Flat RAG (B3),BQ_T4_008,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,12.647000,0.200000,0.500000,0.800000,0.841456,,0.000000
+Dense Flat RAG (B3),BQ_T4_009,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,5.743000,0.400000,1.000000,1.000000,0.835122,,0.000000
+Dense Flat RAG (B3),BQ_T4_010,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,11.397000,0.200000,0.500000,0.833333,0.865111,1.000000,0.000000
+Dense Flat RAG (B3),BQ_T4_011,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,8.992000,0.000000,0.000000,0.800000,0.840012,0.500000,0.000000
+Dense Flat RAG (B3),BQ_T4_012,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,8.557000,0.400000,1.000000,1.000000,0.863566,1.000000,0.000000
+Dense Flat RAG (B3),BQ_T4_013,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,14.390000,0.200000,0.500000,0.250000,0.813197,,0.000000
+Dense Flat RAG (B3),BQ_T4_014,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,1.000000,5.739000,0.000000,0.000000,,0.000000,0.000000,0.000000
+Dense Flat RAG (B3),BQ_T4_015,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,5.334000,0.200000,0.500000,1.000000,0.871210,1.000000,0.000000
+Dense Flat RAG (B3),BQ_T4_016,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,5.071000,0.200000,0.500000,0.000000,0.879956,0.500000,0.000000
+Dense Flat RAG (B3),BQ_T4_017,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,8.024000,0.400000,1.000000,0.500000,0.860097,0.500000,0.000000
+Dense Flat RAG (B3),BQ_T4_018,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,12.061000,0.400000,1.000000,0.250000,0.000000,1.000000,0.000000
+Dense Flat RAG (B3),BQ_T4_019,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,9.436000,0.200000,0.500000,0.200000,0.846792,0.666667,0.000000
+Dense Flat RAG (B3),BQ_T4_020,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,5.899000,0.400000,1.000000,1.000000,0.861398,0.000000,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_VJ_001,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,False,FAQ,1.000000,2.836000,,,,,,
+Hybrid Flat RAG (B4),BQ_FAQ_VJ_002,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,True,FAQ,1.000000,11.798000,0.200000,0.500000,,0.000000,,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_VJ_003,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,True,FAQ,0.000000,5.773000,0.200000,0.500000,1.000000,0.000000,,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_VJ_004,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,16.750000,0.200000,1.000000,0.100000,0.907422,,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_VJ_005,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,5.084000,,,,,,
+Hybrid Flat RAG (B4),BQ_FAQ_VJ_006,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,5.666000,0.000000,0.000000,0.333333,0.907882,0.000000,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_VJ_007,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,3.562000,0.400000,1.000000,1.000000,0.826389,0.000000,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_VJ_008,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,1.000000,3.063000,0.000000,0.000000,,0.000000,,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_VJ_009,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,4.302000,,,,,,
+Hybrid Flat RAG (B4),BQ_FAQ_VJ_010,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,16.539000,,,,,,
+Hybrid Flat RAG (B4),BQ_FAQ_VJ_011,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,8.243000,0.200000,1.000000,0.666667,0.898526,,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_VJ_012,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,1.000000,4.993000,0.000000,0.000000,,0.000000,,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_VJ_013,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,7.202000,0.400000,1.000000,1.000000,0.822720,0.000000,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_VJ_014,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,15.371000,0.000000,0.000000,0.875000,0.854435,0.333333,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_VJ_015,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,11.539000,0.200000,1.000000,0.833333,0.888108,1.000000,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_VJ_016,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,7.585000,0.200000,1.000000,0.800000,0.896584,1.000000,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_VJ_017,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,5.176000,0.200000,1.000000,1.000000,0.000000,1.000000,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_VJ_018,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,11.424000,0.000000,0.000000,0.666667,0.839021,,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_VJ_019,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,1.000000,2.777000,0.200000,1.000000,,0.000000,0.000000,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_VJ_020,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,5.689000,0.200000,1.000000,1.000000,0.881163,1.000000,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_VJ_021,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,2.786000,,,,,,
+Hybrid Flat RAG (B4),BQ_FAQ_VJ_022,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,True,FAQ,0.000000,6.109000,0.200000,1.000000,0.500000,0.847186,0.000000,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_VJ_023,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,5.588000,0.200000,1.000000,1.000000,0.000000,,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_VJ_024,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,True,FAQ,1.000000,2.755000,0.200000,1.000000,,0.000000,,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_VJ_025,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,5.964000,0.400000,1.000000,0.500000,0.838836,,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_VJ_026,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,1.000000,2.688000,0.200000,0.500000,,0.000000,,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_VJ_027,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,5.194000,,,,,,
+Hybrid Flat RAG (B4),BQ_FAQ_VJ_028,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,5.126000,0.200000,1.000000,0.000000,0.826470,,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_VJ_029,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,True,FAQ,1.000000,2.689000,0.200000,1.000000,,0.000000,,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_VJ_030,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,5.524000,0.200000,1.000000,0.000000,0.000000,1.000000,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_VJ_031,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,5.583000,0.200000,1.000000,0.000000,0.000000,,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_VJ_032,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,True,FAQ,0.000000,4.673000,0.200000,1.000000,0.000000,0.886876,0.000000,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_VJ_033,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,6.557000,0.000000,0.000000,0.750000,0.836870,,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_VJ_034,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,True,FAQ,1.000000,3.061000,0.200000,1.000000,,0.000000,,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_VJ_035,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,4.719000,0.400000,1.000000,0.000000,0.873441,0.333333,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_VJ_036,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,9.859000,,,,,,
+Hybrid Flat RAG (B4),BQ_FAQ_VJ_037,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,8.330000,,,,,,
+Hybrid Flat RAG (B4),BQ_FAQ_VJ_038,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,5.862000,,,,,,
+Hybrid Flat RAG (B4),BQ_FAQ_VJ_039,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,6.297000,0.400000,1.000000,0.750000,0.859059,1.000000,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_VJ_040,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,16.264000,,,,,,
+Hybrid Flat RAG (B4),BQ_FAQ_VJ_041,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,True,FAQ,0.000000,6.160000,0.200000,1.000000,0.500000,0.853192,,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_VJ_042,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,5.395000,,,,,,
+Hybrid Flat RAG (B4),BQ_FAQ_VJ_043,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,8.845000,0.200000,1.000000,0.333333,0.000000,,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_VJ_044,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,7.903000,,,,,,
+Hybrid Flat RAG (B4),BQ_FAQ_VJ_045,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,2.608000,,,,,,
+Hybrid Flat RAG (B4),BQ_FAQ_VJ_046,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,1.000000,7.285000,0.200000,1.000000,,0.000000,,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_VJ_047,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,True,FAQ,0.000000,9.277000,0.200000,1.000000,1.000000,0.840651,0.500000,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_VJ_048,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,25.743000,0.000000,0.000000,0.750000,0.852214,,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_VJ_049,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,4.389000,0.200000,1.000000,1.000000,0.874915,1.000000,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_VJ_050,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,False,FAQ,0.000000,8.284000,,,,,,
+Hybrid Flat RAG (B4),BQ_FAQ_SPA_001,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,2.716000,,,,,,
+Hybrid Flat RAG (B4),BQ_FAQ_SPA_002,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,4.645000,,,,,,
+Hybrid Flat RAG (B4),BQ_FAQ_SPA_003,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,2.681000,,,,,,
+Hybrid Flat RAG (B4),BQ_FAQ_SPA_004,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,False,FAQ,1.000000,4.288000,,,,,,
+Hybrid Flat RAG (B4),BQ_FAQ_SPA_005,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,7.701000,0.200000,0.333333,1.000000,0.798461,,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_SPA_006,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,9.306000,,,,,,
+Hybrid Flat RAG (B4),BQ_FAQ_SPA_007,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,False,FAQ,1.000000,2.843000,,,,,,
+Hybrid Flat RAG (B4),BQ_FAQ_SPA_008,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,False,FAQ,0.000000,9.637000,,,,,,
+Hybrid Flat RAG (B4),BQ_FAQ_SPA_009,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,3.069000,,,,,,
+Hybrid Flat RAG (B4),BQ_FAQ_SPA_010,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,2.780000,,,,,,
+Hybrid Flat RAG (B4),BQ_FAQ_SPA_011,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,3.261000,,,,,,
+Hybrid Flat RAG (B4),BQ_FAQ_SPA_012,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,True,FAQ,0.000000,3.840000,0.600000,1.000000,1.000000,0.815722,0.000000,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_SPA_013,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,10.541000,,,,,,
+Hybrid Flat RAG (B4),BQ_FAQ_SPA_014,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,2.654000,,,,,,
+Hybrid Flat RAG (B4),BQ_FAQ_SPA_015,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,True,FAQ,1.000000,2.669000,0.200000,0.500000,,0.000000,0.000000,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_SPA_016,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,2.427000,,,,,,
+Hybrid Flat RAG (B4),BQ_FAQ_SPA_017,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,False,FAQ,1.000000,2.570000,,,,,,
+Hybrid Flat RAG (B4),BQ_FAQ_SPA_018,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,2.573000,,,,,,
+Hybrid Flat RAG (B4),BQ_FAQ_SPA_019,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,2.774000,,,,,,
+Hybrid Flat RAG (B4),BQ_FAQ_SPA_020,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,2.483000,,,,,,
+Hybrid Flat RAG (B4),BQ_FAQ_SPA_021,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,9.113000,0.200000,1.000000,0.750000,0.891420,,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_SPA_022,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,10.852000,,,,,,
+Hybrid Flat RAG (B4),BQ_FAQ_SPA_023,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,False,FAQ,1.000000,2.552000,,,,,,
+Hybrid Flat RAG (B4),BQ_FAQ_SPA_024,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,1.000000,2.618000,0.400000,1.000000,,0.000000,,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_SPA_025,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,False,FAQ,0.000000,16.908000,,,,,,
+Hybrid Flat RAG (B4),BQ_FAQ_SPA_026,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,8.758000,,,,,,
+Hybrid Flat RAG (B4),BQ_FAQ_SPA_027,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,8.458000,0.400000,1.000000,0.750000,0.855735,0.500000,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_SPA_028,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,5.803000,,,,,,
+Hybrid Flat RAG (B4),BQ_FAQ_SPA_029,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,9.155000,0.400000,1.000000,0.800000,0.845427,,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_SPA_030,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,False,FAQ,0.000000,15.304000,,,,,,
+Hybrid Flat RAG (B4),BQ_FAQ_SPA_031,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,1.000000,4.927000,0.200000,1.000000,,0.000000,,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_SPA_032,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,6.723000,0.200000,1.000000,1.000000,0.881750,,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_SPA_033,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,2.566000,,,,,,
+Hybrid Flat RAG (B4),BQ_FAQ_SPA_034,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,13.297000,,,,,,
+Hybrid Flat RAG (B4),BQ_FAQ_SPA_035,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,True,FAQ,0.000000,12.028000,0.200000,1.000000,0.375000,0.842459,,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_SPA_036,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,2.577000,,,,,,
+Hybrid Flat RAG (B4),BQ_FAQ_SPA_037,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,4.668000,,,,,,
+Hybrid Flat RAG (B4),BQ_FAQ_SPA_038,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,1.000000,4.035000,0.200000,1.000000,,0.000000,,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_SPA_039,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,9.585000,,,,,,
+Hybrid Flat RAG (B4),BQ_FAQ_SPA_040,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,False,FAQ,1.000000,2.583000,,,,,,
+Hybrid Flat RAG (B4),BQ_FAQ_SPA_041,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,7.912000,,,,,,
+Hybrid Flat RAG (B4),BQ_FAQ_SPA_042,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,1.000000,2.475000,0.200000,1.000000,,0.000000,,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_SPA_043,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,12.835000,0.200000,1.000000,0.000000,0.871608,,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_SPA_044,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,5.788000,0.200000,1.000000,0.800000,0.787534,,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_SPA_045,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,6.450000,0.200000,1.000000,,0.855780,,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_SPA_046,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,6.908000,0.200000,1.000000,0.250000,0.888951,,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_SPA_047,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,15.810000,0.200000,1.000000,0.750000,0.858801,,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_SPA_048,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,6.812000,0.200000,1.000000,0.500000,0.861441,,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_SPA_049,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,4.707000,0.200000,1.000000,0.500000,0.000000,1.000000,0.000000
+Hybrid Flat RAG (B4),BQ_FAQ_SPA_050,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,13.087000,0.200000,1.000000,1.000000,0.874737,,0.000000
+Hybrid Flat RAG (B4),BQ_T3_001,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,10.443000,0.200000,0.500000,0.750000,0.000000,1.000000,0.000000
+Hybrid Flat RAG (B4),BQ_T3_002,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,1.000000,6.119000,0.200000,0.500000,,0.000000,0.000000,0.000000
+Hybrid Flat RAG (B4),BQ_T3_003,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,5.949000,0.400000,1.000000,1.000000,0.899878,1.000000,0.000000
+Hybrid Flat RAG (B4),BQ_T3_004,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,1.000000,6.128000,0.400000,1.000000,,0.000000,0.000000,0.000000
+Hybrid Flat RAG (B4),BQ_T3_005,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,1.000000,3.155000,0.200000,0.500000,,0.000000,0.000000,0.000000
+Hybrid Flat RAG (B4),BQ_T3_006,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,5.307000,0.200000,0.500000,0.500000,0.887462,0.333333,0.000000
+Hybrid Flat RAG (B4),BQ_T3_007,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,7.204000,0.400000,1.000000,1.000000,0.901607,0.500000,0.000000
+Hybrid Flat RAG (B4),BQ_T3_008,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,1.000000,3.617000,0.000000,0.000000,,0.000000,0.000000,0.000000
+Hybrid Flat RAG (B4),BQ_T3_009,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,6.683000,0.200000,1.000000,1.000000,0.872811,,0.000000
+Hybrid Flat RAG (B4),BQ_T3_010,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,4.818000,0.200000,1.000000,1.000000,0.000000,1.000000,0.000000
+Hybrid Flat RAG (B4),BQ_T3_011,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,5.244000,0.200000,1.000000,1.000000,0.904437,0.500000,0.000000
+Hybrid Flat RAG (B4),BQ_T3_012,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,7.427000,0.200000,1.000000,0.500000,0.890074,1.000000,0.000000
+Hybrid Flat RAG (B4),BQ_T3_013,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,1.000000,2.854000,0.200000,1.000000,,0.000000,0.000000,0.000000
+Hybrid Flat RAG (B4),BQ_T3_014,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,5.451000,0.200000,1.000000,1.000000,0.967589,1.000000,0.000000
+Hybrid Flat RAG (B4),BQ_T3_015,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,1.000000,2.818000,0.200000,1.000000,,0.000000,0.000000,0.000000
+Hybrid Flat RAG (B4),BQ_T3_016,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,1.000000,5.304000,0.200000,1.000000,,0.000000,0.000000,0.000000
+Hybrid Flat RAG (B4),BQ_T3_017,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,1.000000,9.821000,0.200000,1.000000,,0.000000,1.000000,0.000000
+Hybrid Flat RAG (B4),BQ_T3_018,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,5.850000,0.200000,1.000000,0.500000,0.887615,1.000000,0.000000
+Hybrid Flat RAG (B4),BQ_T3_019,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,5.176000,0.200000,1.000000,1.000000,0.902165,1.000000,0.000000
+Hybrid Flat RAG (B4),BQ_T3_020,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,1.000000,7.012000,0.200000,1.000000,,0.000000,,0.000000
+Hybrid Flat RAG (B4),BQ_T4_001,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,7.897000,0.400000,1.000000,1.000000,0.837616,1.000000,0.000000
+Hybrid Flat RAG (B4),BQ_T4_002,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,9.611000,0.400000,1.000000,1.000000,0.826940,0.000000,0.000000
+Hybrid Flat RAG (B4),BQ_T4_003,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,6.549000,0.400000,1.000000,1.000000,0.869004,1.000000,0.000000
+Hybrid Flat RAG (B4),BQ_T4_004,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,11.722000,0.200000,0.500000,0.800000,0.000000,0.500000,0.000000
+Hybrid Flat RAG (B4),BQ_T4_005,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,5.582000,0.400000,1.000000,1.000000,0.855314,1.000000,0.000000
+Hybrid Flat RAG (B4),BQ_T4_006,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,7.632000,0.400000,1.000000,0.500000,0.842278,0.000000,0.000000
+Hybrid Flat RAG (B4),BQ_T4_007,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,8.684000,0.400000,1.000000,1.000000,0.837546,1.000000,0.000000
+Hybrid Flat RAG (B4),BQ_T4_008,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,9.056000,0.400000,1.000000,0.666667,0.871804,,0.000000
+Hybrid Flat RAG (B4),BQ_T4_009,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,5.801000,0.400000,1.000000,0.666667,0.835122,,0.000000
+Hybrid Flat RAG (B4),BQ_T4_010,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,5.732000,0.400000,1.000000,1.000000,0.855609,1.000000,0.000000
+Hybrid Flat RAG (B4),BQ_T4_011,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,5.370000,0.200000,0.500000,1.000000,0.892597,1.000000,0.000000
+Hybrid Flat RAG (B4),BQ_T4_012,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,9.313000,0.400000,1.000000,0.750000,0.904480,1.000000,0.000000
+Hybrid Flat RAG (B4),BQ_T4_013,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,12.949000,0.200000,0.500000,0.666667,0.813197,,0.000000
+Hybrid Flat RAG (B4),BQ_T4_014,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,1.000000,5.740000,0.000000,0.000000,,0.000000,0.000000,0.000000
+Hybrid Flat RAG (B4),BQ_T4_015,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,7.301000,0.400000,1.000000,0.500000,0.862795,1.000000,0.000000
+Hybrid Flat RAG (B4),BQ_T4_016,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,6.169000,0.200000,0.500000,1.000000,0.867661,0.500000,0.000000
+Hybrid Flat RAG (B4),BQ_T4_017,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,8.576000,0.400000,1.000000,0.500000,0.881562,0.500000,0.000000
+Hybrid Flat RAG (B4),BQ_T4_018,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,12.092000,0.400000,1.000000,0.250000,0.000000,1.000000,0.000000
+Hybrid Flat RAG (B4),BQ_T4_019,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,6.999000,0.200000,0.500000,0.666667,0.858984,0.666667,0.000000
+Hybrid Flat RAG (B4),BQ_T4_020,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,5.208000,0.400000,1.000000,1.000000,0.839587,0.000000,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_VJ_001,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,False,FAQ,0.000000,6.822000,,,,,,
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_VJ_002,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,True,FAQ,0.000000,11.157000,0.000000,0.000000,0.750000,0.000000,,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_VJ_003,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,True,FAQ,0.000000,17.494000,0.500000,1.000000,0.428571,0.000000,,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_VJ_004,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,15.702000,0.333333,1.000000,1.000000,0.907422,,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_VJ_005,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,3.755000,,,,,,
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_VJ_006,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,1.000000,4.139000,0.000000,0.000000,,0.000000,0.000000,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_VJ_007,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,3.937000,0.333333,0.500000,1.000000,0.000000,0.000000,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_VJ_008,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,1.000000,2.275000,0.000000,0.000000,,0.000000,,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_VJ_009,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,3.287000,,,,,,
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_VJ_010,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,16.803000,,,,,,
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_VJ_011,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,24.514000,0.250000,1.000000,0.545455,0.899413,,1.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_VJ_012,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,11.271000,0.000000,0.000000,0.800000,0.000000,,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_VJ_013,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,6.120000,0.333333,0.500000,1.000000,0.840509,0.000000,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_VJ_014,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,9.907000,0.250000,1.000000,0.800000,0.830820,1.000000,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_VJ_015,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,9.236000,0.250000,1.000000,1.000000,0.000000,1.000000,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_VJ_016,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,8.317000,0.200000,1.000000,1.000000,0.894748,1.000000,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_VJ_017,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,5.424000,0.333333,1.000000,1.000000,0.000000,1.000000,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_VJ_018,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,12.401000,0.000000,0.000000,0.750000,0.821993,,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_VJ_019,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,1.000000,2.043000,0.333333,1.000000,,0.000000,0.000000,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_VJ_020,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,5.700000,0.250000,1.000000,0.666667,0.879960,1.000000,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_VJ_021,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,2.259000,,,,,,
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_VJ_022,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,True,FAQ,0.000000,11.387000,0.333333,1.000000,0.250000,0.865413,1.000000,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_VJ_023,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,5.443000,0.333333,1.000000,0.666667,0.918178,,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_VJ_024,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,True,FAQ,1.000000,2.001000,0.333333,1.000000,,0.000000,,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_VJ_025,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,1.000000,2.300000,0.000000,0.000000,,0.000000,,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_VJ_026,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,1.000000,2.077000,0.333333,0.500000,,0.000000,,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_VJ_027,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,2.116000,,,,,,
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_VJ_028,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,5.870000,0.333333,1.000000,1.000000,0.000000,,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_VJ_029,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,True,FAQ,1.000000,3.121000,0.200000,1.000000,,0.000000,,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_VJ_030,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,6.673000,0.250000,1.000000,0.500000,0.860333,1.000000,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_VJ_031,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,1.000000,2.134000,0.333333,1.000000,,0.000000,,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_VJ_032,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,True,FAQ,0.000000,10.584000,0.333333,1.000000,0.857143,0.000000,0.000000,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_VJ_033,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,6.069000,0.000000,0.000000,0.500000,0.840294,,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_VJ_034,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,True,FAQ,0.000000,11.418000,0.250000,1.000000,0.500000,0.862635,,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_VJ_035,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,5.383000,0.500000,1.000000,1.000000,0.884869,0.333333,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_VJ_036,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,2.100000,,,,,,
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_VJ_037,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,2.521000,,,,,,
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_VJ_038,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,5.055000,,,,,,
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_VJ_039,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,16.758000,0.400000,1.000000,1.000000,0.853749,1.000000,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_VJ_040,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,13.281000,,,,,,
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_VJ_041,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,True,FAQ,0.000000,5.935000,0.250000,1.000000,0.500000,0.853192,,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_VJ_042,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,5.097000,,,,,,
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_VJ_043,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,10.897000,0.333333,1.000000,0.333333,0.869798,,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_VJ_044,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,4.962000,,,,,,
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_VJ_045,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,2.073000,,,,,,
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_VJ_046,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,6.784000,0.250000,1.000000,0.000000,0.855587,,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_VJ_047,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,True,FAQ,0.000000,10.932000,0.333333,1.000000,0.500000,0.863782,1.000000,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_VJ_048,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,31.091000,0.000000,0.000000,1.000000,0.841781,,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_VJ_049,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,5.270000,0.250000,1.000000,1.000000,0.895047,1.000000,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_VJ_050,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,False,FAQ,0.000000,11.045000,,,,,,
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_SPA_001,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,2.227000,,,,,,
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_SPA_002,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,2.857000,,,,,,
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_SPA_003,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,2.576000,,,,,,
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_SPA_004,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,False,FAQ,1.000000,2.032000,,,,,,
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_SPA_005,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,9.118000,0.400000,0.666667,1.000000,0.798224,,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_SPA_006,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,19.308000,,,,,,
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_SPA_007,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,False,FAQ,1.000000,2.846000,,,,,,
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_SPA_008,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,False,FAQ,0.000000,9.404000,,,,,,
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_SPA_009,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,2.833000,,,,,,
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_SPA_010,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,2.428000,,,,,,
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_SPA_011,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,3.125000,,,,,,
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_SPA_012,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,True,FAQ,0.000000,5.638000,0.750000,1.000000,1.000000,0.814717,0.000000,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_SPA_013,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,2.674000,,,,,,
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_SPA_014,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,2.267000,,,,,,
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_SPA_015,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,True,FAQ,1.000000,2.817000,0.000000,0.000000,,0.000000,0.000000,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_SPA_016,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,2.076000,,,,,,
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_SPA_017,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,False,FAQ,1.000000,2.096000,,,,,,
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_SPA_018,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,1.963000,,,,,,
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_SPA_019,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,5.494000,,,,,,
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_SPA_020,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,2.118000,,,,,,
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_SPA_021,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,8.365000,0.250000,1.000000,0.750000,0.891420,,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_SPA_022,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,12.569000,,,,,,
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_SPA_023,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,False,FAQ,1.000000,2.536000,,,,,,
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_SPA_024,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,1.000000,2.106000,0.333333,0.500000,,0.000000,,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_SPA_025,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,False,FAQ,1.000000,2.829000,,,,,,
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_SPA_026,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,8.117000,,,,,,
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_SPA_027,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,5.299000,0.400000,1.000000,1.000000,0.864491,0.500000,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_SPA_028,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,2.709000,,,,,,
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_SPA_029,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,9.758000,0.400000,1.000000,1.000000,0.833148,,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_SPA_030,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,False,FAQ,0.000000,7.229000,,,,,,
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_SPA_031,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,10.497000,0.200000,1.000000,1.000000,0.886995,,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_SPA_032,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,6.682000,0.333333,1.000000,1.000000,0.864370,,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_SPA_033,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,2.091000,,,,,,
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_SPA_034,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,16.067000,,,,,,
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_SPA_035,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,True,FAQ,1.000000,2.213000,0.333333,1.000000,,0.000000,,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_SPA_036,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,5.700000,,,,,,
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_SPA_037,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,4.453000,,,,,,
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_SPA_038,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,1.000000,2.135000,0.333333,1.000000,,0.000000,,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_SPA_039,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,1.000000,6.815000,,,,,,
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_SPA_040,Tier 2 (Multi-Condition & Colloquial),qwen2.5-7b-g20,False,FAQ,1.000000,2.878000,,,,,,
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_SPA_041,Tier 1 (Single-Condition),qwen2.5-7b-g20,False,FAQ,0.000000,7.296000,,,,,,
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_SPA_042,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,1.000000,2.446000,0.250000,1.000000,,0.000000,,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_SPA_043,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,8.889000,0.250000,1.000000,0.400000,0.878798,,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_SPA_044,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,7.777000,0.333333,1.000000,0.333333,0.000000,,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_SPA_045,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,12.697000,0.333333,1.000000,0.800000,0.858252,,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_SPA_046,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,3.778000,0.333333,1.000000,1.000000,0.000000,,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_SPA_047,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,18.323000,0.250000,1.000000,1.000000,0.861816,,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_SPA_048,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,7.239000,0.250000,1.000000,0.800000,0.874837,,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_SPA_049,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,5.103000,0.250000,1.000000,1.000000,0.000000,1.000000,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_FAQ_SPA_050,Tier 1 (Single-Condition),qwen2.5-7b-g20,True,FAQ,0.000000,22.924000,0.200000,1.000000,1.000000,0.890526,,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_T3_001,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,10.261000,0.666667,1.000000,0.833333,0.889798,0.500000,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_T3_002,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,4.988000,0.400000,1.000000,1.000000,0.887802,1.000000,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_T3_003,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,6.774000,0.500000,1.000000,0.500000,0.899878,1.000000,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_T3_004,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,1.000000,4.134000,0.333333,0.500000,,0.000000,0.000000,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_T3_005,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,10.809000,0.500000,1.000000,0.750000,0.881047,0.666667,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_T3_006,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,8.281000,0.500000,1.000000,1.000000,0.921112,0.666667,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_T3_007,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,1.000000,7.331000,0.400000,1.000000,,0.000000,0.500000,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_T3_008,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,3.701000,0.000000,0.000000,0.000000,0.840353,0.000000,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_T3_009,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,8.863000,0.250000,1.000000,1.000000,0.904317,,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_T3_010,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,4.561000,0.250000,1.000000,1.000000,0.000000,1.000000,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_T3_011,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,4.508000,0.333333,1.000000,1.000000,0.904437,0.500000,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_T3_012,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,3.420000,0.333333,1.000000,1.000000,0.874001,1.000000,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_T3_013,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,6.520000,0.333333,1.000000,0.750000,0.000000,1.000000,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_T3_014,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,4.903000,0.333333,1.000000,1.000000,0.878836,1.000000,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_T3_015,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,5.169000,0.333333,1.000000,1.000000,0.866105,1.000000,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_T3_016,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,4.874000,0.333333,1.000000,0.500000,0.883899,1.000000,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_T3_017,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,1.000000,7.930000,0.333333,1.000000,,0.000000,0.500000,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_T3_018,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,4.022000,0.333333,1.000000,0.000000,0.896059,1.000000,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_T3_019,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,6.433000,0.333333,1.000000,0.000000,0.892700,1.000000,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_T3_020,Tier 3 (Temporal & Cross-Airline Traps),qwen2.5-7b-g20,True,Challenge,0.000000,4.938000,0.333333,1.000000,0.666667,0.872910,,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_T4_001,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,7.438000,0.666667,1.000000,1.000000,0.828897,1.000000,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_T4_002,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,7.222000,0.400000,1.000000,1.000000,0.826940,0.000000,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_T4_003,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,8.605000,0.500000,1.000000,0.000000,0.840142,1.000000,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_T4_004,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,12.061000,0.500000,1.000000,0.714286,0.821874,1.000000,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_T4_005,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,5.246000,0.666667,1.000000,0.333333,0.854448,1.000000,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_T4_006,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,8.628000,0.666667,1.000000,0.250000,0.000000,0.000000,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_T4_007,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,8.635000,0.400000,1.000000,1.000000,0.000000,1.000000,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_T4_008,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,8.664000,0.400000,1.000000,0.666667,0.857836,,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_T4_009,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,5.551000,0.500000,1.000000,0.333333,0.805101,,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_T4_010,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,1.000000,9.606000,0.333333,0.500000,,0.000000,1.000000,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_T4_011,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,8.093000,0.400000,1.000000,1.000000,0.866351,1.000000,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_T4_012,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,8.403000,0.500000,1.000000,0.750000,0.888861,0.000000,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_T4_013,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,1.000000,10.016000,0.500000,1.000000,,0.000000,,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_T4_014,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,6.356000,0.333333,0.500000,1.000000,0.888723,0.333333,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_T4_015,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,7.334000,0.400000,1.000000,0.500000,0.862795,1.000000,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_T4_016,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,5.509000,0.400000,1.000000,0.500000,0.870486,0.500000,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_T4_017,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,5.521000,0.500000,1.000000,0.666667,0.882257,0.500000,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_T4_018,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,8.664000,0.400000,1.000000,0.750000,0.825128,1.000000,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_T4_019,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,11.196000,0.333333,0.500000,0.200000,0.858019,0.666667,0.000000
+Proposed Semantic-Aware RAG (C1+C2+C3),BQ_T4_020,Tier 4 (Multi-Hop KG Exceptions & Fees),qwen2.5-7b-g20,True,Challenge,0.000000,4.975000,0.500000,1.000000,1.000000,0.839587,0.000000,0.000000

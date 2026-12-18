@@ -23,10 +23,10 @@
    │
 [XONG] Giai đoạn B: Xây dựng Semantic-Aware Hybrid RAG (C3: E5-small + BM25Okapi + Hybrid NLU + 1-Hop KG + Grounded LLM) & kiểm thử 6 hệ thống
    │
-   ▼  ◄◄◄ HIỆN TẠI ĐANG DỪNG TẠI ĐÂY (BƯỚC TIẾP THEO)
-[ĐANG TỚI] Giai đoạn C: Xây Benchmark 4 Tier + Chạy thực nghiệm 7 hệ thống & RAGAS / Kiểm định thống kê (C4)
+[XONG] Giai đoạn C: Xây Benchmark 4 Tier + Chạy thực nghiệm 7 hệ thống & RAGAS / Kiểm định thống kê (C4)
    │
-[CHƯA LÀM] Giai đoạn D: Đổ số liệu thật + Biểu đồ vào bài báo IEEE (paper/main.tex) & Hoàn thiện báo cáo
+   ▼  ◄◄◄ HIỆN TẠI ĐANG DỪNG TẠI ĐÂY (BƯỚC TIẾP THEO)
+[ĐANG TỚI] Giai đoạn D: Đổ số liệu thật + Biểu đồ vào bài báo IEEE (paper/main.tex) & Hoàn thiện báo cáo
    │
 [CHƯA LÀM] Giai đoạn E: Mở rộng OTA AI Agent (Paper 3) & Demo giao diện Streamlit
 ```
@@ -139,10 +139,21 @@ related_record_ids, tier_hint, source_url, captured_date
 - [x] **B5.** Cài đặt `src/generator.py` & `src/pipeline.py`: **Grounded LLM Generation** hỗ trợ Gemini API / Ollama / Offline Grounded Fallback có trích dẫn `[page_id]` và cơ chế `abstention`.
 
 ### Giai đoạn C — Thực nghiệm Chặt chẽ & Đánh giá C4 (lấy số liệu thật cho báo cáo)
-- [ ] **C1.** Xây bộ **Benchmark đánh giá độc lập** từ **100 FAQ thật** + bổ sung các câu hỏi kiểm thử nâng cao (câu hỏi nhiều điều kiện, bẫy so sánh chéo Vietjet vs Sun PhuQuoc, bẫy thời gian, câu hỏi multi-hop KG).
-- [ ] **C2.** Chạy `experiments/run_paper2_retrieval_eval.py`: đo đầy đủ **NLU Metrics** (`Airline/Service/Fare F1`, `Temporal Acc`, `Intent Acc`) và **Retrieval Metrics** (`P@1`, `R@3`, `MRR`, `NDCG@5`, `Cross-Airline Err`, `Temporal Err`, `Multi-Hop Coverage`, `Latency`) + kiểm định thống kê (*Paired Bootstrap / Wilcoxon*, $p < 0.01$).
-- [ ] **C3.** Chạy `experiments/run_paper2_e2e_rag_eval.py`: đánh giá **End-to-End QA** so sánh `Zero-Shot LLM`, `Dense Flat RAG`, `Hybrid Flat RAG`, và `Proposed` theo **RAGAS** (`Context Precision`, `Context Recall`, `Faithfulness`, `Answer Relevancy`), `Numeric/Key-Fact Accuracy (%)` và `Hallucination Rate (%)`.
-- [ ] **C4.** Viết `experiments/generate_paper_artifacts.py`: tự động xuất bảng LaTeX và biểu đồ chất lượng cao (300 DPI: so sánh theo Tier, Ablation Study, phân tích độ nhạy $\alpha$ và $\tau_{\text{kg}}$).
+- [x] **C1.** Xây bộ **Benchmark đánh giá độc lập** từ **100 FAQ thật** + bổ sung các câu hỏi kiểm thử nâng cao (câu hỏi nhiều điều kiện, bẫy so sánh chéo Vietjet vs Sun PhuQuoc, bẫy thời gian, câu hỏi multi-hop KG).
+  - ✅ `data/benchmark/benchmark_queries.csv` (140 câu, sinh bằng `scripts/build_benchmark.py`): Tier 1 = 78, Tier 2 = 22 (100 FAQ thật, nguyên văn) · Tier 3 = 20, Tier 4 = 20 (câu thử thách tự soạn, đáp án từ policy record thật; ghi `challenge` ở cột `notes`).
+  - Lưu ý cho C2: 44 FAQ chưa có policy record trả lời nên `gt_primary_ids` = trang crawl nguồn (`VJ_CRAWL_*`/`SPA_CRAWL_*`, cột `source_doc_id`). Wiki KB không chứa các trang này nên không hệ nào trả lời được: loại khỏi phép đo retrieval chính, dùng để đo abstention ở C3.
+- [x] **C2.** Chạy `experiments/run_paper2_retrieval_eval.py`: đo đầy đủ **NLU Metrics** (`Airline/Service/Fare F1`, `Temporal Acc`, `Intent Acc`) và **Retrieval Metrics** (`P@1`, `R@3`, `MRR`, `NDCG@5`, `Cross-Airline Err`, `Temporal Err`, `Multi-Hop Coverage`, `Latency`) + kiểm định thống kê (*Paired Bootstrap / Wilcoxon*, $p < 0.01$).
+  - ✅ Kết quả trong `results/paper2/` (`nlu_metrics`, `retrieval_summary`, `retrieval_significance`, `retrieval_per_query`), đo trên 96 câu có đáp án trong KB, ngân sách 5 trang như nhau. Proposed: P@1 = 0.635, R@3 = 0.790, MRR = 0.738, NDCG@5 = 0.778, Temporal Err = 0%, Multi-Hop Coverage = 85%.
+  - ⚠️ Proposed chỉ hơn **có ý nghĩa thống kê (p < 0.01) so với BM25 Flat**; so với Dense/Hybrid/Wiki Flat thì chưa. Cross-Airline Err ở Tier 3 là 25% (Dense/Hybrid/Wiki Flat: 10%) do `src/nlu.py` xem cả 5 câu bẫy "hãng A thế này, còn hãng B thì sao?" là câu so sánh 2 hãng. Nếu sửa NLU thì phải soạn câu bẫy mới để đo lại, vì 5 câu này đã bị xem đáp án.
+  - ⚠️ Số Hit/MRR trên "100 FAQ" ở A4 và `scripts/verify_stage_b.py` tính cả 44 FAQ không có đáp án trong KB (luôn trượt), nên điểm tối đa chỉ là 0.56.
+- [x] **C3.** Chạy `experiments/run_paper2_e2e_rag_eval.py`: đánh giá **End-to-End QA** so sánh `Zero-Shot LLM`, `Dense Flat RAG`, `Hybrid Flat RAG`, và `Proposed` theo **RAGAS** (`Context Precision`, `Context Recall`, `Faithfulness`, `Answer Relevancy`), `Numeric/Key-Fact Accuracy (%)` và `Hallucination Rate (%)`.
+  - ✅ 140 câu × 4 hệ, LLM sinh và giám khảo đều là `qwen2.5:7b` (Q4, chạy máy cá nhân qua Ollama), kết quả ở `results/paper2/e2e_*`. Proposed / Hybrid / Dense / Zero-Shot: Key-Fact Accuracy = 65.8 / 54.8 / 53.6 / 19.4% (55 câu có con số) · Context Recall = 0.851 / 0.832 / 0.785 / – · Faithfulness = 0.732 / 0.705 / 0.702 / – · từ chối đúng câu ngoài KB = 70.5 / 54.5 / 59.1 / 0% (44 câu).
+  - ⚠️ Proposed hơn **có ý nghĩa (p < 0.01) so với Zero-Shot** về Key-Fact Accuracy, Hallucination và từ chối câu ngoài KB; so với Dense/Hybrid thì chỉ Context Precision đạt p < 0.01 (0.326 so với 0.225/0.237), **các chỉ số về chất lượng câu trả lời đều chưa đạt**. Ở Tier 4, Proposed lấy tài liệu tốt hơn nhưng câu trả lời không đúng hơn (0.65 so với 0.66).
+  - ⚠️ Hallucination (Zero-Shot 36.5%, Dense/Hybrid 0%, Proposed 1%) là cận dưới: chỉ bắt con số không có trong tài liệu, không bắt con số gán nhầm hãng/điều kiện. Answer Relevancy chỉ để tham khảo vì giám khảo hay chấm 0 cho câu trả lời thẳng. Context Precision của Proposed cao một phần do lấy ít trang hơn (trung bình 3.7 so với 5).
+  - Kiểm giám khảo Faithfulness trên 36 cặp: đáp án đúng 0.81, đáp án bị sửa số 0.09 (`qwen2.5:3b` chỉ 0.34 / 0.05 nên không dùng). 2 lượt chấm Faithfulness bị lỗi, để trống.
+- [x] **C4.** Viết `experiments/generate_paper_artifacts.py`: tự động xuất bảng LaTeX và biểu đồ chất lượng cao (300 DPI: so sánh theo Tier, Ablation Study, phân tích độ nhạy $\alpha$ và $\tau_{\text{kg}}$).
+  - ✅ `results/paper2/tables/{retrieval,qa}.tex` (cùng nhãn `tab:retrieval_results`, `tab:qa_results` với `paper/main.tex`), `results/paper2/figures/{tier,ablation,sensitivity}.png` (300 DPI), `results/paper2/sensitivity.csv`.
+  - ⚠️ $\tau_{\text{kg}} \le 0.86$ cho Multi-Hop Coverage 95% thay vì 85% ở giá trị đang dùng 0.87. Không đổi tham số theo biểu đồ này, vì đó là chỉnh hệ thống trên chính tập kiểm tra; muốn đổi thì cần tập câu hỏi riêng để chọn.
 
 ### Giai đoạn D — Hoàn thiện Báo cáo & Bản thảo Bài báo (Paper 1 & Paper 2)
 - [ ] **D1.** Cập nhật toàn bộ số liệu đo thật (dữ liệu thật + volume crawl thật + Table I, Table II, Table III) vào `paper/main.tex` (xóa hoàn toàn ký hiệu `--`).

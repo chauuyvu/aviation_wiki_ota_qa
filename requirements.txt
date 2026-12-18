@@ -11,6 +11,7 @@ psycopg[binary]>=3.2  # scripts/chunk_to_postgres.py (lưu chunk vào PostgreSQL
 sentence-transformers>=3.0.0
 rank-bm25>=0.2.2
 python-dotenv>=1.0.0
+matplotlib>=3.8  # experiments/generate_paper_artifacts.py
 # Optional LLM / RAGAS evaluation packages:
 # google-genai>=1.0.0
-# ragas>=0.2.0
+# ragas>=0.4.4  # run_paper2_e2e_rag_eval.py judge; máy không có C++ Build Tools: pip install --no-deps ragas (thiếu scikit-network vẫn chạy)

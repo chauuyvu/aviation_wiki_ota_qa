@@ -1,0 +1,91 @@
+﻿scope,metric,proposed_vs,mean_diff,ci95_low,ci95_high,p_bootstrap,p_wilcoxon,n_better,n_worse,significant_p01
+All,precision_at_1,BM25 Flat RAG (B2),0.291667,0.187500,0.395833,0.000200,0.000003,32,4,True
+All,precision_at_1,Dense Flat RAG (B3),-0.020833,-0.093750,0.052083,0.669333,0.563703,5,7,False
+All,precision_at_1,Hybrid Flat RAG (B4),0.010417,-0.062500,0.083333,0.897310,0.781511,7,6,False
+All,precision_at_1,Wiki-Enriched Flat RAG (C2),0.000000,-0.062500,0.062500,1.000000,1.000000,5,5,False
+All,precision_at_1,Semantic Tree + Wiki RAG (C1+C2),0.000000,0.000000,0.000000,1.000000,1.000000,0,0,False
+All,recall_at_3,BM25 Flat RAG (B2),0.190972,0.109375,0.276042,0.000200,0.000145,25,2,True
+All,recall_at_3,Dense Flat RAG (B3),0.067708,0.000000,0.140625,0.058994,0.053537,12,5,False
+All,recall_at_3,Hybrid Flat RAG (B4),0.041667,-0.015625,0.098958,0.205979,0.188313,10,5,False
+All,recall_at_3,Wiki-Enriched Flat RAG (C2),0.026042,-0.015625,0.067708,0.241776,0.211745,7,2,False
+All,recall_at_3,Semantic Tree + Wiki RAG (C1+C2),0.000000,0.000000,0.000000,1.000000,1.000000,0,0,False
+All,mrr,BM25 Flat RAG (B2),0.238021,0.163016,0.310590,0.000200,0.000000,49,6,True
+All,mrr,Dense Flat RAG (B3),0.010069,-0.041667,0.062500,0.696730,0.716164,16,11,False
+All,mrr,Hybrid Flat RAG (B4),0.013542,-0.034028,0.058685,0.573743,0.554263,15,9,False
+All,mrr,Wiki-Enriched Flat RAG (C2),0.007118,-0.032813,0.045660,0.700530,0.610577,11,6,False
+All,mrr,Semantic Tree + Wiki RAG (C1+C2),0.004167,-0.003646,0.013034,0.355164,0.220671,4,1,False
+All,ndcg_at_5,BM25 Flat RAG (B2),0.190203,0.122296,0.255988,0.000200,0.000001,53,7,True
+All,ndcg_at_5,Dense Flat RAG (B3),0.045326,-0.007910,0.100057,0.098190,0.059119,25,13,False
+All,ndcg_at_5,Hybrid Flat RAG (B4),0.028108,-0.019274,0.073697,0.241776,0.118280,25,15,False
+All,ndcg_at_5,Wiki-Enriched Flat RAG (C2),0.033262,-0.008513,0.074334,0.121188,0.062128,21,8,False
+All,ndcg_at_5,Semantic Tree + Wiki RAG (C1+C2),0.008520,-0.004412,0.022540,0.193581,0.188199,7,2,False
+All,cross_airline_err,BM25 Flat RAG (B2),-0.145833,-0.229167,-0.062500,0.000200,0.000967,2,16,True
+All,cross_airline_err,Dense Flat RAG (B3),0.020833,-0.020833,0.062500,0.457554,0.317311,3,1,False
+All,cross_airline_err,Hybrid Flat RAG (B4),0.020833,-0.020833,0.062500,0.451555,0.317311,3,1,False
+All,cross_airline_err,Wiki-Enriched Flat RAG (C2),0.020833,-0.020833,0.062500,0.456954,0.317311,3,1,False
+All,cross_airline_err,Semantic Tree + Wiki RAG (C1+C2),0.000000,0.000000,0.000000,1.000000,1.000000,0,0,False
+All,temporal_err,BM25 Flat RAG (B2),-0.041667,-0.083333,-0.010417,0.030997,0.045500,0,4,False
+All,temporal_err,Dense Flat RAG (B3),-0.010417,-0.031250,0.000000,0.737126,0.317311,0,1,False
+All,temporal_err,Hybrid Flat RAG (B4),-0.020833,-0.052083,0.000000,0.261974,0.157299,0,2,False
+All,temporal_err,Wiki-Enriched Flat RAG (C2),-0.010417,-0.031250,0.000000,0.737126,0.317311,0,1,False
+All,temporal_err,Semantic Tree + Wiki RAG (C1+C2),0.000000,0.000000,0.000000,1.000000,1.000000,0,0,False
+FAQ,precision_at_1,BM25 Flat RAG (B2),0.267857,0.142857,0.392857,0.000200,0.000579,17,2,True
+FAQ,precision_at_1,Dense Flat RAG (B3),0.017857,-0.071429,0.107143,0.838716,0.705457,4,3,False
+FAQ,precision_at_1,Hybrid Flat RAG (B4),0.000000,-0.089286,0.089286,1.000000,1.000000,3,3,False
+FAQ,precision_at_1,Wiki-Enriched Flat RAG (C2),0.000000,-0.071429,0.071429,1.000000,1.000000,2,2,False
+FAQ,precision_at_1,Semantic Tree + Wiki RAG (C1+C2),0.000000,0.000000,0.000000,1.000000,1.000000,0,0,False
+FAQ,recall_at_3,BM25 Flat RAG (B2),0.184524,0.068452,0.300595,0.001600,0.008179,15,2,True
+FAQ,recall_at_3,Dense Flat RAG (B3),0.035714,-0.053571,0.133929,0.525147,0.348972,5,4,False
+FAQ,recall_at_3,Hybrid Flat RAG (B4),0.008929,-0.071429,0.098214,0.933307,0.772830,4,4,False
+FAQ,recall_at_3,Wiki-Enriched Flat RAG (C2),0.000000,-0.044643,0.035714,1.000000,1.000000,2,1,False
+FAQ,recall_at_3,Semantic Tree + Wiki RAG (C1+C2),0.000000,0.000000,0.000000,1.000000,1.000000,0,0,False
+FAQ,mrr,BM25 Flat RAG (B2),0.228571,0.128274,0.330357,0.000200,0.000160,26,3,True
+FAQ,mrr,Dense Flat RAG (B3),0.012202,-0.064583,0.088095,0.746125,0.647836,8,7,False
+FAQ,mrr,Hybrid Flat RAG (B4),-0.001190,-0.066972,0.059226,0.997900,1.000000,7,5,False
+FAQ,mrr,Wiki-Enriched Flat RAG (C2),-0.005655,-0.057746,0.038988,0.841116,0.888092,5,3,False
+FAQ,mrr,Semantic Tree + Wiki RAG (C1+C2),-0.001786,-0.010714,0.003571,0.766523,1.000000,2,1,False
+FAQ,ndcg_at_5,BM25 Flat RAG (B2),0.212708,0.114655,0.312190,0.000400,0.000193,28,4,True
+FAQ,ndcg_at_5,Dense Flat RAG (B3),0.013208,-0.061002,0.087115,0.716328,0.747401,10,9,False
+FAQ,ndcg_at_5,Hybrid Flat RAG (B4),-0.007579,-0.067648,0.048627,0.823718,0.840374,10,9,False
+FAQ,ndcg_at_5,Wiki-Enriched Flat RAG (C2),0.008483,-0.042340,0.052734,0.684132,0.307076,9,3,False
+FAQ,ndcg_at_5,Semantic Tree + Wiki RAG (C1+C2),0.009890,-0.005644,0.027165,0.202780,0.171773,5,1,False
+FAQ,cross_airline_err,BM25 Flat RAG (B2),-0.250000,-0.357143,-0.142857,0.000200,0.000183,0,14,True
+FAQ,cross_airline_err,Dense Flat RAG (B3),-0.017857,-0.053571,0.000000,0.722328,0.317311,0,1,False
+FAQ,cross_airline_err,Hybrid Flat RAG (B4),-0.017857,-0.053571,0.000000,0.728527,0.317311,0,1,False
+FAQ,cross_airline_err,Wiki-Enriched Flat RAG (C2),-0.017857,-0.053571,0.000000,0.739326,0.317311,0,1,False
+FAQ,cross_airline_err,Semantic Tree + Wiki RAG (C1+C2),0.000000,0.000000,0.000000,1.000000,1.000000,0,0,False
+FAQ,temporal_err,BM25 Flat RAG (B2),-0.017857,-0.053571,0.000000,0.719928,0.317311,0,1,False
+FAQ,temporal_err,Dense Flat RAG (B3),0.000000,0.000000,0.000000,1.000000,1.000000,0,0,False
+FAQ,temporal_err,Hybrid Flat RAG (B4),0.000000,0.000000,0.000000,1.000000,1.000000,0,0,False
+FAQ,temporal_err,Wiki-Enriched Flat RAG (C2),0.000000,0.000000,0.000000,1.000000,1.000000,0,0,False
+FAQ,temporal_err,Semantic Tree + Wiki RAG (C1+C2),0.000000,0.000000,0.000000,1.000000,1.000000,0,0,False
+Challenge,precision_at_1,BM25 Flat RAG (B2),0.325000,0.150000,0.500000,0.000600,0.001616,15,2,True
+Challenge,precision_at_1,Dense Flat RAG (B3),-0.075000,-0.175000,0.025000,0.245775,0.179712,1,4,False
+Challenge,precision_at_1,Hybrid Flat RAG (B4),0.025000,-0.100000,0.150000,0.858514,0.705457,4,3,False
+Challenge,precision_at_1,Wiki-Enriched Flat RAG (C2),0.000000,-0.125000,0.125000,1.000000,1.000000,3,3,False
+Challenge,precision_at_1,Semantic Tree + Wiki RAG (C1+C2),0.000000,0.000000,0.000000,1.000000,1.000000,0,0,False
+Challenge,recall_at_3,BM25 Flat RAG (B2),0.200000,0.100000,0.325000,0.000200,0.003868,10,0,True
+Challenge,recall_at_3,Dense Flat RAG (B3),0.112500,0.025000,0.212500,0.014399,0.030383,7,1,False
+Challenge,recall_at_3,Hybrid Flat RAG (B4),0.087500,0.012500,0.175000,0.038996,0.053206,6,1,False
+Challenge,recall_at_3,Wiki-Enriched Flat RAG (C2),0.062500,0.000000,0.137500,0.097590,0.095581,5,1,False
+Challenge,recall_at_3,Semantic Tree + Wiki RAG (C1+C2),0.000000,0.000000,0.000000,1.000000,1.000000,0,0,False
+Challenge,mrr,BM25 Flat RAG (B2),0.251250,0.150000,0.355844,0.000200,0.000182,23,3,True
+Challenge,mrr,Dense Flat RAG (B3),0.007083,-0.058333,0.071250,0.847315,0.936591,8,4,False
+Challenge,mrr,Hybrid Flat RAG (B4),0.034167,-0.035833,0.102917,0.336966,0.377520,8,4,False
+Challenge,mrr,Wiki-Enriched Flat RAG (C2),0.025000,-0.043750,0.093750,0.522948,0.574149,6,3,False
+Challenge,mrr,Semantic Tree + Wiki RAG (C1+C2),0.012500,0.000000,0.031250,0.255374,0.157299,2,0,False
+Challenge,ndcg_at_5,BM25 Flat RAG (B2),0.158695,0.081288,0.236159,0.000200,0.000872,25,3,True
+Challenge,ndcg_at_5,Dense Flat RAG (B3),0.090292,0.016025,0.168407,0.018598,0.015429,15,4,False
+Challenge,ndcg_at_5,Hybrid Flat RAG (B4),0.078070,0.004783,0.149682,0.035396,0.030542,15,6,False
+Challenge,ndcg_at_5,Wiki-Enriched Flat RAG (C2),0.067952,-0.001773,0.141448,0.056594,0.074228,12,5,False
+Challenge,ndcg_at_5,Semantic Tree + Wiki RAG (C1+C2),0.006602,-0.013203,0.033009,0.768323,0.563703,2,1,False
+Challenge,cross_airline_err,BM25 Flat RAG (B2),0.000000,-0.100000,0.100000,1.000000,1.000000,2,2,False
+Challenge,cross_airline_err,Dense Flat RAG (B3),0.075000,0.000000,0.175000,0.089391,0.083265,3,0,False
+Challenge,cross_airline_err,Hybrid Flat RAG (B4),0.075000,0.000000,0.175000,0.085991,0.083265,3,0,False
+Challenge,cross_airline_err,Wiki-Enriched Flat RAG (C2),0.075000,0.000000,0.175000,0.089791,0.083265,3,0,False
+Challenge,cross_airline_err,Semantic Tree + Wiki RAG (C1+C2),0.000000,0.000000,0.000000,1.000000,1.000000,0,0,False
+Challenge,temporal_err,BM25 Flat RAG (B2),-0.075000,-0.175000,0.000000,0.091391,0.083265,0,3,False
+Challenge,temporal_err,Dense Flat RAG (B3),-0.025000,-0.075000,0.000000,0.736326,0.317311,0,1,False
+Challenge,temporal_err,Hybrid Flat RAG (B4),-0.050000,-0.125000,0.000000,0.263574,0.157299,0,2,False
+Challenge,temporal_err,Wiki-Enriched Flat RAG (C2),-0.025000,-0.075000,0.000000,0.756524,0.317311,0,1,False
+Challenge,temporal_err,Semantic Tree + Wiki RAG (C1+C2),0.000000,0.000000,0.000000,1.000000,1.000000,0,0,False
