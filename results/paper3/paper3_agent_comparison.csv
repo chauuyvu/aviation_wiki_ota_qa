@@ -1,0 +1,4 @@
+Agent Architecture,TCR (%),Tool Acc (%),Policy Compliance (%),Clarification Eff (%),Avg Turn Lat (ms)
+No-Guardrail Direct Agent (Baseline 1),46.67,78.33,83.33,75.0,0.21
+Flat-RAG OTA Agent (Baseline 2),30.0,65.0,78.33,75.0,2742.87
+Proposed Knowledge-Grounded OTA Agent (Paper 3),100.0,100.0,100.0,100.0,473.28

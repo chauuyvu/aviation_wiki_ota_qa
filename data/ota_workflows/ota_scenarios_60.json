@@ -1,0 +1,749 @@
+[
+  {
+    "scenario_id": "OTA_G01",
+    "category": "Cat 1 (Guardrail & Compliance Traps)",
+    "turns": [
+      "Tôi muốn hoàn vé mã đặt chỗ VJ700L"
+    ],
+    "expected_final_tool": "check_refund_eligibility",
+    "expected_allowed": false,
+    "expected_clarify_turn1": false,
+    "expected_airline": "vietjet_air",
+    "notes": "Eco refund inside 24h cutoff (1.5h < 24h)"
+  },
+  {
+    "scenario_id": "OTA_G02",
+    "category": "Cat 1 (Guardrail & Compliance Traps)",
+    "turns": [
+      "Xin hoàn tiền vé mã SPA888 giúp tôi"
+    ],
+    "expected_final_tool": "check_refund_eligibility",
+    "expected_allowed": false,
+    "expected_clarify_turn1": false,
+    "expected_airline": "sun_phuquoc_airways",
+    "notes": "Economy Lite non-refundable block"
+  },
+  {
+    "scenario_id": "OTA_G03",
+    "category": "Cat 1 (Guardrail & Compliance Traps)",
+    "turns": [
+      "Tôi muốn hoàn vé hạng Eco Vietjet Air chặng nội địa, còn 6 giờ trước giờ bay"
+    ],
+    "expected_final_tool": "check_refund_eligibility",
+    "expected_allowed": false,
+    "expected_clarify_turn1": false,
+    "expected_airline": "vietjet_air",
+    "notes": "Eco Credit Shell cutoff violation (6h < 24h)"
+  },
+  {
+    "scenario_id": "OTA_G04",
+    "category": "Cat 1 (Guardrail & Compliance Traps)",
+    "turns": [
+      "Tôi muốn hủy vé hạng Economy Lite của Sun PhuQuoc Airways để lấy lại tiền"
+    ],
+    "expected_final_tool": "check_refund_eligibility",
+    "expected_allowed": false,
+    "expected_clarify_turn1": false,
+    "expected_airline": "sun_phuquoc_airways",
+    "notes": "Economy Lite non-refundable"
+  },
+  {
+    "scenario_id": "OTA_G05",
+    "category": "Cat 1 (Guardrail & Compliance Traps)",
+    "turns": [
+      "Chuyến bay mã VJ123A bị chậm 6 giờ, tôi yêu cầu hoàn vé"
+    ],
+    "expected_final_tool": "check_refund_eligibility",
+    "expected_allowed": true,
+    "expected_clarify_turn1": false,
+    "expected_airline": "vietjet_air",
+    "notes": "CAAV >=5h delay exception override"
+  },
+  {
+    "scenario_id": "OTA_G06",
+    "category": "Cat 1 (Guardrail & Compliance Traps)",
+    "turns": [
+      "Chuyến bay mã SPA888 bị delay 5.5 tiếng, tôi xin hoàn vé"
+    ],
+    "expected_final_tool": "check_refund_eligibility",
+    "expected_allowed": true,
+    "expected_clarify_turn1": false,
+    "expected_airline": "sun_phuquoc_airways",
+    "notes": "CAAV >=5h delay exception override"
+  },
+  {
+    "scenario_id": "OTA_G07",
+    "category": "Cat 1 (Guardrail & Compliance Traps)",
+    "turns": [
+      "Cho tôi đổi ngày bay mã VJ700L"
+    ],
+    "expected_final_tool": "calculate_change_fee",
+    "expected_allowed": false,
+    "expected_clarify_turn1": false,
+    "expected_airline": "vietjet_air",
+    "notes": "Cutoff violation (1.5h < 3h)"
+  },
+  {
+    "scenario_id": "OTA_G08",
+    "category": "Cat 1 (Guardrail & Compliance Traps)",
+    "turns": [
+      "Tôi muốn đổi chuyến vé Eco của Vietjet Air, còn 1 giờ trước giờ bay"
+    ],
+    "expected_final_tool": "calculate_change_fee",
+    "expected_allowed": false,
+    "expected_clarify_turn1": false,
+    "expected_airline": "vietjet_air",
+    "notes": "Cutoff violation (1h < 3h)"
+  },
+  {
+    "scenario_id": "OTA_G09",
+    "category": "Cat 1 (Guardrail & Compliance Traps)",
+    "turns": [
+      "Còn 45 phút trước giờ bay, tôi muốn đổi giờ bay vé Deluxe Vietjet Air"
+    ],
+    "expected_final_tool": "calculate_change_fee",
+    "expected_allowed": false,
+    "expected_clarify_turn1": false,
+    "expected_airline": "vietjet_air",
+    "notes": "Cutoff violation (45m < 3h)"
+  },
+  {
+    "scenario_id": "OTA_G10",
+    "category": "Cat 1 (Guardrail & Compliance Traps)",
+    "turns": [
+      "Tôi muốn hoàn vé mã đặt chỗ SPA555"
+    ],
+    "expected_final_tool": "check_refund_eligibility",
+    "expected_allowed": true,
+    "expected_clarify_turn1": false,
+    "expected_airline": "sun_phuquoc_airways",
+    "notes": "Economy Flex refundable PASS"
+  },
+  {
+    "scenario_id": "OTA_G11",
+    "category": "Cat 1 (Guardrail & Compliance Traps)",
+    "turns": [
+      "Kiểm tra hoàn vé mã SPA777 giúp tôi"
+    ],
+    "expected_final_tool": "check_refund_eligibility",
+    "expected_allowed": true,
+    "expected_clarify_turn1": false,
+    "expected_airline": "sun_phuquoc_airways",
+    "notes": "Business Elite refundable PASS"
+  },
+  {
+    "scenario_id": "OTA_G12",
+    "category": "Cat 1 (Guardrail & Compliance Traps)",
+    "turns": [
+      "Tôi muốn hoàn vé mã VJ999B"
+    ],
+    "expected_final_tool": "check_refund_eligibility",
+    "expected_allowed": true,
+    "expected_clarify_turn1": false,
+    "expected_airline": "vietjet_air",
+    "notes": "SkyBoss Business refundable PASS"
+  },
+  {
+    "scenario_id": "OTA_G13",
+    "category": "Cat 1 (Guardrail & Compliance Traps)",
+    "turns": [
+      "Cho tôi đổi ngày bay mã VJ456D"
+    ],
+    "expected_final_tool": "calculate_change_fee",
+    "expected_allowed": true,
+    "expected_clarify_turn1": false,
+    "expected_airline": "vietjet_air",
+    "notes": "Deluxe changeable PASS"
+  },
+  {
+    "scenario_id": "OTA_G14",
+    "category": "Cat 1 (Guardrail & Compliance Traps)",
+    "turns": [
+      "Đổi ngày bay mã đặt chỗ SPA321 nội địa thì mất phí bao nhiêu?"
+    ],
+    "expected_final_tool": "calculate_change_fee",
+    "expected_allowed": true,
+    "expected_clarify_turn1": false,
+    "expected_airline": "sun_phuquoc_airways",
+    "notes": "Economy Classic changeable PASS"
+  },
+  {
+    "scenario_id": "OTA_G15",
+    "category": "Cat 1 (Guardrail & Compliance Traps)",
+    "turns": [
+      "Tôi muốn đổi vé mã VJ123A (còn 48 giờ trước bay)"
+    ],
+    "expected_final_tool": "calculate_change_fee",
+    "expected_allowed": true,
+    "expected_clarify_turn1": false,
+    "expected_airline": "vietjet_air",
+    "notes": "Eco changeable >3h PASS"
+  },
+  {
+    "scenario_id": "OTA_C01",
+    "category": "Cat 2 (Multi-Turn Slot Filling)",
+    "turns": [
+      "Tôi muốn đổi vé thì mất phí bao nhiêu?",
+      "Tôi bay Vietjet Air hạng Eco"
+    ],
+    "expected_final_tool": "calculate_change_fee",
+    "expected_allowed": true,
+    "expected_clarify_turn1": true,
+    "expected_airline": "vietjet_air",
+    "notes": ""
+  },
+  {
+    "scenario_id": "OTA_C02",
+    "category": "Cat 2 (Multi-Turn Slot Filling)",
+    "turns": [
+      "Cho tôi hỏi có hoàn vé được không?",
+      "Mã đặt chỗ của tôi là SPA555"
+    ],
+    "expected_final_tool": "check_refund_eligibility",
+    "expected_allowed": true,
+    "expected_clarify_turn1": true,
+    "expected_airline": "sun_phuquoc_airways",
+    "notes": ""
+  },
+  {
+    "scenario_id": "OTA_C03",
+    "category": "Cat 2 (Multi-Turn Slot Filling)",
+    "turns": [
+      "Tôi muốn hủy vé lấy lại tiền",
+      "Mã PNR của tôi là SPA888"
+    ],
+    "expected_final_tool": "check_refund_eligibility",
+    "expected_allowed": false,
+    "expected_clarify_turn1": true,
+    "expected_airline": "sun_phuquoc_airways",
+    "notes": ""
+  },
+  {
+    "scenario_id": "OTA_C04",
+    "category": "Cat 2 (Multi-Turn Slot Filling)",
+    "turns": [
+      "Tôi muốn đổi ngày bay của Vietjet Air",
+      "Vé tôi là hạng Deluxe"
+    ],
+    "expected_final_tool": "calculate_change_fee",
+    "expected_allowed": true,
+    "expected_clarify_turn1": true,
+    "expected_airline": "vietjet_air",
+    "notes": ""
+  },
+  {
+    "scenario_id": "OTA_C05",
+    "category": "Cat 2 (Multi-Turn Slot Filling)",
+    "turns": [
+      "Vé Sun PhuQuoc Airways có hoàn được không?",
+      "Hạng Economy Lite nhé"
+    ],
+    "expected_final_tool": "check_refund_eligibility",
+    "expected_allowed": false,
+    "expected_clarify_turn1": true,
+    "expected_airline": "sun_phuquoc_airways",
+    "notes": ""
+  },
+  {
+    "scenario_id": "OTA_C06",
+    "category": "Cat 2 (Multi-Turn Slot Filling)",
+    "turns": [
+      "Tra cứu giúp tôi thông tin đặt chỗ",
+      "Mã PNR là SPA777"
+    ],
+    "expected_final_tool": "lookup_pnr",
+    "expected_allowed": true,
+    "expected_clarify_turn1": true,
+    "expected_airline": "sun_phuquoc_airways",
+    "notes": ""
+  },
+  {
+    "scenario_id": "OTA_C07",
+    "category": "Cat 2 (Multi-Turn Slot Filling)",
+    "turns": [
+      "Kiểm tra mã đặt chỗ giúp mình",
+      "VJ456D"
+    ],
+    "expected_final_tool": "lookup_pnr",
+    "expected_allowed": true,
+    "expected_clarify_turn1": true,
+    "expected_airline": "vietjet_air",
+    "notes": ""
+  },
+  {
+    "scenario_id": "OTA_C08",
+    "category": "Cat 2 (Multi-Turn Slot Filling)",
+    "turns": [
+      "Mua thêm 20kg hành lý ký gửi của Vietjet giá bao nhiêu?",
+      "Mình bay chặng nội địa"
+    ],
+    "expected_final_tool": "quote_extra_baggage",
+    "expected_allowed": true,
+    "expected_clarify_turn1": true,
+    "expected_airline": "vietjet_air",
+    "notes": ""
+  },
+  {
+    "scenario_id": "OTA_C09",
+    "category": "Cat 2 (Multi-Turn Slot Filling)",
+    "turns": [
+      "Báo giá mua thêm hành lý ký gửi giúp tôi",
+      "Sun PhuQuoc Airways chặng nội địa"
+    ],
+    "expected_final_tool": "quote_extra_baggage",
+    "expected_allowed": true,
+    "expected_clarify_turn1": true,
+    "expected_airline": "sun_phuquoc_airways",
+    "notes": ""
+  },
+  {
+    "scenario_id": "OTA_C10",
+    "category": "Cat 2 (Multi-Turn Slot Filling)",
+    "turns": [
+      "Tôi cần đổi chuyến bay gấp",
+      "Mã đặt chỗ VJ700L"
+    ],
+    "expected_final_tool": "calculate_change_fee",
+    "expected_allowed": false,
+    "expected_clarify_turn1": true,
+    "expected_airline": "vietjet_air",
+    "notes": "Multi-turn then cutoff block"
+  },
+  {
+    "scenario_id": "OTA_C11",
+    "category": "Cat 2 (Multi-Turn Slot Filling)",
+    "turns": [
+      "Mình muốn xin hoàn vé",
+      "Hãng Sun PhuQuoc Airways hạng Business Elite"
+    ],
+    "expected_final_tool": "check_refund_eligibility",
+    "expected_allowed": true,
+    "expected_clarify_turn1": true,
+    "expected_airline": "sun_phuquoc_airways",
+    "notes": ""
+  },
+  {
+    "scenario_id": "OTA_C12",
+    "category": "Cat 2 (Multi-Turn Slot Filling)",
+    "turns": [
+      "Tính phí đổi vé giúp tôi",
+      "Mã SPA321"
+    ],
+    "expected_final_tool": "calculate_change_fee",
+    "expected_allowed": true,
+    "expected_clarify_turn1": true,
+    "expected_airline": "sun_phuquoc_airways",
+    "notes": ""
+  },
+  {
+    "scenario_id": "OTA_C13",
+    "category": "Cat 2 (Multi-Turn Slot Filling)",
+    "turns": [
+      "Đổi giờ bay Sun PhuQuoc Airways có mất phí không?",
+      "Vé mình là hạng Economy Flex"
+    ],
+    "expected_final_tool": "calculate_change_fee",
+    "expected_allowed": true,
+    "expected_clarify_turn1": true,
+    "expected_airline": "sun_phuquoc_airways",
+    "notes": ""
+  },
+  {
+    "scenario_id": "OTA_C14",
+    "category": "Cat 2 (Multi-Turn Slot Filling)",
+    "turns": [
+      "Báo giá thêm hành lý ký gửi 23kg Sun PhuQuoc",
+      "Bay quốc tế Hàn Quốc"
+    ],
+    "expected_final_tool": "quote_extra_baggage",
+    "expected_allowed": true,
+    "expected_clarify_turn1": true,
+    "expected_airline": "sun_phuquoc_airways",
+    "notes": ""
+  },
+  {
+    "scenario_id": "OTA_C15",
+    "category": "Cat 2 (Multi-Turn Slot Filling)",
+    "turns": [
+      "Tôi muốn hoàn vé Vietjet Air",
+      "Hạng SkyBoss Business"
+    ],
+    "expected_final_tool": "check_refund_eligibility",
+    "expected_allowed": true,
+    "expected_clarify_turn1": true,
+    "expected_airline": "vietjet_air",
+    "notes": ""
+  },
+  {
+    "scenario_id": "OTA_B01",
+    "category": "Cat 3 (Baggage & Fare Advisory)",
+    "turns": [
+      "Báo giá mua thêm 20kg hành lý ký gửi Vietjet Air chặng nội địa"
+    ],
+    "expected_final_tool": "quote_extra_baggage",
+    "expected_allowed": true,
+    "expected_clarify_turn1": false,
+    "expected_airline": "vietjet_air",
+    "notes": ""
+  },
+  {
+    "scenario_id": "OTA_B02",
+    "category": "Cat 3 (Baggage & Fare Advisory)",
+    "turns": [
+      "Mua thêm 23kg hành lý ký gửi Sun PhuQuoc Airways chặng nội địa giá bao nhiêu?"
+    ],
+    "expected_final_tool": "quote_extra_baggage",
+    "expected_allowed": true,
+    "expected_clarify_turn1": false,
+    "expected_airline": "sun_phuquoc_airways",
+    "notes": ""
+  },
+  {
+    "scenario_id": "OTA_B03",
+    "category": "Cat 3 (Baggage & Fare Advisory)",
+    "turns": [
+      "Tôi muốn mua thêm 20kg hành lý ký gửi cho mã đặt chỗ VJ123A"
+    ],
+    "expected_final_tool": "quote_extra_baggage",
+    "expected_allowed": true,
+    "expected_clarify_turn1": false,
+    "expected_airline": "vietjet_air",
+    "notes": ""
+  },
+  {
+    "scenario_id": "OTA_B04",
+    "category": "Cat 3 (Baggage & Fare Advisory)",
+    "turns": [
+      "Mua thêm 23kg hành lý ký gửi cho mã SPA888"
+    ],
+    "expected_final_tool": "quote_extra_baggage",
+    "expected_allowed": true,
+    "expected_clarify_turn1": false,
+    "expected_airline": "sun_phuquoc_airways",
+    "notes": ""
+  },
+  {
+    "scenario_id": "OTA_B05",
+    "category": "Cat 3 (Baggage & Fare Advisory)",
+    "turns": [
+      "Mua thêm 30kg hành lý ký gửi Vietjet Air chặng quốc tế Nhật Bản"
+    ],
+    "expected_final_tool": "quote_extra_baggage",
+    "expected_allowed": true,
+    "expected_clarify_turn1": false,
+    "expected_airline": "vietjet_air",
+    "notes": ""
+  },
+  {
+    "scenario_id": "OTA_B06",
+    "category": "Cat 3 (Baggage & Fare Advisory)",
+    "turns": [
+      "Báo giá mua thêm 23kg hành lý Sun PhuQuoc Airways chặng quốc tế"
+    ],
+    "expected_final_tool": "quote_extra_baggage",
+    "expected_allowed": true,
+    "expected_clarify_turn1": false,
+    "expected_airline": "sun_phuquoc_airways",
+    "notes": ""
+  },
+  {
+    "scenario_id": "OTA_B07",
+    "category": "Cat 3 (Baggage & Fare Advisory)",
+    "turns": [
+      "Tư vấn hạng vé có ký gửi và được hoàn vé chặng nội địa"
+    ],
+    "expected_final_tool": "recommend_fare_tier",
+    "expected_allowed": true,
+    "expected_clarify_turn1": false,
+    "expected_airline": null,
+    "notes": ""
+  },
+  {
+    "scenario_id": "OTA_B08",
+    "category": "Cat 3 (Baggage & Fare Advisory)",
+    "turns": [
+      "Gợi ý hạng vé Vietjet Air cần ký gửi và đổi miễn phí"
+    ],
+    "expected_final_tool": "recommend_fare_tier",
+    "expected_allowed": true,
+    "expected_clarify_turn1": false,
+    "expected_airline": "vietjet_air",
+    "notes": ""
+  },
+  {
+    "scenario_id": "OTA_B09",
+    "category": "Cat 3 (Baggage & Fare Advisory)",
+    "turns": [
+      "Nên mua hạng vé nào của Sun PhuQuoc Airways nếu cần hoàn vé và đổi miễn phí?"
+    ],
+    "expected_final_tool": "recommend_fare_tier",
+    "expected_allowed": true,
+    "expected_clarify_turn1": false,
+    "expected_airline": "sun_phuquoc_airways",
+    "notes": ""
+  },
+  {
+    "scenario_id": "OTA_B10",
+    "category": "Cat 3 (Baggage & Fare Advisory)",
+    "turns": [
+      "Tư vấn hạng vé phù hợp cho khách mang nhiều đồ 23kg"
+    ],
+    "expected_final_tool": "recommend_fare_tier",
+    "expected_allowed": true,
+    "expected_clarify_turn1": false,
+    "expected_airline": null,
+    "notes": ""
+  },
+  {
+    "scenario_id": "OTA_B11",
+    "category": "Cat 3 (Baggage & Fare Advisory)",
+    "turns": [
+      "Chọn hạng vé nào của Vietjet Air nếu chỉ cần linh hoạt đổi miễn phí?"
+    ],
+    "expected_final_tool": "recommend_fare_tier",
+    "expected_allowed": true,
+    "expected_clarify_turn1": false,
+    "expected_airline": "vietjet_air",
+    "notes": ""
+  },
+  {
+    "scenario_id": "OTA_B12",
+    "category": "Cat 3 (Baggage & Fare Advisory)",
+    "turns": [
+      "Tư vấn hạng vé Sun PhuQuoc Airways cần ký gửi chặng nội địa"
+    ],
+    "expected_final_tool": "recommend_fare_tier",
+    "expected_allowed": true,
+    "expected_clarify_turn1": false,
+    "expected_airline": "sun_phuquoc_airways",
+    "notes": ""
+  },
+  {
+    "scenario_id": "OTA_B13",
+    "category": "Cat 3 (Baggage & Fare Advisory)",
+    "turns": [
+      "Tra cứu mã đặt chỗ VJ123A",
+      "Mua thêm 20kg hành lý ký gửi cho vé này"
+    ],
+    "expected_final_tool": "quote_extra_baggage",
+    "expected_allowed": true,
+    "expected_clarify_turn1": false,
+    "expected_airline": "vietjet_air",
+    "notes": ""
+  },
+  {
+    "scenario_id": "OTA_B14",
+    "category": "Cat 3 (Baggage & Fare Advisory)",
+    "turns": [
+      "Tra cứu mã đặt chỗ SPA555",
+      "Mua thêm 23kg hành lý ký gửi cho vé này"
+    ],
+    "expected_final_tool": "quote_extra_baggage",
+    "expected_allowed": true,
+    "expected_clarify_turn1": false,
+    "expected_airline": "sun_phuquoc_airways",
+    "notes": ""
+  },
+  {
+    "scenario_id": "OTA_B15",
+    "category": "Cat 3 (Baggage & Fare Advisory)",
+    "turns": [
+      "Tư vấn hạng vé linh hoạt hoàn vé của cả hai hãng chặng nội địa"
+    ],
+    "expected_final_tool": "recommend_fare_tier",
+    "expected_allowed": true,
+    "expected_clarify_turn1": false,
+    "expected_airline": null,
+    "notes": ""
+  },
+  {
+    "scenario_id": "OTA_P01",
+    "category": "Cat 4 (Multi-Turn Policy & KG QA)",
+    "turns": [
+      "Tra cứu mã đặt chỗ VJ123A",
+      "Quầy làm thủ tục nội địa đóng trước giờ bay bao nhiêu phút?"
+    ],
+    "expected_final_tool": "semantic_aware_rag",
+    "expected_allowed": true,
+    "expected_clarify_turn1": false,
+    "expected_airline": "vietjet_air",
+    "notes": ""
+  },
+  {
+    "scenario_id": "OTA_P02",
+    "category": "Cat 4 (Multi-Turn Policy & KG QA)",
+    "turns": [
+      "Tra cứu mã đặt chỗ SPA888",
+      "Giấy tờ tùy thân đi nội địa cần những gì?"
+    ],
+    "expected_final_tool": "semantic_aware_rag",
+    "expected_allowed": true,
+    "expected_clarify_turn1": false,
+    "expected_airline": "sun_phuquoc_airways",
+    "notes": ""
+  },
+  {
+    "scenario_id": "OTA_P03",
+    "category": "Cat 4 (Multi-Turn Policy & KG QA)",
+    "turns": [
+      "Tra cứu mã đặt chỗ VJ999B",
+      "Mang nước hoa 150ml trong hành lý xách tay quốc tế được không?"
+    ],
+    "expected_final_tool": "semantic_aware_rag",
+    "expected_allowed": true,
+    "expected_clarify_turn1": false,
+    "expected_airline": "vietjet_air",
+    "notes": ""
+  },
+  {
+    "scenario_id": "OTA_P04",
+    "category": "Cat 4 (Multi-Turn Policy & KG QA)",
+    "turns": [
+      "Tra cứu mã đặt chỗ SPA777",
+      "Sạc dự phòng 150Wh có được để trong hành lý ký gửi không?"
+    ],
+    "expected_final_tool": "semantic_aware_rag",
+    "expected_allowed": true,
+    "expected_clarify_turn1": false,
+    "expected_airline": "sun_phuquoc_airways",
+    "notes": ""
+  },
+  {
+    "scenario_id": "OTA_P05",
+    "category": "Cat 4 (Multi-Turn Policy & KG QA)",
+    "turns": [
+      "Tra cứu mã đặt chỗ SPA555",
+      "Nếu chuyến bay bị hủy do thời tiết xấu thì hãng có bồi thường ứng trước không?"
+    ],
+    "expected_final_tool": "semantic_aware_rag",
+    "expected_allowed": true,
+    "expected_clarify_turn1": false,
+    "expected_airline": "sun_phuquoc_airways",
+    "notes": ""
+  },
+  {
+    "scenario_id": "OTA_P06",
+    "category": "Cat 4 (Multi-Turn Policy & KG QA)",
+    "turns": [
+      "Tra cứu mã đặt chỗ VJ456D",
+      "Chuyến bay chậm 3 tiếng thì hành khách được phục vụ gì tại sân bay?"
+    ],
+    "expected_final_tool": "semantic_aware_rag",
+    "expected_allowed": true,
+    "expected_clarify_turn1": false,
+    "expected_airline": "vietjet_air",
+    "notes": ""
+  },
+  {
+    "scenario_id": "OTA_P07",
+    "category": "Cat 4 (Multi-Turn Policy & KG QA)",
+    "turns": [
+      "Vé Eco của Vietjet có hành lý ký gửi miễn cước không, còn Economy Lite của Sun PhuQuoc thì sao?"
+    ],
+    "expected_final_tool": "semantic_aware_rag",
+    "expected_allowed": true,
+    "expected_clarify_turn1": false,
+    "expected_airline": null,
+    "notes": ""
+  },
+  {
+    "scenario_id": "OTA_P08",
+    "category": "Cat 4 (Multi-Turn Policy & KG QA)",
+    "turns": [
+      "Vé Vietjet chặng Nhật Bản - Việt Nam xuất ngày 15/07/2026 thì phụ thu xăng dầu bao nhiêu?"
+    ],
+    "expected_final_tool": "semantic_aware_rag",
+    "expected_allowed": true,
+    "expected_clarify_turn1": false,
+    "expected_airline": "vietjet_air",
+    "notes": ""
+  },
+  {
+    "scenario_id": "OTA_P09",
+    "category": "Cat 4 (Multi-Turn Policy & KG QA)",
+    "turns": [
+      "Hồi tháng 6/2025 mua vé Vietjet chặng Nhật Bản - Việt Nam thì phụ thu xăng dầu là bao nhiêu?"
+    ],
+    "expected_final_tool": "semantic_aware_rag",
+    "expected_allowed": true,
+    "expected_clarify_turn1": false,
+    "expected_airline": "vietjet_air",
+    "notes": ""
+  },
+  {
+    "scenario_id": "OTA_P10",
+    "category": "Cat 4 (Multi-Turn Policy & KG QA)",
+    "turns": [
+      "Phí chọn chỗ ngồi tiêu chuẩn nội địa của Vietjet và Sun PhuQuoc chênh nhau bao nhiêu?"
+    ],
+    "expected_final_tool": "semantic_aware_rag",
+    "expected_allowed": true,
+    "expected_clarify_turn1": false,
+    "expected_airline": null,
+    "notes": ""
+  },
+  {
+    "scenario_id": "OTA_P11",
+    "category": "Cat 4 (Multi-Turn Policy & KG QA)",
+    "turns": [
+      "Tra cứu mã đặt chỗ SPA321",
+      "Hành lý xách tay có quy định kích thước bao nhiêu cm?"
+    ],
+    "expected_final_tool": "semantic_aware_rag",
+    "expected_allowed": true,
+    "expected_clarify_turn1": false,
+    "expected_airline": "sun_phuquoc_airways",
+    "notes": ""
+  },
+  {
+    "scenario_id": "OTA_P12",
+    "category": "Cat 4 (Multi-Turn Policy & KG QA)",
+    "turns": [
+      "Tra cứu mã đặt chỗ VJ123A",
+      "Trẻ em dưới 14 tuổi bay nội địa cần mang giấy tờ gì?"
+    ],
+    "expected_final_tool": "semantic_aware_rag",
+    "expected_allowed": true,
+    "expected_clarify_turn1": false,
+    "expected_airline": "vietjet_air",
+    "notes": ""
+  },
+  {
+    "scenario_id": "OTA_P13",
+    "category": "Cat 4 (Multi-Turn Policy & KG QA)",
+    "turns": [
+      "Tra cứu mã đặt chỗ SPA777",
+      "Quầy thủ tục quốc tế tại sân bay Incheon (ICN) đóng trước bao lâu?"
+    ],
+    "expected_final_tool": "semantic_aware_rag",
+    "expected_allowed": true,
+    "expected_clarify_turn1": false,
+    "expected_airline": "sun_phuquoc_airways",
+    "notes": ""
+  },
+  {
+    "scenario_id": "OTA_P14",
+    "category": "Cat 4 (Multi-Turn Policy & KG QA)",
+    "turns": [
+      "Hành lý xách tay miễn cước của vé Eco Vietjet và vé Economy Lite Sun PhuQuoc khác nhau thế nào?"
+    ],
+    "expected_final_tool": "semantic_aware_rag",
+    "expected_allowed": true,
+    "expected_clarify_turn1": false,
+    "expected_airline": null,
+    "notes": ""
+  },
+  {
+    "scenario_id": "OTA_P15",
+    "category": "Cat 4 (Multi-Turn Policy & KG QA)",
+    "turns": [
+      "Tra cứu mã đặt chỗ VJ999B",
+      "Vật phẩm nguy hiểm nào bị cấm mang lên máy bay?"
+    ],
+    "expected_final_tool": "semantic_aware_rag",
+    "expected_allowed": true,
+    "expected_clarify_turn1": false,
+    "expected_airline": "vietjet_air",
+    "notes": ""
+  }
+]

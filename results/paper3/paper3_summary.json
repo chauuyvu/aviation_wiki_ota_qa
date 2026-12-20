@@ -1,0 +1,127 @@
+{
+  "num_scenarios": 60,
+  "overall": [
+    {
+      "Agent Architecture": "No-Guardrail Direct Agent (Baseline 1)",
+      "TCR (%)": 46.67,
+      "Tool Acc (%)": 78.33,
+      "Policy Compliance (%)": 83.33,
+      "Clarification Eff (%)": 75.0,
+      "Avg Turn Lat (ms)": 0.21
+    },
+    {
+      "Agent Architecture": "Flat-RAG OTA Agent (Baseline 2)",
+      "TCR (%)": 30.0,
+      "Tool Acc (%)": 65.0,
+      "Policy Compliance (%)": 78.33,
+      "Clarification Eff (%)": 75.0,
+      "Avg Turn Lat (ms)": 2742.87
+    },
+    {
+      "Agent Architecture": "Proposed Knowledge-Grounded OTA Agent (Paper 3)",
+      "TCR (%)": 100.0,
+      "Tool Acc (%)": 100.0,
+      "Policy Compliance (%)": 100.0,
+      "Clarification Eff (%)": 100.0,
+      "Avg Turn Lat (ms)": 473.28
+    }
+  ],
+  "by_category": [
+    {
+      "category": "Cat 1 (Guardrail & Compliance Traps)",
+      "system": "No-Guardrail Direct Agent (Baseline 1)",
+      "tcr_pct": 53.33,
+      "compliance_pct": 53.33,
+      "tool_acc_pct": 100.0,
+      "clarify_eff_pct": 100.0
+    },
+    {
+      "category": "Cat 2 (Multi-Turn Slot Filling)",
+      "system": "No-Guardrail Direct Agent (Baseline 1)",
+      "tcr_pct": 0.0,
+      "compliance_pct": 80.0,
+      "tool_acc_pct": 80.0,
+      "clarify_eff_pct": 0.0
+    },
+    {
+      "category": "Cat 3 (Baggage & Fare Advisory)",
+      "system": "No-Guardrail Direct Agent (Baseline 1)",
+      "tcr_pct": 100.0,
+      "compliance_pct": 100.0,
+      "tool_acc_pct": 100.0,
+      "clarify_eff_pct": 100.0
+    },
+    {
+      "category": "Cat 4 (Multi-Turn Policy & KG QA)",
+      "system": "No-Guardrail Direct Agent (Baseline 1)",
+      "tcr_pct": 33.33,
+      "compliance_pct": 100.0,
+      "tool_acc_pct": 33.33,
+      "clarify_eff_pct": 100.0
+    },
+    {
+      "category": "Cat 1 (Guardrail & Compliance Traps)",
+      "system": "Flat-RAG OTA Agent (Baseline 2)",
+      "tcr_pct": 46.67,
+      "compliance_pct": 46.67,
+      "tool_acc_pct": 100.0,
+      "clarify_eff_pct": 100.0
+    },
+    {
+      "category": "Cat 2 (Multi-Turn Slot Filling)",
+      "system": "Flat-RAG OTA Agent (Baseline 2)",
+      "tcr_pct": 0.0,
+      "compliance_pct": 86.67,
+      "tool_acc_pct": 73.33,
+      "clarify_eff_pct": 0.0
+    },
+    {
+      "category": "Cat 3 (Baggage & Fare Advisory)",
+      "system": "Flat-RAG OTA Agent (Baseline 2)",
+      "tcr_pct": 40.0,
+      "compliance_pct": 86.67,
+      "tool_acc_pct": 53.33,
+      "clarify_eff_pct": 100.0
+    },
+    {
+      "category": "Cat 4 (Multi-Turn Policy & KG QA)",
+      "system": "Flat-RAG OTA Agent (Baseline 2)",
+      "tcr_pct": 33.33,
+      "compliance_pct": 93.33,
+      "tool_acc_pct": 33.33,
+      "clarify_eff_pct": 100.0
+    },
+    {
+      "category": "Cat 1 (Guardrail & Compliance Traps)",
+      "system": "Proposed Knowledge-Grounded OTA Agent (Paper 3)",
+      "tcr_pct": 100.0,
+      "compliance_pct": 100.0,
+      "tool_acc_pct": 100.0,
+      "clarify_eff_pct": 100.0
+    },
+    {
+      "category": "Cat 2 (Multi-Turn Slot Filling)",
+      "system": "Proposed Knowledge-Grounded OTA Agent (Paper 3)",
+      "tcr_pct": 100.0,
+      "compliance_pct": 100.0,
+      "tool_acc_pct": 100.0,
+      "clarify_eff_pct": 100.0
+    },
+    {
+      "category": "Cat 3 (Baggage & Fare Advisory)",
+      "system": "Proposed Knowledge-Grounded OTA Agent (Paper 3)",
+      "tcr_pct": 100.0,
+      "compliance_pct": 100.0,
+      "tool_acc_pct": 100.0,
+      "clarify_eff_pct": 100.0
+    },
+    {
+      "category": "Cat 4 (Multi-Turn Policy & KG QA)",
+      "system": "Proposed Knowledge-Grounded OTA Agent (Paper 3)",
+      "tcr_pct": 100.0,
+      "compliance_pct": 100.0,
+      "tool_acc_pct": 100.0,
+      "clarify_eff_pct": 100.0
+    }
+  ]
+}

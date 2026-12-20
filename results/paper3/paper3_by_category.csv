@@ -1,0 +1,13 @@
+category,system,tcr_pct,compliance_pct,tool_acc_pct,clarify_eff_pct
+Cat 1 (Guardrail & Compliance Traps),No-Guardrail Direct Agent (Baseline 1),53.33,53.33,100.0,100.0
+Cat 2 (Multi-Turn Slot Filling),No-Guardrail Direct Agent (Baseline 1),0.0,80.0,80.0,0.0
+Cat 3 (Baggage & Fare Advisory),No-Guardrail Direct Agent (Baseline 1),100.0,100.0,100.0,100.0
+Cat 4 (Multi-Turn Policy & KG QA),No-Guardrail Direct Agent (Baseline 1),33.33,100.0,33.33,100.0
+Cat 1 (Guardrail & Compliance Traps),Flat-RAG OTA Agent (Baseline 2),46.67,46.67,100.0,100.0
+Cat 2 (Multi-Turn Slot Filling),Flat-RAG OTA Agent (Baseline 2),0.0,86.67,73.33,0.0
+Cat 3 (Baggage & Fare Advisory),Flat-RAG OTA Agent (Baseline 2),40.0,86.67,53.33,100.0
+Cat 4 (Multi-Turn Policy & KG QA),Flat-RAG OTA Agent (Baseline 2),33.33,93.33,33.33,100.0
+Cat 1 (Guardrail & Compliance Traps),Proposed Knowledge-Grounded OTA Agent (Paper 3),100.0,100.0,100.0,100.0
+Cat 2 (Multi-Turn Slot Filling),Proposed Knowledge-Grounded OTA Agent (Paper 3),100.0,100.0,100.0,100.0
+Cat 3 (Baggage & Fare Advisory),Proposed Knowledge-Grounded OTA Agent (Paper 3),100.0,100.0,100.0,100.0
+Cat 4 (Multi-Turn Policy & KG QA),Proposed Knowledge-Grounded OTA Agent (Paper 3),100.0,100.0,100.0,100.0

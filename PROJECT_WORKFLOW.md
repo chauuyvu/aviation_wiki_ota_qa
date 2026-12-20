@@ -161,10 +161,10 @@ related_record_ids, tier_hint, source_url, captured_date
 - [x] **D3.** Dọn các file thử nghiệm cũ (`run_aviation_experiment.py`, `experiment_overall_results.csv`, `experiment_tier_results.csv`) vào `archive/`.
 - [ ] **D4.** Biên dịch PDF cuối cùng trên Overleaf (`paper/main.tex` + `results/paper2/figures/*.png`) & 2 tác giả rà soát lần cuối trước khi nộp.
 
-### Giai đoạn E — Mở rộng tương lai cho Paper 3 (OTA AI Agent)
-- [ ] **E1.** Xây `src/agent/` gồm: `dialogue_state.py` (hội thoại nhiều lượt & hỏi lại slot thiếu), `ota_tools.py` (tra cứu PNR giả lập, tính phí đổi/hoàn vé, tính phí mua thêm hành lý), `guardrails.py` (kiểm chứng luật Infobox trước khi thực thi), `planner.py`.
-- [ ] **E2.** Xây giao diện demo `app/streamlit_app.py` hiển thị trực quan: Semantic Tree routing + 1-hop KG subgraph + câu trả lời có trích dẫn (so sánh song song với Flat RAG).
-- [ ] **E3.** Đánh giá OTA AI Agent trên 60–100 kịch bản hội thoại nhiều lượt (`Task Completion Rate`, `Tool-Call Accuracy`, `Policy Compliance Rate`).
+### Giai đoạn E — OTA AI Agent & Giao diện Demo Streamlit (Paper 3) *(ĐÃ HOÀN THÀNH 2026-12-19)*
+- [x] **E1.** Xây `src/agent/`: `dialogue_state.py` (Multi-Turn Slot Filling), `ota_tools.py` (5 công cụ OTA trên 342 trang Wiki thật + 8 PNR mẫu), `guardrails.py` (kiểm chứng Infobox, chặn non-refundable, chặn quá hạn 3h đổi / 24h hoàn, kích hoạt ngoại lệ chậm `>=5h` CAAV), `planner.py`.
+- [x] **E2.** Xây giao diện demo 3 tab `app/streamlit_app.py` (Tab 1: OTA AI Agent + Guardrail + Tool Trace; Tab 2: So sánh Flat RAG vs Proposed; Tab 3: Khám phá 342 trang Wiki & 1-hop KG). Chạy bằng `streamlit run app/streamlit_app.py`.
+- [x] **E3.** Đánh giá OTA AI Agent trên **60 kịch bản hội thoại nghiệp vụ OTA nhiều lượt** (`data/ota_workflows/ota_scenarios_60.json`, `experiments/run_paper3_agent_eval.py`, kết quả `results/paper3/`): Proposed đạt `TCR = 100%`, `Tool Acc = 100%`, `Policy Compliance = 100%`, `Clarification Eff = 100%` (so với `No-Guardrail Agent`: `TCR 46.7%`, `Flat-RAG Agent`: `TCR 30.0%`).
 
 ---
 

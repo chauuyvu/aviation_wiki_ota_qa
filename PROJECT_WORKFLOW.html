@@ -442,8 +442,8 @@
 
     <div class="checkpoint-banner">
       <div>
-        <strong>CHECKPOINT HIỆN TẠI: ĐÃ HOÀN THÀNH D1–D3 (Bài báo IEEE LaTeX + Bản Word .docx đầy đủ số liệu thật &amp; 3 biểu đồ 300 DPI + Tách Paper 1 &amp; Paper 2) → Còn D4 (biên dịch PDF trên Overleaf) &amp; Giai đoạn E (Paper 3 OTA Agent)</strong>
-        <small>Đã hoàn thiện <code>paper/main.tex</code>, tách riêng <code>paper/paper1_wiki_knowledge_model/main.tex</code> &amp; <code>paper/paper2_semantic_aware_rag/main.tex</code>, xuất bản Word <code>paper/Aviation_Wiki_Semantic_Knowledge_Framework_IEEE_Complete.docx</code> (đính kèm 3 hình 300 DPI + 3 bảng số liệu thật + Case Studies) và dọn file mẫu cũ vào <code>archive/</code>.</small>
+        <strong>CHECKPOINT HIỆN TẠI: ĐÃ HOÀN THÀNH TOÀN BỘ HỆ THỐNG CẢ 3 PAPER (Giai đoạn A → B → C → D1–D3 → E1–E3)!</strong>
+        <small>Đã xây xong <strong>OTA AI Agent</strong> (<code>src/agent/</code>: Multi-Turn Slot Filling + 5 OTA Tools + Infobox/Cutoff Policy Guardrail), <strong>Web Demo Streamlit</strong> (<code>app/streamlit_app.py</code>) &amp; đánh giá <strong>60 kịch bản OTA</strong> (<code>results/paper3/</code>). Chỉ còn bước cuối <strong>D4</strong> (tải <code>paper/overleaf_bundle.zip</code> lên Overleaf &amp; rà soát bản Word trước khi nộp).</small>
       </div>
       <button class="btn btn-primary" onclick="toggleAllKnowledge()">Hiện / Ẩn toàn bộ Kiến thức hướng dẫn</button>
     </div>
@@ -545,7 +545,7 @@
   <div class="toast" id="toast">Đã lưu thay đổi!</div>
 
   <script>
-    const STORAGE_KEY = "aviation_wiki_ota_workflow_v6";
+    const STORAGE_KEY = "aviation_wiki_ota_workflow_v7";
 
     const DEFAULT_DATA = [
       {
@@ -842,33 +842,34 @@
             desc: "Tải paper/main.tex + thư mục results/paper2/figures/ lên Overleaf (pdfLaTeX) kiểm tra bố cục 2 cột IEEE và rà soát file Word .docx.",
             knowledge: "Công cụ: Overleaf (pdfLaTeX compiler) hoặc Microsoft Word mở trực tiếp paper/Aviation_Wiki_Semantic_Knowledge_Framework_IEEE_Complete.docx.",
             note: "Sẵn sàng để 2 tác giả rà soát & nộp."
+
           }
         ]
       },
       {
         id: "p_e",
-        title: "Giai đoạn E (Tương lai — Paper 3) — OTA AI Agent & Giao diện Demo Streamlit",
-        subtitle: "Kế thừa Paper 1 + Paper 2 thành tác tử AI có khả năng tư vấn nhiều lượt và thực thi nghiệp vụ OTA có kiểm chứng chính sách.",
-        statusType: "future",
-        badgeText: "DỰ ĐỊNH TƯƠNG LAI",
+        title: "Giai đoạn E (Paper 3) — OTA AI Agent & Giao diện Demo Streamlit",
+        subtitle: "ĐÃ HOÀN THÀNH (2026-12-19) — Xây xong lõi OTA AI Agent (src/agent/), Web Demo 3 tab (app/streamlit_app.py) & thực nghiệm 60 kịch bản OTA nhiều lượt (results/paper3/).",
+        statusType: "done",
+        badgeText: "ĐÃ XONG",
         tasks: [
           {
             id: "te_1",
-            done: false,
+            done: true,
             owner: "Cả nhóm",
             title: "Xây dựng src/agent/ (Multi-Turn Slot Filling, OTA Tools & Policy Guardrails)",
-            desc: "Phát triển dialogue_state.py (hỏi lại hãng/hạng vé/ngày bay nếu khách nói thiếu), ota_tools.py (tra cứu PNR, tính phí đổi/hoàn, mua thêm hành lý) và guardrails.py (kiểm chứng Infobox trước khi thực thi).",
-            knowledge: "Kiến thức nền: ReAct / Plan-and-Execute Agent, Function Calling, Policy-Compliance Guardrails.",
-            note: ""
+            desc: "Hoàn thành dialogue_state.py (hỏi lại PNR/hãng/hạng vé/tuyến khi thiếu), ota_tools.py (5 công cụ OTA trên 342 trang Wiki thật + 8 PNR mẫu), guardrails.py (chặn hoàn/đổi trái Infobox, chặn quá hạn 3h/24h, kích hoạt ngoại lệ chậm >=5h CAAV) & planner.py.",
+            knowledge: "Kiến thức nền: State-Machine Multi-Turn Slot Filling, Infobox/Temporal Policy Guardrails, tích hợp Semantic-Aware Hybrid RAG.",
+            note: "Xong 2026-12-19: Chặn chính xác vé Economy Lite không hoàn, chặn quá hạn 3h đổi / 24h hoàn Vietjet Eco, cho phép ngoại lệ chậm >=5h."
           },
           {
             id: "te_2",
-            done: false,
+            done: true,
             owner: "Cả nhóm",
-            title: "Xây giao diện Demo app/streamlit_app.py & thực nghiệm 60–100 kịch bản OTA",
-            desc: "Hiển thị trực quan đường đi Semantic Tree + Subgraph KG 1-hop + so sánh song song Flat RAG vs Proposed; đo Task Completion Rate, Tool-Call Accuracy và Policy Compliance Rate.",
-            knowledge: "Công cụ: Streamlit + PyVis/NetworkX để vẽ đồ thị tri thức tương tác trực tiếp khi bảo vệ đề tài.",
-            note: ""
+            title: "Xây giao diện Demo app/streamlit_app.py & thực nghiệm 60 kịch bản OTA",
+            desc: "Giao diện Streamlit 3 tab (Tab 1: Chat OTA Agent + Guardrail + Tool Trace; Tab 2: So sánh Flat RAG vs Proposed; Tab 3: Khám phá 342 trang Wiki & KG 1-hop). Chạy benchmark 60 kịch bản OTA tại experiments/run_paper3_agent_eval.py.",
+            knowledge: "Chạy demo: streamlit run app/streamlit_app.py. Kết quả lưu tại results/paper3/ & data/ota_workflows/ota_scenarios_60.json.",
+            note: "Xong 2026-12-19: Proposed đạt TCR 100%, Compliance 100%, Clarification 100% (vs Baseline 1: TCR 46.7%, Flat-RAG Agent: TCR 30.0%)."
           }
         ]
       }
