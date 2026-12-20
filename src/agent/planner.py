@@ -73,6 +73,10 @@ class OTAAgent:
         signals = extract_operational_signals(message)
 
         if "pnr_code" in signals:
+            if state.pending_slot is None and state.pnr_code not in (None, signals["pnr_code"]):
+                # Switching to another booking: drop slots that belong to the previous one
+                state.passenger_name = state.airline = state.fare_class = state.route_scope = None
+                state.hours_before_departure = state.flight_delayed_hours = None
             state.pnr_code = signals["pnr_code"]
         if "extra_baggage_kg" in signals:
             state.extra_baggage_kg = signals["extra_baggage_kg"]
@@ -109,7 +113,12 @@ class OTAAgent:
         tool_calls: list[ToolCallRecord] = []
 
         # Step 1: If a PNR code was provided (or already active without airline/fare), auto-populate via lookup_pnr
-        if state.pnr_code and (intent == OTAWorkflowIntent.PNR_LOOKUP or state.airline is None or state.fare_class is None):
+        if state.pnr_code and (
+            intent == OTAWorkflowIntent.PNR_LOOKUP
+            or state.pnr_code in message.upper()
+            or state.airline is None
+            or state.fare_class is None
+        ):
             pnr_res = self.tools.lookup_pnr(state.pnr_code)
             tool_calls.append(
                 ToolCallRecord(
@@ -211,8 +220,13 @@ class OTAAgent:
                     f"- **Quy định chính thức:** {res.get('summary', '')} [{res.get('page_id', '')}]"
                 )
             elif verdict.status == "WARNING":
+                title = (
+                    "Đủ điều kiện hoàn vé theo diện ngoại lệ chậm/hủy chuyến!"
+                    if (state.flight_delayed_hours or 0.0) >= 5.0
+                    else "Chỉ được hoàn bảo lưu định danh (Credit Shell), không hoàn tiền mặt."
+                )
                 text = (
-                    f"**Đủ điều kiện hoàn vé theo diện ngoại lệ chậm/hủy chuyến!**\n"
+                    f"**{title}**\n"
                     f"- {verdict.reason}\n"
                     f"- **Quy định gốc hạng vé:** {res.get('summary', '')} [{res.get('page_id', '')}]"
                 )
